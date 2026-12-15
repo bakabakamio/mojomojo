@@ -25,9 +25,7 @@ const { prevUrl, prevLabel, nextUrl, nextLabel, backUrl = '/mabataki/' } = Astro
     )
   }
 
-  <a class="journal-back not-underline-hover" href={backUrl} aria-label="返回 瞬 目录">
-    <span class="ink-underline">back</span>
-  </a>
+  <a class="journal-back" href={backUrl} aria-label="返回 瞬 目录"> back </a>
 
   {
     nextUrl ? (
@@ -47,43 +45,30 @@ const { prevUrl, prevLabel, nextUrl, nextLabel, backUrl = '/mabataki/' } = Astro
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 2.5rem;
     margin-block: 3rem 1.5rem;
   }
 
   .journal-back {
-    position: relative;
     display: inline-flex;
     align-items: center;
-    padding: 0.25rem 0.5rem;
+    padding: 0.1rem 0.45rem;
     font-family: var(--site-lettering);
     font-size: 1.125rem;
     letter-spacing: 0.25em;
     text-indent: 0.25em;
-    color: inherit;
   }
 
   .journal-arrow {
-    position: fixed;
-    inset-block-start: 50%;
-    z-index: 10;
     display: flex;
     align-items: center;
     justify-content: center;
     min-width: 2.75rem;
     height: 2.75rem;
     color: inherit;
-    transform: translateY(-50%);
     transition:
       opacity 180ms ease,
       transform 180ms ease;
-  }
-
-  .journal-arrow--prev {
-    inset-inline-start: clamp(0.4rem, 3.5vw, 3.5rem);
-  }
-
-  .journal-arrow--next {
-    inset-inline-end: clamp(0.4rem, 3.5vw, 3.5rem);
   }
 
   .journal-arrow--prev :global(.flower-icon) {
@@ -101,6 +86,37 @@ const { prevUrl, prevLabel, nextUrl, nextLabel, backUrl = '/mabataki/' } = Astro
   }
 
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    a.journal-arrow--prev:hover {
+      transform: translateX(-3px);
+    }
+
+    a.journal-arrow--next:hover {
+      transform: translateX(3px);
+    }
+  }
+
+  @media (min-width: 44rem) {
+    .journal-pagination {
+      gap: 0;
+    }
+
+    .journal-arrow {
+      position: fixed;
+      inset-block-start: 50%;
+      z-index: 10;
+      transform: translateY(-50%);
+    }
+
+    .journal-arrow--prev {
+      inset-inline-start: clamp(0.75rem, 3.5vw, 3.5rem);
+    }
+
+    .journal-arrow--next {
+      inset-inline-end: clamp(0.75rem, 3.5vw, 3.5rem);
+    }
+  }
+
+  @media (min-width: 44rem) and (hover: hover) and (prefers-reduced-motion: no-preference) {
     a.journal-arrow--prev:hover {
       transform: translateY(-50%) translateX(-3px);
     }

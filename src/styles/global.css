@@ -149,7 +149,7 @@ main :is(.prose, .journal .card) {
 main :is(.prose, .journal .card) p {
   color: color-mix(in srgb, var(--uno-colors-primary) 92%, var(--uno-colors-background));
   font-weight: 400;
-  letter-spacing: 0.035em;
+  letter-spacing: 0.015em;
   line-height: 1.8;
 }
 
@@ -166,7 +166,9 @@ main .prose p:not(.line-clamp-4) {
   .site-page > :is(main, .site-footer) {
     padding-inline: clamp(1.25rem, 4vw, 2rem);
   }
+}
 
+@media (44rem <= width < 64rem) {
   .site-page:has(.journal-pagination) > main {
     padding-inline: clamp(3.5rem, 12vw, 4.5rem);
   }
