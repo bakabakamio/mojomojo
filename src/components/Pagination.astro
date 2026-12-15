@@ -1,6 +1,4 @@
 ---
-const { translate: t } = Astro.locals
-
 interface Props {
   showLeft?: boolean
   leftTitle?: string
@@ -9,49 +7,49 @@ interface Props {
   showRight?: boolean
   rightTitle?: string
   rightUrl?: string
-
-  showPageCount?: boolean
-  currentPage?: number
-  totalPage?: number
 }
 
-const {
-  showLeft = true,
-  showRight = true,
-  leftTitle,
-  rightTitle,
-  leftUrl,
-  rightUrl,
-  showPageCount = true,
-  currentPage,
-  totalPage,
-} = Astro.props
+const { showLeft = true, showRight = true, leftTitle, rightTitle, leftUrl, rightUrl } = Astro.props
 ---
 
-<footer class="mt-5">
+<nav class="pagination post-links" aria-label="上一篇与下一篇">
   {
-    showPageCount && (
-      <div class="mb-2.5">
-        {t('page_number', currentPage)} / {t('page_count', totalPage)}
-      </div>
+    showLeft && (
+      <a class="previous-link" title={leftTitle} href={leftUrl}>
+        <span aria-hidden="true" class="inline-block vertical-mid i-mdi-chevron-double-left w-4 h-4" />
+        {leftTitle}
+      </a>
     )
   }
-  <div class="flex items-center gap-2">
-    {
-      showLeft && (
-        <a title={leftTitle} href={leftUrl}>
-          <span aria-hidden="true" class="inline-block vertical-mid i-mdi-chevron-double-left w-4 h-4" />
-          {leftTitle}
-        </a>
-      )
-    }
-    {
-      showRight && (
-        <a title={rightTitle} href={rightUrl}>
-          {rightTitle}
-          <span aria-hidden="true" class="inline-block vertical-mid i-mdi-chevron-double-right w-4 h-4" />
-        </a>
-      )
-    }
-  </div>
-</footer>
+  {
+    showRight && (
+      <a class="next-link" title={rightTitle} href={rightUrl}>
+        {rightTitle}
+        <span aria-hidden="true" class="inline-block vertical-mid i-mdi-chevron-double-right w-4 h-4" />
+      </a>
+    )
+  }
+</nav>
+
+<style>
+  .pagination {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(1rem, 5vw, 3rem);
+    font-family: var(--body-lettering);
+    font-size: 0.875rem;
+    margin-block-start: 2.5rem;
+  }
+  .pagination a {
+    overflow-wrap: anywhere;
+  }
+  .previous-link {
+    justify-self: start;
+  }
+  .next-link {
+    grid-column: -2;
+    justify-self: end;
+    text-align: end;
+  }
+</style>

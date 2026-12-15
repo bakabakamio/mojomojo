@@ -1,0 +1,70 @@
+---
+import { homeLinks } from '~/.config/homeLinks'
+import bar from '~/assets/kissaten/coffee-bar.webp'
+import guestbook from '~/assets/kissaten/guestbook.webp'
+import menu from '~/assets/kissaten/menu.webp'
+import pudding from '~/assets/kissaten/pudding.webp'
+import soda from '~/assets/kissaten/soda.webp'
+import IllustratedNavigation from '~/components/IllustratedNavigation.astro'
+
+interface Props {
+  priority?: boolean
+}
+
+const { priority = true } = Astro.props
+
+const objects = [
+  { ...homeLinks.articles, image: menu, x: 29.5, y: 69.2, width: 17.5, labelX: 46, labelGap: '.35rem' },
+  { ...homeLinks.journal, image: guestbook, x: 46.5, y: 71.2, width: 12, labelGap: '.55rem' },
+  { ...homeLinks.projects, image: soda, x: 64, y: 69.5, width: 9.8, labelX: 48, labelGap: '.45rem' },
+  { ...homeLinks.about, image: pudding, x: 77.5, y: 71, width: 11.8, labelX: 50, labelGap: '.4rem' },
+]
+---
+
+<div class="kissaten-scene">
+  <IllustratedNavigation label="Coffee & Bar 喫茶店" scene={bar} priority={priority} objects={objects} />
+</div>
+
+<style>
+  .kissaten-scene :global(.room-object) {
+    isolation: isolate;
+  }
+
+  .kissaten-scene :global(.room-object)::before {
+    content: '';
+    position: absolute;
+    inset-inline: 8%;
+    inset-block-end: -3%;
+    height: 14%;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 50%;
+    background: radial-gradient(
+      ellipse at center,
+      rgba(74, 34, 10, 0.45) 0%,
+      rgba(74, 34, 10, 0.18) 55%,
+      transparent 78%
+    );
+    filter: blur(3px);
+  }
+
+  .kissaten-scene :global(a[href='/projects/'])::before {
+    inset-inline: 18%;
+    height: 9%;
+    inset-block-end: -2%;
+  }
+
+  .kissaten-scene :global(a[href='/about'])::before {
+    inset-inline: 22%;
+    height: 10%;
+    inset-block-end: -2%;
+  }
+
+  .kissaten-scene :global(.room-object img) {
+    filter: drop-shadow(0 2px 3px rgba(74, 34, 10, 0.22));
+  }
+
+  :global(html.dark) .kissaten-scene {
+    filter: brightness(0.92) contrast(0.98);
+  }
+</style>

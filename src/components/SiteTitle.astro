@@ -1,21 +1,62 @@
 ---
 import { themeConfig } from '~/.config'
+import ThemeToggle from './ThemeToggle.astro'
 
 const { title, subtitle } = themeConfig.site
 ---
 
-<hgroup
-  lg="write-vertical-right items-start b-l-2px b-l-primary text-left"
-  flex="~ col gap-2.5"
-  class="cursor-pointer text-center duration-800 ease-in-out"
->
-  <a
-    class="not-underline-hover duration-800 ease-in-out"
-    lg:p="x-2.5 b-12 hover:(t-3.75 b-8.75)"
-    hover:lg=" bg-primary color-background"
-    href="/"
-  >
-    <h3 class="text-5 font-extrabold font-header">{subtitle}</h3>
-    <h1 class="text-8 font-extrabold font-header">{title}</h1>
-  </a>
-</hgroup>
+<div class="site-title-bar">
+  <hgroup class="site-title">
+    <h1><a class="not-underline-hover" href="/"><small>{subtitle}</small><span>{title}</span></a></h1>
+  </hgroup>
+  <div class="title-toggle">
+    <ThemeToggle />
+  </div>
+</div>
+
+<style>
+  .site-title-bar {
+    position: relative;
+    align-self: center;
+    max-width: 100%;
+  }
+  .site-title {
+    max-width: 100%;
+  }
+  .title-toggle {
+    position: absolute;
+    inset-block-start: -0.35rem;
+    inset-inline-start: calc(50% + 4.1rem);
+    transform: rotate(12deg);
+  }
+  .title-toggle :global(.theme-toggle) {
+    border-radius: 0.25rem;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .title-toggle {
+      transition: transform 180ms ease;
+    }
+    .title-toggle:hover {
+      transform: rotate(-6deg) translateY(-1px);
+    }
+  }
+  a {
+    display: block;
+  }
+  span,
+  small {
+    display: block;
+    text-align: center;
+  }
+  span {
+    font-size: 2.4rem;
+    letter-spacing: 0.12em;
+  }
+  small {
+    font-size: 1.5rem;
+    letter-spacing: 0.18em;
+  }
+  h1 {
+    font: inherit;
+  }
+</style>

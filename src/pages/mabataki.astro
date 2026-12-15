@@ -1,0 +1,17 @@
+---
+import MabatakiJournal from '~/components/Mabataki.astro'
+import { homeLinks } from '~/.config/homeLinks'
+import SectionTitle from '~/components/SectionTitle.astro'
+import LayoutDefault from '~/layouts/LayoutDefault.astro'
+import { getPostsBySection } from '~/utils'
+
+const posts = await getPostsBySection('journal', true)
+---
+
+<LayoutDefault>
+  <SectionTitle slot="section-heading" lang="ja">
+    {homeLinks.journal.character}
+    <span slot="subtitle" lang={homeLinks.journal.lang}>{homeLinks.journal.name}</span>
+  </SectionTitle>
+  <MabatakiJournal posts={posts} />
+</LayoutDefault>

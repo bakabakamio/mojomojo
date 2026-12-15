@@ -1,8 +1,9 @@
 ---
 title: App+1｜WiseSwipe —— 我制作了一个帮你推荐最长免息卡片的信用卡小工具
 pubDate: 2026-07-10
-categories:
-  - Oops, I made a thing.
+description: 帮你算清每张信用卡的免息期，挑出今天刷哪张最划算。
+banner: ./images/wiseswipe-cover.webp
+section: projects
 ---
 
 > **TL;DR 太长不看版：** 👉 [点击这里前往 App Store 下载 WiseSwipe](https://apps.apple.com/us/app/wiseswipe-interest-free-help/id6780763010) （或者在 App Store 搜索「**慧刷**」或「**WiseSwipe**」）

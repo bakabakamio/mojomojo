@@ -7,10 +7,12 @@ import { getParsedFooters } from '~/utils/footer'
 const parsedFooters = getParsedFooters()
 ---
 
-{parsedFooters && parsedFooters.length > 0 && parsedFooters.map((html) => <p set:html={html} />)}
+{parsedFooters && parsedFooters.length > 0 && parsedFooters.map((html) => <p class="footer-credit" set:html={html} />)}
 
 <style>
   p {
-    --at-apply: 'font-bold text-3';
+    font-family: var(--site-lettering);
+    font-size: 0.9375rem;
+    text-shadow: none;
   }
 </style>

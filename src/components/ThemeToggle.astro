@@ -1,0 +1,85 @@
+<button class="theme-toggle" type="button" aria-label="切换为深色外观" aria-pressed="false">
+  <svg class="ink-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      d="M18.4 14.5c-3.9 1.1-7.9-1.7-8.4-5.7-.2-1.4.1-2.7.7-3.8-3.6.7-6.1 4.1-5.6 7.8.6 4.1 4.4 6.9 8.5 6.3 2.3-.3 4.1-1.8 4.8-4.6Z"
+    ></path>
+  </svg>
+  <svg class="ink-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 8.4c2.1-.1 3.7 1.5 3.6 3.6.1 2.1-1.5 3.7-3.6 3.6-2.1.1-3.7-1.5-3.6-3.6-.1-2.1 1.5-3.7 3.6-3.6Z"></path>
+    <path
+      d="M12 3.8v2.1m0 12.2v2.1M3.8 12h2.1m12.2 0h2.1M6.2 6.2l1.5 1.5m8.6 8.6 1.5 1.5m0-11.6-1.5 1.5m-8.6 8.6-1.5 1.5"
+    ></path>
+  </svg>
+</button>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.theme-toggle')
+
+  function syncThemeButtons(isDark: boolean) {
+    const label = isDark ? '切换为浅色外观' : '切换为深色外观'
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(isDark))
+      button.setAttribute('aria-label', label)
+    })
+  }
+
+  syncThemeButtons(window.__themeControl?.isDark() ?? document.documentElement.classList.contains('dark'))
+
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const isDark = window.__themeControl?.toggle() ?? document.documentElement.classList.toggle('dark')
+      syncThemeButtons(isDark)
+    })
+  })
+
+  window.addEventListener('theme:change', () => {
+    syncThemeButtons(window.__themeControl?.isDark() ?? document.documentElement.classList.contains('dark'))
+  })
+</script>
+
+<style>
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    color: inherit;
+    background: transparent;
+    cursor: pointer;
+    transition:
+      color 300ms ease-in-out,
+      background-color 300ms ease-in-out;
+  }
+
+  .theme-toggle:hover {
+    color: var(--uno-colors-background);
+    background-color: var(--uno-colors-primary);
+  }
+
+  .theme-toggle:focus-visible {
+    outline: 2px solid var(--uno-colors-primary);
+    outline-offset: 2px;
+  }
+
+  .ink-icon {
+    width: 1.45rem;
+    height: 1.45rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.15;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .icon-sun {
+    display: none;
+  }
+
+  :global(html.dark) .icon-sun {
+    display: block;
+  }
+
+  :global(html.dark) .icon-moon {
+    display: none;
+  }
+</style>

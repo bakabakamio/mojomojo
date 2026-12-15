@@ -1,0 +1,17 @@
+---
+import { homeLinks } from '~/.config/homeLinks'
+import ProjectGallery from '~/components/ProjectGallery.astro'
+import SectionTitle from '~/components/SectionTitle.astro'
+import LayoutDefault from '~/layouts/LayoutDefault.astro'
+import { getPostsBySection } from '~/utils'
+
+const posts = await getPostsBySection('projects')
+---
+
+<LayoutDefault>
+  <SectionTitle slot="section-heading" lang={homeLinks.projects.lang}>
+    {homeLinks.projects.name}
+    <span slot="subtitle" lang="en">Oops, I made a thing.</span>
+  </SectionTitle>
+  <ProjectGallery posts={posts} />
+</LayoutDefault>

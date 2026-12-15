@@ -7,7 +7,7 @@ export const userConfig: Partial<UserConfig> = {
     author: 'bakamio',
     description: 'bakamio的个人博客',
     website: 'https://mojo-mojo.vercel.app/',
-    pageSize: 10,
+
     socialLinks: [
       {
         name: 'github',
@@ -17,30 +17,25 @@ export const userConfig: Partial<UserConfig> = {
         name: 'rss',
         href: '/atom.xml',
       },
+      {
+        name: 'mail',
+        href: 'mailto:hellomio@foxmail.com',
+      },
     ],
     navLinks: [
       {
         name: 'Posts',
-        href: '/',
-      },
-      {
-        name: 'Archive',
-        href: '/archive',
-      },
-      {
-        name: 'Categories',
-        href: '/categories',
+        href: '/articles/',
       },
       {
         name: 'About',
         href: '/about',
       },
     ],
-    categoryMap: [],
-    footer: ['© %year <a target="_blank" href="%website">%author</a> ♥︎'],
+    footer: ['© %year <a target="_blank" href="%website">%author</a>'],
   },
   appearance: {
-    theme: 'system',
+    theme: 'light',
     locale: 'zh-cn',
     colorsLight: {
       primary: '#515251',

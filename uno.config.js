@@ -77,7 +77,7 @@ export default defineConfig({
     colors: { ...colorsLight, shadow: '#0000000A' },
     fontFamily: fonts,
   },
-  shortcuts: [['post-title', 'text-5 font-bold lh-7.5 m-0']],
+  shortcuts: [['post-title', 'text-4.5 font-medium lh-7 m-0']],
   transformers: [transformerDirectives(), transformerVariantGroup()],
   safelist: [
     ...themeConfig.site.socialLinks.map(social => `i-mdi-${social.name}`),

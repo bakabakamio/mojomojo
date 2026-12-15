@@ -1,0 +1,51 @@
+---
+import { homeLinks } from '~/.config/homeLinks'
+import SectionTitle from '~/components/SectionTitle.astro'
+import LayoutDefault from '~/layouts/LayoutDefault.astro'
+import LayoutPost from '~/layouts/LayoutPost.astro'
+import { eagerListEntries, getPostDescription, getPostsBySection, withYearMarkers } from '~/utils'
+
+const posts = await getPostsBySection('articles', true)
+posts.sort(
+  (a, b) =>
+    b.data.pubDate.getFullYear() - a.data.pubDate.getFullYear() ||
+    Number(Boolean(b.data.pin)) - Number(Boolean(a.data.pin)),
+)
+const timeline = withYearMarkers(posts)
+---
+
+<LayoutDefault>
+  <SectionTitle slot="section-heading" lang={homeLinks.articles.lang}>
+    {homeLinks.articles.name}
+    <span slot="subtitle" lang="zh-Hant">想寫的時候偶爾會寫</span>
+  </SectionTitle>
+  <section id="articles" flex="~ col gap-7.5">
+    {
+      timeline.map(({ post, year, startsYear }, index) => (
+        <>
+          {startsYear && (
+            <div class="prose">
+              <h2 class="article-year" id={`year-${year}`} tabindex="-1">
+                {year}
+              </h2>
+            </div>
+          )}
+          <div class:list={[{ 'deferred-entry': index >= eagerListEntries }]}>
+            <LayoutPost post={post} date={post.data.pubDate}>
+              <p class="line-clamp-4">{getPostDescription(post)}</p>
+            </LayoutPost>
+          </div>
+        </>
+      ))
+    }
+  </section>
+</LayoutDefault>
+
+<style>
+  #articles .article-year {
+    margin: 0;
+    font-family: var(--site-lettering);
+    font-size: 1.125rem;
+    scroll-margin-block-start: 4.5rem;
+  }
+</style>

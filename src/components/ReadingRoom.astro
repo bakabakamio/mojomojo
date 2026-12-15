@@ -1,0 +1,18 @@
+---
+import { homeLinks } from '~/.config/homeLinks'
+import room from '~/assets/room/reading-room.webp'
+import books from '~/assets/room/books.webp'
+import diary from '~/assets/room/diary.webp'
+import computer from '~/assets/room/computer.webp'
+import portrait from '~/assets/room/portrait.webp'
+import IllustratedNavigation from '~/components/IllustratedNavigation.astro'
+
+const objects = [
+  { ...homeLinks.articles, image: books, x: 26, y: 65, width: 22, labelX: 30 },
+  { ...homeLinks.journal, image: diary, x: 44, y: 70, width: 14, labelGap: 'clamp(.65rem, 4cqi, 2rem)' },
+  { ...homeLinks.projects, image: computer, x: 62, y: 64, width: 17, labelX: 46, labelGap: '.55rem' },
+  { ...homeLinks.about, image: portrait, x: 77, y: 59, width: 11, labelGap: '.55rem' },
+]
+---
+
+<IllustratedNavigation label="书房" scene={room} objects={objects} />

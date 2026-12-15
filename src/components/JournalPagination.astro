@@ -1,0 +1,119 @@
+---
+import FlowerIcon from './FlowerIcon.astro'
+
+interface Props {
+  prevUrl?: string
+  prevLabel?: string
+  nextUrl?: string
+  nextLabel?: string
+  backUrl?: string
+}
+
+const { prevUrl, prevLabel, nextUrl, nextLabel, backUrl = '/mabataki/' } = Astro.props
+---
+
+<nav class="journal-pagination" aria-label="瞬 · 随记导航">
+  {
+    prevUrl ? (
+      <a class="journal-arrow journal-arrow--prev not-underline-hover" href={prevUrl} aria-label={prevLabel}>
+        <FlowerIcon stem />
+      </a>
+    ) : (
+      <span class="journal-arrow journal-arrow--prev is-disabled" aria-hidden="true">
+        <FlowerIcon stem />
+      </span>
+    )
+  }
+
+  <a class="journal-back not-underline-hover" href={backUrl} aria-label="返回 瞬 目录">
+    <span class="ink-underline">back</span>
+  </a>
+
+  {
+    nextUrl ? (
+      <a class="journal-arrow journal-arrow--next not-underline-hover" href={nextUrl} aria-label={nextLabel}>
+        <FlowerIcon stem />
+      </a>
+    ) : (
+      <span class="journal-arrow journal-arrow--next is-disabled" aria-hidden="true">
+        <FlowerIcon stem />
+      </span>
+    )
+  }
+</nav>
+
+<style>
+  .journal-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-block: 3rem 1.5rem;
+  }
+
+  .journal-back {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+    font-family: var(--site-lettering);
+    font-size: 1.125rem;
+    letter-spacing: 0.25em;
+    text-indent: 0.25em;
+    color: inherit;
+  }
+
+  .journal-arrow {
+    position: fixed;
+    inset-block-start: 50%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    height: 2.75rem;
+    color: inherit;
+    transform: translateY(-50%);
+    transition:
+      opacity 180ms ease,
+      transform 180ms ease;
+  }
+
+  .journal-arrow--prev {
+    inset-inline-start: clamp(0.4rem, 3.5vw, 3.5rem);
+  }
+
+  .journal-arrow--next {
+    inset-inline-end: clamp(0.4rem, 3.5vw, 3.5rem);
+  }
+
+  .journal-arrow--prev :global(.flower-icon) {
+    transform: scaleX(-1);
+  }
+
+  a.journal-arrow:hover,
+  a.journal-arrow:focus-visible {
+    opacity: 0.68;
+  }
+
+  .is-disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    a.journal-arrow--prev:hover {
+      transform: translateY(-50%) translateX(-3px);
+    }
+
+    a.journal-arrow--next:hover {
+      transform: translateY(-50%) translateX(3px);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .journal-arrow :global(.flower-icon.with-stem) {
+      width: 2.5rem;
+      height: 1.55rem;
+    }
+  }
+</style>

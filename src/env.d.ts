@@ -14,3 +14,10 @@ interface ImportMetaEnv {
 interface ImportMeta {
   readonly env: ImportMetaEnv
 }
+
+interface Window {
+  __themeControl?: {
+    isDark: () => boolean
+    toggle: () => boolean
+  }
+}

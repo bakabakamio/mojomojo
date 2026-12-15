@@ -1,8 +1,7 @@
 ---
 title: "OCD 15 周年"
 pubDate: "2024-05-14"
-categories:
-  - 瞬
+section: journal
 ---
 
 给自己制定了做事的 3 项准则，假如有符合其中一样，那么这件事就值得去做：

@@ -1,0 +1,82 @@
+---
+import { Image } from 'astro:assets'
+import type { Post } from '~/types'
+import { getPostDescription } from '~/utils'
+
+interface Props {
+  posts: Post[]
+}
+
+const { posts } = Astro.props
+---
+
+<style is:inline>
+  .project-gallery {
+    display: grid;
+    gap: 2.5rem;
+    max-width: 56rem;
+    margin-inline: auto;
+  }
+
+  .project-gallery .project {
+    display: grid;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    text-align: center;
+  }
+
+  .project-gallery .project:is(:hover, :focus-visible) .post-title {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .project-gallery .project-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 19rem;
+    object-fit: contain;
+  }
+
+  .project-gallery p {
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    margin-top: 0.6rem;
+  }
+
+  @media (min-width: 48rem) {
+    .project-gallery .project {
+      text-align: start;
+    }
+
+    .project-gallery .project.has-banner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(1.5rem, 4vw, 3rem);
+    }
+  }
+</style>
+
+<div class="project-gallery">
+  {
+    posts.map((post) => (
+      <article>
+        <a class:list={['project not-underline-hover', { 'has-banner': post.data.banner }]} href={`/posts/${post.id}/`}>
+          {post.data.banner && (
+            <Image
+              src={post.data.banner}
+              width={Math.min(720, post.data.banner.width)}
+              alt=""
+              class="project-image"
+              loading="eager"
+            />
+          )}
+          <div>
+            <h2 class="post-title">{post.data.title}</h2>
+            <p>{getPostDescription(post)}</p>
+          </div>
+        </a>
+      </article>
+    ))
+  }
+</div>

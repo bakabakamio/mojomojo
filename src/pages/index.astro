@@ -1,0 +1,28 @@
+---
+import Kissaten from '~/components/Kissaten.astro'
+import ReadingRoom from '~/components/ReadingRoom.astro'
+import LayoutDefault from '~/layouts/LayoutDefault.astro'
+---
+
+<LayoutDefault homepage>
+  <div class="homepage-scene homepage-scene--light">
+    <ReadingRoom />
+  </div>
+  <div class="homepage-scene homepage-scene--dark">
+    <Kissaten priority={false} />
+  </div>
+</LayoutDefault>
+
+<style>
+  .homepage-scene--dark {
+    display: none;
+  }
+
+  :global(html.dark) .homepage-scene--light {
+    display: none;
+  }
+
+  :global(html.dark) .homepage-scene--dark {
+    display: block;
+  }
+</style>

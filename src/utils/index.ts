@@ -4,45 +4,23 @@ import dayjs from 'dayjs'
 import MarkdownIt from 'markdown-it'
 import sanitizeHtml from 'sanitize-html'
 
-let _categoriesPromise: Promise<Map<string, Post[]>> | undefined
-
-export async function getCategories() {
-  if (!_categoriesPromise || !import.meta.env.PROD) {
-    _categoriesPromise = (async () => {
-      const posts = await getPosts()
-      const categories = new Map<string, Post[]>()
-
-      for (const post of posts) {
-        if (post.data.categories) {
-          for (const c of post.data.categories) {
-            const posts = categories.get(c) || []
-            posts.push(post)
-            categories.set(c, posts)
-          }
-        }
-      }
-
-      return categories
-    })()
-  }
-  return _categoriesPromise
-}
-
 let _postsPromise: Promise<Post[]> | undefined
 let _sortedPosts: Post[] | undefined
-let _sortedArchivePosts: Post[] | undefined
+let _postsByPublicationDate: Post[] | undefined
+
+export const eagerListEntries = 10
 
 // ⚡ Bolt: Cache the posts collection promise to avoid repeated filesystem reads and parsing during the build process.
 // Caching the promise prevents cache stampedes during parallel static generation.
 // ⚡ Bolt: Also cache the sorted and filtered results. This avoids O(N log N) sort and O(N) filter on every call.
-export async function getPosts(isArchivePage = false) {
+export async function getPosts(byPublicationDate = false) {
   if (!_postsPromise || !import.meta.env.PROD) {
     _postsPromise = getCollection('posts')
     _sortedPosts = undefined
-    _sortedArchivePosts = undefined
+    _postsByPublicationDate = undefined
   }
 
-  const getSortedAndFiltered = async (archive: boolean) => {
+  const getSortedAndFiltered = async (published: boolean) => {
     const cachedPosts = await _postsPromise!
 
     // ⚡ Bolt: Optimize by filtering drafts BEFORE sorting to reduce the array size for the sort operation.
@@ -53,8 +31,8 @@ export async function getPosts(isArchivePage = false) {
     // ⚡ Bolt: Optimize sorting by replacing dayjs() parsing with native Date.valueOf()
     // This avoids O(N log N) object allocations and significantly speeds up the sort comparison
     posts.sort((a: Post, b: Post) => {
-      if (archive) {
-        return a.data.pubDate.valueOf() < b.data.pubDate.valueOf() ? 1 : -1
+      if (published) {
+        return b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
       }
 
       const aDate = a.data.modDate ?? a.data.pubDate
@@ -66,17 +44,30 @@ export async function getPosts(isArchivePage = false) {
     return posts
   }
 
-  if (isArchivePage) {
-    if (!_sortedArchivePosts || !import.meta.env.PROD) {
-      _sortedArchivePosts = await getSortedAndFiltered(true)
+  if (byPublicationDate) {
+    if (!_postsByPublicationDate || !import.meta.env.PROD) {
+      _postsByPublicationDate = await getSortedAndFiltered(true)
     }
-    return [..._sortedArchivePosts]
+    return [..._postsByPublicationDate]
   }
 
   if (!_sortedPosts || !import.meta.env.PROD) {
     _sortedPosts = await getSortedAndFiltered(false)
   }
   return [..._sortedPosts]
+}
+
+export async function getPostsBySection(section: Post['data']['section'], byPublicationDate = false) {
+  const posts = await getPosts(byPublicationDate)
+  return posts.filter(post => post.data.section === section)
+}
+
+export function withYearMarkers(posts: Post[]) {
+  return posts.map((post, index) => {
+    const year = post.data.pubDate.getFullYear()
+    const startsYear = year !== posts[index - 1]?.data.pubDate.getFullYear()
+    return { post, year, startsYear }
+  })
 }
 
 const parser = new MarkdownIt()
@@ -135,12 +126,4 @@ export function formatDate(date: Date, format: string = 'YYYY-MM-DD') {
     return `${month}-${day}`
   }
   return dayjs(date).format(format)
-}
-
-export function getPathFromCategory(
-  category: string,
-  category_map: { name: string, path: string }[],
-) {
-  const mappingPath = category_map.find(l => l.name === category)
-  return mappingPath ? mappingPath.path : category
 }

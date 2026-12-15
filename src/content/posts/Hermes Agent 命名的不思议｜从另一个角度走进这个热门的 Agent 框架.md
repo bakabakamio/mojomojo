@@ -1,8 +1,6 @@
 ---
 title: Hermes Agent 命名的不思议｜从另一个角度走进这个热门的 Agent 框架
 pubDate: 2026-05-08
-categories:
-  - 阅读边角料
 ---
 
 > 这是「阅读边角料」系列的第二篇。

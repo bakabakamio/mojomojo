@@ -34,10 +34,9 @@ export interface ConfigSite {
   author: string
   description: string
   website: string
-  pageSize: number
+
   socialLinks: { name: string, href: string }[]
   navLinks: { name: string, href: string }[]
-  categoryMap: { name: string, path: string }[]
   footer: string[]
 }
 

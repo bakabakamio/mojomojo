@@ -1,8 +1,7 @@
 ---
 title: "Moon Flyby"
 pubDate: "2026-04-07"
-categories:
-  - Reflection
+section: journal
 ---
 
 今天凌晨看了 Artemis 2 的 Moon Flyby 直播。

@@ -1,0 +1,23 @@
+---
+interface Props {
+  character?: string
+  name: string
+  lang: string
+}
+
+const { character, name, lang } = Astro.props
+---
+
+<span class="navigation-label">
+  {
+    character && (
+      <>
+        <span lang="ja">{character}</span>
+        <span class="navigation-dot" aria-hidden="true">
+          ·
+        </span>
+      </>
+    )
+  }
+  <span lang={lang}>{name}</span>
+</span>

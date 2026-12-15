@@ -1,27 +1,26 @@
 ---
 import type { Post } from '~/types'
 import { formatDate } from '~/utils'
-import PostCategory from './PostCategory.astro'
 
 interface Props {
   post: Post
+  date?: Date
 }
 
-const { post } = Astro.props
-const { translate: t } = Astro.locals
-
-const categoryList = post.data.categories ?? []
+const { post, date = post.data.modDate ?? post.data.pubDate } = Astro.props
 ---
 
 <header flex="~ col gap-2">
-  <h1 class="post-title">
-    <a class="not-prose" href={`/posts/${post.id}/`}>{post.data.title}</a>
-  </h1>
+  {
+    post.data.title && (
+      <h1 class="post-title">
+        <a class="not-prose" href={`/posts/${post.id}/`}>
+          {post.data.title}
+        </a>
+      </h1>
+    )
+  }
   <div class="text-3.5">
-    <span>{t(post.data.modDate ? 'updated_at' : 'posted_at')}</span>
-    <time datetime={(post.data.modDate ?? post.data.pubDate).toISOString()}
-      >{formatDate(post.data.modDate ?? post.data.pubDate)}</time
-    >
-    {categoryList.map((category) => <PostCategory category={category} />)}
+    <time class="post-date" datetime={date.toISOString()}>{formatDate(date)}</time>
   </div>
 </header>

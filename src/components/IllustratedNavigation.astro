@@ -1,0 +1,120 @@
+---
+import type { ImageMetadata } from 'astro'
+import NavigationLabel from './NavigationLabel.astro'
+
+interface Props {
+  label: string
+  scene: ImageMetadata
+  priority?: boolean
+  objects: ({
+    character?: string
+    name: string
+    lang: string
+    href: string
+    // x and y are scene percentages measured at the object's bottom center.
+    x: number
+    y: number
+    width: number
+    labelX?: number
+    labelGap?: string
+  } & ({ image: ImageMetadata; height?: never } | { image?: never; height: number }))[]
+}
+
+const { label, scene, priority = true, objects } = Astro.props
+---
+
+<nav class="room" aria-label={label}>
+  <img
+    class="scene"
+    src={scene.src}
+    width={scene.width}
+    height={scene.height}
+    alt=""
+    fetchpriority={priority ? 'high' : undefined}
+  />
+  {
+    objects.map(({ character, name, lang, href, image, x, y, width, height, labelX = 50, labelGap = '.2rem' }) => (
+      <a
+        class:list={['room-object not-underline-hover', { 'scene-object': !image }]}
+        href={href}
+        style={{
+          '--x': `${x}%`,
+          '--y': `${y}%`,
+          '--width': `${width}%`,
+          '--height': height === undefined ? undefined : `${(height * scene.height) / scene.width}cqi`,
+          '--label-x': `${labelX}%`,
+          '--label-gap': labelGap,
+        }}
+      >
+        {image && <img src={image.src} width={image.width} height={image.height} alt="" />}
+        <span class="room-label ink-underline">
+          <NavigationLabel character={character} name={name} lang={lang} />
+        </span>
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .room {
+    position: relative;
+    width: min(100%, 50rem);
+    margin-inline: auto;
+    container-type: inline-size;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .room-object {
+    position: absolute;
+    inset-inline-start: var(--x);
+    inset-block-start: var(--y);
+    width: var(--width);
+    transform: translate(-50%, -100%);
+    color: #24291f;
+    outline-offset: 3px;
+  }
+  .room-object:focus-visible {
+    outline: 2px solid currentColor;
+    border-radius: 0.25rem;
+  }
+  .scene-object {
+    height: var(--height);
+  }
+  .room-label {
+    position: absolute;
+    inset-inline-start: var(--label-x);
+    inset-block-end: calc(100% + var(--label-gap));
+    transform: translateX(-50%);
+    padding: 0.1rem 0.25rem;
+    white-space: nowrap;
+    font-size: clamp(0.875rem, 2.7cqi, 1.25rem);
+    text-shadow: 0 1px 2px #faf1dd;
+  }
+  .scene-object .room-label {
+    inset-block: calc(100% + var(--label-gap)) auto;
+  }
+  .room-label :global(.navigation-label) {
+    display: grid;
+    justify-items: center;
+  }
+  .room-label :global(.navigation-dot) {
+    display: none;
+  }
+  @media (max-width: 36rem) {
+    .room-label {
+      font-size: clamp(0.75rem, 3.2cqi, 0.875rem);
+      line-height: 1.2;
+    }
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .room-object img {
+      transition: transform 160ms ease;
+    }
+    .room-object:hover img {
+      transform: translateY(-3px);
+    }
+  }
+</style>

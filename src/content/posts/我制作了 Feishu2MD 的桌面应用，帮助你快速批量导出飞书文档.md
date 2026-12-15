@@ -1,8 +1,9 @@
 ---
 title: 我制作了 Feishu2MD 的桌面应用，帮助你快速批量导出飞书文档
 pubDate: 2026-05-04
-categories:
-  - Oops, I made a thing.
+description: 把飞书文档、文件夹和知识库批量导出成 Markdown 的桌面工具。
+banner: ./images/2e90c6fe-b59c-494c-9287-4f07baf49ae2.png
+section: projects
 ---
 
 > **太长不看版**：

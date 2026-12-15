@@ -1,0 +1,271 @@
+---
+import coffee from '~/assets/journal-coffee.png'
+import car from '~/assets/journal-car.png'
+import piano from '~/assets/journal-piano.png'
+import cherries from '~/assets/journal-cherries.png'
+import camera from '~/assets/journal-camera.png'
+import toast from '~/assets/journal-toast.png'
+import lamp from '~/assets/journal-lamp.png'
+import wateringcan from '~/assets/journal-watering-can.png'
+import ink from '~/assets/journal-ink.png'
+import boat from '~/assets/journal-boat.png'
+import { Image } from 'astro:assets'
+import type { Post } from '~/types'
+import { eagerListEntries, formatDate, getPostDescription, withYearMarkers } from '~/utils'
+import FlowerIcon from './FlowerIcon.astro'
+
+interface Props {
+  posts: Post[]
+}
+
+const stickers = [car, coffee, piano, cherries, camera, toast, lamp, wateringcan, ink, boat]
+// The transparent canvases are equal. The denser silhouettes need less visual weight.
+const stickerScales = new Map([
+  [cherries, 0.78],
+  [toast, 0.82],
+  [piano, 0.9],
+  [camera, 0.94],
+])
+const entries = withYearMarkers(Astro.props.posts).map(({ post, year, startsYear }) => {
+  const excerpt = getPostDescription(post).trim().replace(/\s+/g, ' ')
+  return { post, year, startsYear, excerpt, href: `/posts/${post.id}/` }
+})
+---
+
+<mabataki-journal class="journal">
+  <div class="leaves" role="region" aria-label="瞬 · 随记" tabindex="0">
+    <Image class="divider" src={stickers[0]} alt="" width={128} />
+    {
+      entries.map(({ post, year, startsYear, excerpt, href }, index) => {
+        const sticker = stickers[(index + 1) % stickers.length]
+        return (
+          <>
+            <article
+              class:list={[{ 'deferred-entry': index >= eagerListEntries }]}
+              id={startsYear ? `year-${year}` : undefined}
+              tabindex={startsYear ? -1 : undefined}
+            >
+              <a
+                class="card not-underline-hover"
+                href={href}
+                aria-label={post.data.title || formatDate(post.data.pubDate)}
+              >
+                {post.data.title && <h2>{post.data.title}</h2>}
+                <time class="date post-date" datetime={post.data.pubDate.toISOString()}>
+                  {formatDate(post.data.pubDate, 'YYYY.MM.DD ddd')}
+                </time>
+                {post.data.banner && <Image src={post.data.banner} alt="" class="cover" loading="lazy" />}
+                <p>{excerpt}</p>
+              </a>
+            </article>
+            <Image
+              class="divider"
+              src={sticker}
+              alt=""
+              width={128}
+              loading="lazy"
+              style={{ '--sticker-scale': stickerScales.get(sticker) ?? 1 }}
+            />
+          </>
+        )
+      })
+    }
+  </div>
+  <div class="arrows">
+    <button type="button" aria-label="向前翻阅" disabled><FlowerIcon stem /></button>
+    <button type="button" aria-label="向后翻阅"><FlowerIcon stem /></button>
+  </div>
+</mabataki-journal>
+<script>
+  class MabatakiJournal extends HTMLElement {
+    private listeners?: AbortController
+    private resizeObserver?: ResizeObserver
+
+    connectedCallback() {
+      const strip = this.querySelector<HTMLElement>('.leaves')
+      const [prev, next] = Array.from(this.querySelectorAll('button'))
+      if (!strip || !prev || !next) {
+        return
+      }
+
+      this.listeners = new AbortController()
+      const { signal } = this.listeners
+
+      const update = () => {
+        prev.disabled = strip.scrollLeft < 2
+        next.disabled = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 2
+      }
+
+      const scroll = (direction: number) => {
+        strip.scrollBy({
+          left: direction * strip.clientWidth * 0.7,
+          behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+        })
+      }
+
+      prev.addEventListener('click', () => scroll(-1), { signal })
+      next.addEventListener('click', () => scroll(1), { signal })
+      strip.addEventListener('scroll', update, { passive: true, signal })
+      this.resizeObserver = new ResizeObserver(update)
+      this.resizeObserver.observe(strip)
+      update()
+    }
+
+    disconnectedCallback() {
+      this.listeners?.abort()
+      this.resizeObserver?.disconnect()
+    }
+  }
+
+  if (!customElements.get('mabataki-journal')) {
+    customElements.define('mabataki-journal', MabatakiJournal)
+  }
+</script>
+
+<style>
+  .journal {
+    display: block;
+    max-width: 37rem;
+    margin-inline: auto;
+  }
+  article {
+    position: relative;
+    padding-block: 0.5rem 1.5rem;
+    scroll-margin-block-start: 4.5rem;
+    scroll-margin-inline-start: 1rem;
+  }
+  .date {
+    font-size: 0.83rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .card h2 {
+    font-size: 1.125rem;
+    margin-block: 0.4rem;
+  }
+  p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    line-height: 1.9;
+    margin-top: 0.55rem;
+  }
+  .cover {
+    max-width: 100%;
+    height: auto;
+    margin-block: 1rem;
+  }
+  .divider {
+    display: block;
+    width: 6rem;
+    height: auto;
+    margin: 1.8rem auto 0;
+    filter: saturate(0.65);
+    opacity: 0.92;
+    transform: scale(var(--sticker-scale, 1));
+  }
+  .leaves:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+  }
+  .arrows {
+    display: none;
+  }
+  @media (min-width: 64rem) {
+    :global(body.site-page:has(.journal)) {
+      max-width: none;
+      padding: 0;
+    }
+    :global(body:has(.journal) > .site-header) {
+      padding: 4vh 2vw 2rem;
+    }
+    :global(body:has(.journal) > main) {
+      padding: 0;
+    }
+    :global(body:has(.journal) > footer) {
+      padding: 1rem 2vw;
+    }
+    .journal {
+      max-width: none;
+    }
+    .leaves {
+      display: flex;
+      align-items: flex-start;
+      overflow-x: auto;
+      margin-inline-start: 10rem;
+      padding: clamp(4rem, 21vh, 13rem) 0 2rem;
+      scrollbar-width: none;
+    }
+    .leaves::before {
+      content: '';
+      flex: 0 0 clamp(1rem, 12vw, 14rem);
+    }
+    article {
+      flex: 0 0 clamp(12rem, 16.5vw, 17rem);
+      min-width: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .card h2 {
+      font-size: 0.9375rem;
+      margin: 0;
+    }
+    .date {
+      font-size: 0.72rem;
+    }
+    p {
+      text-align: start;
+      font-size: 0.87rem;
+      margin-top: 1.3rem;
+    }
+    .divider {
+      flex: none;
+      width: clamp(5.5rem, 8.5vw, 7rem);
+      margin: -0.6rem 1.8vw 0;
+    }
+    .cover {
+      display: block;
+      width: auto;
+      max-height: 8rem;
+      margin-inline: auto;
+    }
+    .arrows {
+      display: flex;
+      justify-content: end;
+      gap: 0.6rem;
+      padding: 0.5rem 3vw;
+    }
+    button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 2.75rem;
+      height: 2.75rem;
+      cursor: pointer;
+    }
+    button:first-child :global(.flower-icon) {
+      transform: scaleX(-1);
+    }
+    button:enabled:hover {
+      opacity: 0.68;
+    }
+    button:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+  }
+  .card {
+    display: block;
+    color: inherit;
+  }
+  .card h2 {
+    font-weight: 500;
+  }
+  .card p {
+    font-size: 0.9375rem;
+    line-height: 1.75;
+  }
+  .card:hover h2 {
+    opacity: 0.78;
+  }
+</style>

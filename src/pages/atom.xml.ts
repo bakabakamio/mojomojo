@@ -4,7 +4,7 @@ import rss from '@astrojs/rss'
 import MarkdownIt from 'markdown-it'
 import sanitizeHtml from 'sanitize-html'
 import { themeConfig } from '~/.config'
-import { getPosts } from '~/utils'
+import { formatDate, getPosts } from '~/utils'
 
 const parser = new MarkdownIt()
 const { title, description, website, author } = themeConfig.site
@@ -34,11 +34,10 @@ function getPostItem(post: Post) {
     link: `/posts/${post.id}/`,
     author: post.data.author ?? author,
     content: getPostContent(post),
-    title: post.data.title,
+    title: post.data.title || formatDate(post.data.pubDate),
     pubDate: post.data.pubDate,
     description: post.data.description,
     customData: post.data.customData,
-    categories: post.data.categories,
     commentsUrl: post.data.commentsUrl,
     source: post.data.source,
     enclosure: post.data.enclosure,

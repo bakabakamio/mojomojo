@@ -1,13 +1,27 @@
 :root {
   --uno-colors-primary: theme('colors.primary');
   --uno-colors-background: theme('colors.background');
-  --uno-fonts-ui: theme('fontFamily.ui');
   --uno-colors-shadow: theme('colors.shadow');
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 160ms;
+    animation-timing-function: ease-out;
+  }
+}
+
 html {
   --at-apply: antialiased;
-  --at-apply: 'bg-background c-primary font-ui text-shadow-color-shadow';
+  --at-apply: 'bg-background c-primary text-shadow-color-shadow';
 
+  font-size: 110%;
+  font-family: var(--site-lettering);
   text-shadow: 1px 1px 1px var(--uno-colors-shadow);
   background-size: 7px 7px;
   background-image: linear-gradient(to right, var(--uno-colors-shadow) 1px, transparent 1px),
@@ -18,9 +32,184 @@ html {
   --at-apply: 'focus-visible:(outline-2 outline-offset-2 outline-primary)';
 }
 
-:where(a):not(.not-underline-hover) {
+:where(a):not(.not-underline-hover, .footer-credit a) {
   --at-apply: 'p-1.5px';
-  --at-apply: 'decoration-underline decoration-0.1em decoration-offset-2px';
+  text-decoration: none;
   --at-apply: 'ease-in-out duration-300ms';
-  --at-apply: 'hover:(c-background bg-primary decoration-primary)';
+}
+
+:where(a):not(.not-underline-hover, .footer-credit a):hover {
+  --at-apply: 'c-background bg-primary decoration-primary';
+}
+
+.footer-credit a {
+  position: relative;
+}
+
+:is(.ink-underline, .footer-credit a)::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0.15em;
+  inset-block-end: -0.1em;
+  border-block-end: 0.1em dashed currentColor;
+  transform: rotate(-3deg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+a:is(:hover, :focus-visible) :where(.ink-underline)::after,
+.footer-credit a:is(:hover, :focus-visible)::after {
+  opacity: 1;
+}
+
+@font-face {
+  font-family: 'Yomogi';
+  src: url('/fonts/yomogi-site.woff2?v=2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Resource Han Rounded';
+  src: url('/fonts/resource-han-rounded-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Resource Han Rounded';
+  src: url('/fonts/resource-han-rounded-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('/fonts/space-mono-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --site-lettering: 'Yomogi', var(--body-lettering);
+  --body-lettering: 'Resource Han Rounded', 'Yuanti SC', 'YouYuan', system-ui, sans-serif;
+}
+main {
+  font-family: var(--body-lettering);
+}
+
+main :is(.room-object, .post-date, .journal-back) {
+  font-family: var(--site-lettering);
+}
+
+.deferred-entry {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 9rem;
+}
+
+main .prose {
+  width: 100%;
+  margin-inline: auto;
+  font-size: 0.9375rem;
+}
+
+.prose h1:not(.post-title) {
+  font-size: 1.875rem;
+}
+
+.prose h2:not(.post-title) {
+  font-size: 1.5rem;
+}
+
+.prose h3:not(.post-title) {
+  font-size: 1.1875rem;
+}
+
+.prose h4:not(.post-title) {
+  font-size: 1rem;
+}
+
+.prose :is(strong, b, h1, h2, h3, h4, h5, h6):not(.post-title) {
+  font-weight: 500;
+}
+
+.prose :is(strong, b) {
+  -webkit-text-stroke: 0.2px currentColor;
+}
+
+.prose :is(pre, code) {
+  font-family: 'Space Mono', ui-monospace, monospace;
+}
+
+main :is(.prose, .journal .card) {
+  text-shadow: none;
+}
+
+main :is(.prose, .journal .card) p {
+  color: color-mix(in srgb, var(--uno-colors-primary) 92%, var(--uno-colors-background));
+  font-weight: 400;
+  letter-spacing: 0.035em;
+  line-height: 1.8;
+}
+
+main .prose :is(p, li, blockquote) {
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+main .prose p:not(.line-clamp-4) {
+  margin-block: 2em;
+}
+
+@media (width < 64rem) {
+  .site-page > :is(main, .site-footer) {
+    padding-inline: clamp(1.25rem, 4vw, 2rem);
+  }
+
+  .site-page:has(.journal-pagination) > main {
+    padding-inline: clamp(3.5rem, 12vw, 4.5rem);
+  }
+}
+
+html:has(body.homepage) {
+  background-image: none;
+}
+
+body.homepage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 0.6fr auto auto 1.4fr;
+  height: auto;
+  min-height: 100svh;
+  min-width: 0;
+  padding: 1rem clamp(1rem, 4vw, 3rem) 0;
+  text-shadow: none;
+}
+
+.homepage > header,
+.homepage > main,
+.homepage > footer {
+  grid-column: 1;
+  margin: 0;
+}
+.homepage > header {
+  grid-row: 2;
+}
+.homepage > main {
+  grid-row: 3;
+  overflow: visible;
+  padding: 0;
+  margin-top: clamp(1.5rem, 5vh, 3.5rem);
+}
+.homepage > footer {
+  grid-row: 4;
+  align-self: end;
+}
+.prose a[href] {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.prose header a[href] {
+  text-decoration: none;
 }
