@@ -9,7 +9,9 @@
   "repository": "https://github.com/bakabakamio/mojomojo",
   "scripts": {
     "dev": "astro check && astro dev",
+    "prebuild": "tsx scripts/subset-fonts.ts --skip-if-missing",
     "build": "astro check && astro build",
+    "fonts:subset": "tsx scripts/subset-fonts.ts",
     "preview": "astro preview",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
@@ -58,6 +60,7 @@
     "prettier-plugin-astro": "^0.14.1",
     "sanitize-html": "^2.17.4",
     "simple-git-hooks": "^2.13.0",
+    "subset-font": "^2.10.0",
     "tsx": "^4.20.3",
     "typescript": "~5.8.3",
     "unocss": "^66.3.3",
@@ -68,6 +71,6 @@
     "pre-commit": "pnpm lint-staged"
   },
   "lint-staged": {
-    "*": "eslint --fix"
+    "*.{ts,tsx,js,mjs,astro,css}": "eslint --fix"
   }
 }

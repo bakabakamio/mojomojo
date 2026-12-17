@@ -5,6 +5,8 @@ import LayoutDefault from '~/layouts/LayoutDefault.astro'
 import LayoutPost from '~/layouts/LayoutPost.astro'
 import { eagerListEntries, getPostDescription, getPostsBySection, withYearMarkers } from '~/utils'
 
+const topics = ['Travel', '管理人日記', '新玩意', 'Pro Tips', 'Rabbit Holes'] as const
+
 const posts = await getPostsBySection('articles', true)
 posts.sort(
   (a, b) =>
@@ -17,31 +19,176 @@ const timeline = withYearMarkers(posts)
 <LayoutDefault>
   <SectionTitle slot="section-heading" lang={homeLinks.articles.lang}>
     {homeLinks.articles.name}
-    <span slot="subtitle" lang="zh-Hant">想寫的時候偶爾會寫</span>
   </SectionTitle>
-  <section id="articles" flex="~ col gap-7.5">
-    {
-      timeline.map(({ post, year, startsYear }, index) => (
-        <>
-          {startsYear && (
-            <div class="prose">
-              <h2 class="article-year" id={`year-${year}`} tabindex="-1">
-                {year}
-              </h2>
+  <article-filter class="article-filter-root">
+    <nav class="topic-filter" aria-label="文章分类筛选">
+      <button type="button" class="topic-btn" data-topic="All" aria-pressed="true"> All </button>
+      {
+        topics.map((topic) => (
+          <>
+            <span class="topic-sep" aria-hidden="true">
+              ·
+            </span>
+            <button type="button" class="topic-btn" data-topic={topic} aria-pressed="false">
+              {topic}
+            </button>
+          </>
+        ))
+      }
+    </nav>
+    <section id="articles" flex="~ col gap-7.5">
+      {
+        timeline.map(({ post, year, startsYear }, index) => (
+          <>
+            {startsYear && (
+              <div class="prose year-marker" data-year={year}>
+                <h2 class="article-year" id={`year-${year}`} tabindex="-1">
+                  {year}
+                </h2>
+              </div>
+            )}
+            <div
+              class:list={['article-entry', { 'deferred-entry': index >= eagerListEntries }]}
+              data-topic={post.data.topic ?? ''}
+              data-year={year}
+            >
+              <LayoutPost post={post} date={post.data.pubDate}>
+                <p class="line-clamp-4">{getPostDescription(post)}</p>
+              </LayoutPost>
             </div>
-          )}
-          <div class:list={[{ 'deferred-entry': index >= eagerListEntries }]}>
-            <LayoutPost post={post} date={post.data.pubDate}>
-              <p class="line-clamp-4">{getPostDescription(post)}</p>
-            </LayoutPost>
-          </div>
-        </>
-      ))
-    }
-  </section>
+          </>
+        ))
+      }
+    </section>
+  </article-filter>
 </LayoutDefault>
 
+<script>
+  class ArticleFilter extends HTMLElement {
+    private listeners?: AbortController
+
+    connectedCallback() {
+      this.listeners = new AbortController()
+      const { signal } = this.listeners
+      const buttons = Array.from(this.querySelectorAll<HTMLButtonElement>('.topic-btn'))
+      const entries = Array.from(this.querySelectorAll<HTMLElement>('.article-entry'))
+      const yearMarkers = Array.from(this.querySelectorAll<HTMLElement>('.year-marker'))
+
+      const applyTopic = (topic: string, syncUrl: boolean) => {
+        this.dataset.filtered = String(topic !== 'All')
+        for (const btn of buttons) {
+          btn.setAttribute('aria-pressed', String(btn.dataset.topic === topic))
+        }
+
+        const visibleYears = new Set<string>()
+        for (const entry of entries) {
+          const matched = topic === 'All' || entry.dataset.topic === topic
+          entry.hidden = !matched
+          if (matched && entry.dataset.year) {
+            visibleYears.add(entry.dataset.year)
+          }
+        }
+
+        for (const marker of yearMarkers) {
+          marker.hidden = !visibleYears.has(marker.dataset.year ?? '')
+        }
+
+        if (syncUrl) {
+          const url = new URL(window.location.href)
+          if (topic === 'All') {
+            url.searchParams.delete('topic')
+          }
+          if (topic !== 'All') {
+            url.searchParams.set('topic', topic)
+          }
+          window.history.replaceState({}, '', url)
+        }
+      }
+
+      for (const btn of buttons) {
+        btn.addEventListener(
+          'click',
+          () => {
+            applyTopic(btn.dataset.topic ?? 'All', true)
+          },
+          { signal },
+        )
+      }
+
+      const initial = new URLSearchParams(window.location.search).get('topic')
+      if (initial && buttons.some((btn) => btn.dataset.topic === initial)) {
+        applyTopic(initial, false)
+      }
+    }
+
+    disconnectedCallback() {
+      this.listeners?.abort()
+    }
+  }
+
+  if (!customElements.get('article-filter')) {
+    customElements.define('article-filter', ArticleFilter)
+  }
+</script>
+
 <style>
+  .article-filter-root {
+    display: block;
+  }
+
+  .article-filter-root[data-filtered='true'] :global(.post-topic) {
+    display: none;
+  }
+
+  .topic-filter {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.35rem 0.5rem;
+    margin-block: -1.9rem 2.4rem;
+    font-family: var(--site-lettering);
+    font-size: 1.025rem;
+    -webkit-text-stroke: 0.18px currentColor;
+  }
+
+  .topic-sep {
+    opacity: 0.5;
+    user-select: none;
+  }
+
+  .topic-btn {
+    position: relative;
+    padding: 0.1rem 0.25rem;
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    opacity: 0.78;
+    cursor: pointer;
+    transition: opacity 200ms ease-in-out;
+  }
+
+  .topic-btn:hover,
+  .topic-btn:focus-visible {
+    opacity: 1;
+  }
+
+  .topic-btn[aria-pressed='true'] {
+    opacity: 1;
+    -webkit-text-stroke: 0.3px currentColor;
+  }
+
+  .topic-btn[aria-pressed='true']::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0.15em;
+    inset-block-end: -0.1em;
+    border-block-end: 0.1em dashed currentColor;
+    transform: rotate(-2deg);
+    pointer-events: none;
+  }
+
   #articles .article-year {
     margin: 0;
     font-family: var(--site-lettering);

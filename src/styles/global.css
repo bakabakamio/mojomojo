@@ -64,14 +64,14 @@ a:is(:hover, :focus-visible) :where(.ink-underline)::after,
 
 @font-face {
   font-family: 'Yomogi';
-  src: url('/fonts/yomogi-site.woff2?v=2') format('woff2');
+  src: url('/fonts/yomogi-site.woff2?v=3') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: 'Resource Han Rounded';
-  src: url('/fonts/resource-han-rounded-regular.woff2') format('woff2');
+  src: url('/fonts/resource-han-rounded-regular.woff2?v=2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -79,7 +79,7 @@ a:is(:hover, :focus-visible) :where(.ink-underline)::after,
 
 @font-face {
   font-family: 'Resource Han Rounded';
-  src: url('/fonts/resource-han-rounded-medium.woff2') format('woff2');
+  src: url('/fonts/resource-han-rounded-medium.woff2?v=2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -160,6 +160,45 @@ main .prose :is(p, li, blockquote) {
 
 main .prose p:not(.line-clamp-4) {
   margin-block: 2em;
+}
+
+main .prose img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(72dvh, 42rem);
+  margin-inline: auto;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+main .prose p > :is(img, .dev-img-wrap) + :is(img, .dev-img-wrap) {
+  margin-top: 1.5em;
+}
+
+main .prose figure.prose-figure {
+  margin-block: 2em;
+  margin-inline: 0;
+  text-align: center;
+}
+
+main .prose figure.prose-figure img {
+  margin-block: 0;
+  margin-inline: auto;
+}
+
+main .prose figure.prose-figure figcaption {
+  margin-block-start: 0.65em;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--uno-colors-primary) 68%, var(--uno-colors-background));
+  text-align: center;
+}
+
+main .prose table th {
+  text-align: left;
+  white-space: nowrap;
 }
 
 @media (width < 64rem) {

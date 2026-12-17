@@ -7,6 +7,7 @@ import remarkMath from 'remark-math'
 import UnoCSS from 'unocss/astro'
 import devtoolsJson from 'vite-plugin-devtools-json'
 import { themeConfig } from './src/.config'
+import { rehypeImageCaption } from './src/utils/rehype-image-caption'
 
 // https://astro.build/config
 export default defineConfig({
@@ -33,6 +34,7 @@ export default defineConfig({
     ],
     rehypePlugins: [
       rehypeKatex,
+      rehypeImageCaption,
     ],
     shikiConfig: {
       theme: 'dracula',

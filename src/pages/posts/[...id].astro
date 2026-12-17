@@ -33,6 +33,7 @@ const { entry, prev, next } = Astro.props
 const { Content } = await render(entry)
 const { translate: t } = Astro.locals
 const isJournal = entry.data.section === 'journal'
+const isDev = import.meta.env.DEV
 const prevLabel = prev && `${t('prev_post')} · ${prev.data.title || formatDate(prev.data.pubDate)}`
 const nextLabel = next && `${t('next_post')} · ${next.data.title || formatDate(next.data.pubDate)}`
 
@@ -74,6 +75,13 @@ function getUrl(id: string) {
   }
   <!-- BUG 这里使用 client:visible 会导致构建失败。ref: https://github.com/withastro/astro/issues/7329 -->
   <Comments post={entry} />
+
+  <dialog class="image-lightbox" aria-label="查看大图">
+    <img src="" alt="" />
+    <p class="lightbox-caption"></p>
+  </dialog>
+
+  {isDev && <div id="dev-post-meta" data-slug={entry.id} hidden />}
 </LayoutDefault>
 
 <script>
@@ -111,6 +119,69 @@ function getUrl(id: string) {
     codeBlock.parentNode?.insertBefore(wrapper, codeBlock)
     wrapper.appendChild(codeBlock)
   }
+
+  const lightbox = document.querySelector<HTMLDialogElement>('.image-lightbox')
+  const lightboxImg = lightbox?.querySelector<HTMLImageElement>('img')
+  const lightboxCaption = lightbox?.querySelector<HTMLElement>('.lightbox-caption')
+
+  if (lightbox && lightboxImg && lightboxCaption) {
+    const proseImages = Array.from(document.querySelectorAll<HTMLImageElement>('main .prose img'))
+    for (const img of proseImages) {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.currentSrc || img.src
+        lightboxImg.alt = img.alt
+        const caption = img.closest('figure')?.querySelector('figcaption')?.textContent?.trim() || ''
+        lightboxCaption.textContent = caption
+        lightboxCaption.hidden = !caption
+        lightbox.showModal()
+      })
+    }
+
+    lightbox.addEventListener('click', () => {
+      lightbox.close()
+    })
+  }
+
+  const devMeta = document.querySelector<HTMLElement>('#dev-post-meta')
+  if (devMeta) {
+    const slug = devMeta.dataset.slug || ''
+    const proseImages = Array.from(document.querySelectorAll<HTMLImageElement>('main .prose img'))
+
+    const extractImageId = (img: HTMLImageElement) => {
+      const raw = decodeURIComponent(img.getAttribute('src') || img.src || '')
+      const folderMatch = raw.match(/images\/([^/?#]+)\/([^/?#]+)/)
+      if (folderMatch) {
+        const stem = folderMatch[2].replace(/\.[^.]+$/, '')
+        return `${folderMatch[1]}/${stem}`
+      }
+      const fileMatch = raw.match(/([^/?#]+?)(?:\.[^.?#]+)?(?:[?#]|$)/)
+      return slug && fileMatch ? `${slug}/${fileMatch[1]}` : raw
+    }
+
+    for (const img of proseImages) {
+      const id = extractImageId(img)
+      const shortName = id.split('/').pop() || id
+      const wrap = document.createElement('span')
+      wrap.className = 'dev-img-wrap'
+      img.parentNode?.insertBefore(wrap, img)
+      wrap.appendChild(img)
+
+      const btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'dev-img-copy'
+      btn.textContent = shortName
+      btn.title = `复制 ${id}`
+      btn.addEventListener('click', async (event) => {
+        event.stopPropagation()
+        await navigator.clipboard.writeText(id)
+        btn.textContent = 'Copied!'
+        setTimeout(() => {
+          btn.textContent = shortName
+        }, 1200)
+      })
+      wrap.appendChild(btn)
+    }
+  }
 </script>
 
 <style is:global>
@@ -132,5 +203,69 @@ function getUrl(id: string) {
   .clipboard-copy:hover,
   .clipboard-copy:focus-visible {
     background-color: #30363d;
+  }
+
+  .image-lightbox {
+    margin: auto;
+    padding: 1rem;
+    max-width: 96vw;
+    max-height: 96dvh;
+    border: 0;
+    background: transparent;
+    overflow: visible;
+    cursor: zoom-out;
+  }
+
+  .image-lightbox::backdrop {
+    background: rgb(0 0 0 / 0.78);
+    backdrop-filter: blur(2px);
+  }
+
+  .image-lightbox img {
+    display: block;
+    max-width: 92vw;
+    max-height: 86dvh;
+    width: auto;
+    height: auto;
+    margin-inline: auto;
+    object-fit: contain;
+  }
+
+  .image-lightbox .lightbox-caption {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: #f3ecea;
+    text-align: center;
+    text-shadow: none;
+  }
+
+  .dev-img-wrap {
+    position: relative;
+    display: table;
+    margin-inline: auto;
+    max-width: 100%;
+  }
+
+  .dev-img-copy {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    z-index: 2;
+    padding: 0.2rem 0.5rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background: rgb(0 0 0 / 0.68);
+    color: #fff;
+    font-family: 'Space Mono', ui-monospace, monospace;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    cursor: pointer;
+    opacity: 0.82;
+    transition: opacity 150ms ease;
+  }
+
+  .dev-img-copy:hover {
+    opacity: 1;
   }
 </style>

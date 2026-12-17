@@ -8,6 +8,7 @@ interface Props {
 }
 
 const { post, date = post.data.modDate ?? post.data.pubDate } = Astro.props
+const topic = post.data.topic
 ---
 
 <header flex="~ col gap-2">
@@ -20,7 +21,36 @@ const { post, date = post.data.modDate ?? post.data.pubDate } = Astro.props
       </h1>
     )
   }
-  <div class="text-3.5">
+  <div class="post-meta-row text-3.5">
     <time class="post-date" datetime={date.toISOString()}>{formatDate(date)}</time>
+    {
+      topic && (
+        <a class="post-topic not-prose" href={`/articles/?topic=${encodeURIComponent(topic)}`}>
+          #{topic}
+        </a>
+      )
+    }
   </div>
 </header>
+
+<style>
+  .post-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.75rem;
+  }
+
+  .post-topic {
+    font-family: var(--site-lettering);
+    font-size: 0.92rem;
+    opacity: 0.84;
+    -webkit-text-stroke: 0.28px currentColor;
+    transition: opacity 200ms ease-in-out;
+  }
+
+  .post-topic:hover,
+  .post-topic:focus-visible {
+    opacity: 1;
+  }
+</style>

@@ -24,12 +24,12 @@ const { translate: t } = Astro.locals
 <html lang={lang} class:list={{ dark }}>
   <head>
     <slot name="seo"> <SiteSeo /> </slot>
-    <link rel="preload" href="/fonts/yomogi-site.woff2?v=2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="/fonts/yomogi-site.woff2?v=3" as="font" type="font/woff2" crossorigin="anonymous" />
     {
       !homepage && (
         <link
           rel="preload"
-          href="/fonts/resource-han-rounded-regular.woff2"
+          href="/fonts/resource-han-rounded-regular.woff2?v=2"
           as="font"
           type="font/woff2"
           crossorigin="anonymous"

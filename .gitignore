@@ -3,6 +3,7 @@ dist/
 
 # Generated types and cache
 .astro/
+.cache/
 
 # Dependencies
 node_modules/

@@ -9,6 +9,7 @@ const posts = defineCollection({
       pubDate: z.coerce.date(),
       modDate: z.coerce.date().optional(),
       section: z.enum(['articles', 'journal', 'projects']).default('articles'),
+      topic: z.enum(['Travel', '管理人日記', '新玩意', 'Pro Tips', 'Rabbit Holes']).optional(),
       draft: z.boolean().default(false).optional(),
       description: z.string().optional(),
       customData: z.string().optional(),
