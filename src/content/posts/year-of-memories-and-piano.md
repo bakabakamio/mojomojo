@@ -8,7 +8,7 @@ section: journal
 
 「瞬间记忆」这个 newsletter 的第一期是在 2021 年 11 月 19 日（一年前的今天）发布的。也就是说它一岁了🎉。
 
-![](https://image-qiniu.jellow.site/hedwig/cBgTFNM8Nom8Di_PzE1ra)
+![](./images/year-of-memories-and-piano/image-001.webp)
 
 原本的设定是一个 well-being 主题的金曜新闻报，实际上写成了像是 journal 一样的东西。一年 52 周，我只发布了 24 期（算上这一期是 25），最近更是连续 2 月没有更新。
 
@@ -31,7 +31,7 @@ section: journal
 
 不喜欢那个在 digital 世界的兔子洞跳来跳去的自己，所以我近期有意做了许多 analog 的事情，其中之一便是学习钢琴。触碰实体的琴键，感受到了「身在心在」的踏实感。
 
-![（说是 analog 的事情，但这个钢琴是个数码钢琴🤣）](https://image-qiniu.jellow.site/hedwig/q5TvGhrqGJbHFns09DSge)
+![（说是 analog 的事情，但这个钢琴是个数码钢琴🤣）](./images/year-of-memories-and-piano/image-002.webp)
 
 可以说从来没有摸过钢琴的我，买回家一台数码钢琴。确切来说不是一「台」，因为它是便携式的琴头 + 外配的支架。
 

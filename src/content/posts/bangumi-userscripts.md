@@ -14,7 +14,7 @@ topic: Pro Tips
 
 简单来说，Bangumi 番组计划是一个 <strong>ACG 亚文化资料库</strong>，涵盖动画、漫画、游戏、音乐等各领域，可以在此进行收藏评分、进度管理、话题讨论、维基编辑等。相比偏大众娱乐的豆瓣，Bangumi 在 ACG 方面会显得更专业，也更「宅」。
 
-![来源：网站介绍](./images/bangumi-userscripts/image-009.webp)
+![来源：网站介绍](./images/bangumi-userscripts/image-001.webp)
 
 不过，由于 Bangumi 不是一个商业化的项目，团队规模、历史代码等种种原因，导致它的更新进度比较缓慢，bug/feature 累积一大堆，很多地方会「不那么好用」。这个时候就是广大社区开发者贡献的「用户脚本」大显身手的时候了。<strong>用户脚本通过注入式的 JavaScript 程序，可以为原本的网页带来显示与功能上的增强（比如屏蔽某些模块）。</strong>
 
@@ -33,9 +33,9 @@ topic: Pro Tips
 
 - 对每一个脚本，我都会给到 GitHub 或 Greasy Fork 发布页的链接；发布在 GitHub，点击脚本名称即可安装；发布在 Greasy Fork，点击「安装此脚本」即可安装
 
-![发布在 GitHub，点击脚本名称即可安装](./images/bangumi-userscripts/image-013.webp)
+![发布在 GitHub，点击脚本名称即可安装](./images/bangumi-userscripts/image-002.webp)
 
-![发布在 Greasy Fork，点击「安装此脚本」即可安装](./images/bangumi-userscripts/image-018.webp)
+![发布在 Greasy Fork，点击「安装此脚本」即可安装](./images/bangumi-userscripts/image-003.webp)
 
 - 如果脚本有对应的超合金组件，也会放出组件链接，点击「启用」即可安装
 - 如果有相关站内讨论帖，也会放出链接，可以在讨论帖中联系作者或汇报 bug/feature
@@ -48,7 +48,7 @@ topic: Pro Tips
 
 一般来说，如果你本来就比较熟悉用户脚本，可以直接选择安装脚本的方式；也可以根据需要，脚本和组件搭配使用。
 
-![](./images/bangumi-userscripts/image-029.webp)
+![](./images/bangumi-userscripts/image-004.webp)
 
 让我们进入正题⬇️
 
@@ -70,7 +70,7 @@ Redirect to:
 
 Pattern type: Regular Expression
 
-![](./images/bangumi-userscripts/image-035.webp)
+![](./images/bangumi-userscripts/image-005.webp)
 
 这样，当访问 bangumi.tv 和 chii.in 时，都会被重定向至 bgm.tv。（注：我个人偏好使用 bgm.tv 这个域名，可以自行修改。）
 
@@ -83,7 +83,7 @@ Pattern type: Regular Expression
 - 条目列表：顾名思义，条目以列表形式展现的地方，比如 [排行榜](https://bgm.tv/anime/browser?sort=rank) 和 [目录](https://bgm.tv/index/15045) 都是条目列表
 - 首页、点格子：指的是登录后的主页，因为标记进度是以格子形式展现，所以叫做「点格子」
 
-![首页点格子](./images/bangumi-userscripts/image-022.webp)
+![首页点格子](./images/bangumi-userscripts/image-006.webp)
 
 - 章节：即一部作品的「一话」或「一集」，每一个章节会对应一个 [章节讨论](https://bgm.tv/ep/3354)
 - 吐槽：200 字以内的简评，相当于豆瓣的「短评」，比如这是一个 [吐槽页](https://bgm.tv/subject/253/comments)
@@ -97,11 +97,11 @@ Pattern type: Regular Expression
 
 Bangumi 的分页采用的是「点击进入下一页」的形式。脚本安装后，在有分页的页面，滚动到最下方，分页栏右侧会出现两个按钮。点击「Auto Load Pages」，将会随着鼠标滚动自动加载下一页，类似 infinit scroll（无限滚动）。
 
-![](./images/bangumi-userscripts/image-027.webp)
+![](./images/bangumi-userscripts/image-007.webp)
 
 点击「Load All Pages」，将会一次性自动展开所有页面（建议慎重在几百页的地方使用，比如 [排行榜](https://bgm.tv/anime/browser?sort=rank)）。展开过程中点击「Stop Loading All Pages」将会停止加载。
 
-![](./images/bangumi-userscripts/image-004.webp)
+![](./images/bangumi-userscripts/image-008.webp)
 
 这个脚本单独使用可能没有什么大感觉，不过在配合其他脚本时，能够发挥很大作用。因为按照原有的分页模式，获取的数据也只有当前页的，假设我们使用一个排序脚本，也只能排序当前页；使用自动加载下一页脚本后，能对所有已加载的页面实行排序动作。
 
@@ -113,11 +113,11 @@ Bangumi 的分页采用的是「点击进入下一页」的形式。脚本安装
 
 Bangumi 首页进度管理分为列表模式和平铺模式。点击全部、动画、三次元、书籍，将会切换到对应的条目类型。
 
-![](./images/bangumi-userscripts/image-032.webp)
+![](./images/bangumi-userscripts/image-009.webp)
 
 平铺模式其实有一个 Bug，全部、动画、三次元显示的内容是一样的，也就是说并没有做过滤。安装脚本后，就能解决这个问题了。
 
-![](./images/bangumi-userscripts/image-033.webp)
+![](./images/bangumi-userscripts/image-010.webp)
 
 #### 首页条目智能排序
 
@@ -131,7 +131,7 @@ Bangumi 首页进度管理分为列表模式和平铺模式。点击全部、动
 
 语言描述不太直观，建议安装脚本自行体验一下。效果如图：
 
-![](./images/bangumi-userscripts/image-025.webp)
+![](./images/bangumi-userscripts/image-011.webp)
 
 #### 在格子中标注章节讨论人气
 
@@ -141,7 +141,7 @@ Bangumi 首页进度管理分为列表模式和平铺模式。点击全部、动
 
 脚本安装后，首页右侧会出现设置面板，可更改显示方式和颜色。
 
-![](./images/bangumi-userscripts/image-002.webp)
+![](./images/bangumi-userscripts/image-012.webp)
 
 ### 标签管理
 
@@ -153,7 +153,7 @@ Bangumi 首页进度管理分为列表模式和平铺模式。点击全部、动
 
 另外，Bangumi（不知何时）引入了「仅自己可见」系统，不想公开的收藏可以设置可见范围，但也要一个一个去标记，比较麻烦。
 
-![](./images/bangumi-userscripts/image-011.webp)
+![](./images/bangumi-userscripts/image-013.webp)
 
 安装批量管理脚本后，可以看到标签栏出现了许多新按钮，条目列表也出现了多选框。
 
@@ -166,7 +166,7 @@ Bangumi 首页进度管理分为列表模式和平铺模式。点击全部、动
 
 - 标签名称右侧的「#」「x」按钮，分别代表修改标签名称、删除该标签
 
-![](./images/bangumi-userscripts/image-023.webp)
+![](./images/bangumi-userscripts/image-014.webp)
 
 #### 自动标签系统
 
@@ -176,7 +176,7 @@ Bangumi 首页进度管理分为列表模式和平铺模式。点击全部、动
 
 因为我一般不在 Bangumi 上评分，所以用脚本作者的示意图作为参考。
 
-![来源：脚本原作者](./images/bangumi-userscripts/image-034.webp)
+![来源：脚本原作者](./images/bangumi-userscripts/image-015.webp)
 
 注：配合「[自动加载下一页](https://github.com/bangumi/scripts/tree/master/liaune#自动加载下页)」脚本使用更佳。
 
@@ -186,7 +186,7 @@ Bangumi 站内的 [标签搜索系统](https://bgm.tv/anime/tag) 仅支持单标
 
 点击 [这里](https://bgm.tv/group/topic/365824) 可以查看详细介绍。
 
-![](./images/bangumi-userscripts/image-019.webp)
+![](./images/bangumi-userscripts/image-016.webp)
 
 ### 收视、收藏与进度管理
 
@@ -198,7 +198,7 @@ Bangumi 站内的 [标签搜索系统](https://bgm.tv/anime/tag) 仅支持单标
 
 以 [鲁邦三世 PART6](https://bgm.tv/subject/337430) 为例
 
-![](./images/bangumi-userscripts/image-005.webp)
+![](./images/bangumi-userscripts/image-017.webp)
 
 #### 任意状态启用进度管理
 
@@ -208,7 +208,7 @@ Bangumi 控制了动画和三次元剧集<strong>只有「在看」状态才能�
 
 安装了这个脚本后，只要进入作品的条目页，所有状态下均能启用单集进度管理。（未收藏时虽然也可以管理，但进度不会被显示出来。）
 
-![](./images/bangumi-userscripts/image-021.webp)
+![](./images/bangumi-userscripts/image-018.webp)
 
 #### 简易修改收藏条目
 
@@ -216,11 +216,11 @@ Bangumi 控制了动画和三次元剧集<strong>只有「在看」状态才能�
 
 在自己的看过/读过/玩过/听过页面，如果想修改条目的评分、标签、吐槽，需要点击条目右侧的「修改」按钮，打开编辑框，才能修改。
 
-![](./images/bangumi-userscripts/image-028.webp)
+![](./images/bangumi-userscripts/image-019.webp)
 
 安装脚本后，点击列表顶部的「Edit」即可触发行内编辑，输入框失焦将会自动保存。在想要快速修改的时候非常实用。
 
-![](./images/bangumi-userscripts/image-016.webp)
+![](./images/bangumi-userscripts/image-020.webp)
 
 ### 评分对比与排名、排序
 
@@ -234,11 +234,11 @@ Bangumi 控制了动画和三次元剧集<strong>只有「在看」状态才能�
 
 注：有些动画无法获取评分信息，可能是日文名称不一致，或者搜索过滤处理的问题。
 
-![](./images/bangumi-userscripts/image-007.webp)
+![](./images/bangumi-userscripts/image-021.webp)
 
 另外，脚本使用过程中会产生跨域请求，需要点击同意。
 
-![](./images/bangumi-userscripts/image-030.webp)
+![](./images/bangumi-userscripts/image-022.webp)
 
 #### 条目列表显示排名&排序方式增强
 
@@ -248,7 +248,7 @@ Bangumi 控制了动画和三次元剧集<strong>只有「在看」状态才能�
 
 注：配合「[自动加载下一页](https://github.com/bangumi/scripts/tree/master/liaune#自动加载下页)」脚本使用更佳。
 
-![](./images/bangumi-userscripts/image-006.webp)
+![](./images/bangumi-userscripts/image-023.webp)
 
 #### 条目评论页排序与筛选增强
 
@@ -258,7 +258,7 @@ Bangumi 控制了动画和三次元剧集<strong>只有「在看」状态才能�
 
 注：若要排序多个页面，需配合 [自动加载下一页](https://github.com/bangumi/scripts/tree/master/liaune#自动加载下页) 脚本。
 
-![](./images/bangumi-userscripts/image-020.webp)
+![](./images/bangumi-userscripts/image-024.webp)
 
 ### 中文化相关
 
@@ -270,7 +270,7 @@ Bangumi 在首页、条目页、章节页默认显示外文标题，也没有可
 
 针对「首页」出现的作品名，包括进度管理中的条目名，热门讨论中的条目名，以及时间线上的所有条目名。脚本安装后，右下角的 dock 会出现一个菱形图标，点击可切换以中文显示或以日文显示。
 
-![](./images/bangumi-userscripts/image-024.webp)
+![](./images/bangumi-userscripts/image-025.webp)
 
 #### 章节讨论页显示中文名称
 
@@ -280,9 +280,9 @@ Bangumi 的条目章节，只要维基中添加了中文名，就会显示在 [�
 
 以 [星际牛仔 EP1](https://bgm.tv/ep/519) 为例
 
-![该脚本一样需要允许跨域请求](./images/bangumi-userscripts/image-003.webp)
+![该脚本一样需要允许跨域请求](./images/bangumi-userscripts/image-026.webp)
 
-![](./images/bangumi-userscripts/image-014.webp)
+![](./images/bangumi-userscripts/image-027.webp)
 
 #### 浏览器标签栏中文化
 
@@ -290,7 +290,7 @@ Bangumi 的条目章节，只要维基中添加了中文名，就会显示在 [�
 
 以 [星际牛仔](https://bgm.tv/subject/253) 为例
 
-![](./images/bangumi-userscripts/image-026.webp)
+![](./images/bangumi-userscripts/image-028.webp)
 
 ### Special: 给日文名汉字标注假名
 
@@ -298,9 +298,9 @@ Bangumi 的条目章节，只要维基中添加了中文名，就会显示在 [�
 
 Bangumi 的 [人物](https://bgm.tv/mono) 页收录了许多虚构人物（角色、虚拟偶像等）和现实人物（导演、声优等），人物的日文名大多也都在维基中添加了汉字对应的假名。不过它们都显示在人物信息栏中，需要翻下去寻找。这个脚本可以将假名直接标注在页面顶部，一打开就能看到，非常方便。
 
-![示例](./images/bangumi-userscripts/image-001.webp)
+![示例](./images/bangumi-userscripts/image-029.webp)
 
-![](./images/bangumi-userscripts/image-010.webp)
+![](./images/bangumi-userscripts/image-030.webp)
 
 ### Special: 超屏蔽・干净清爽的条目
 
@@ -314,18 +314,18 @@ Bangumi 的 [人物](https://bgm.tv/mono) 页收录了许多虚构人物（角�
 
 以 [星际牛仔动画条目页](https://bgm.tv/subject/253) 为例
 
-![](./images/bangumi-userscripts/image-008.webp)
+![](./images/bangumi-userscripts/image-031.webp)
 
 脚本安装后，也会给首页带来一些改变。
 
 - 首页只剩下进度管理（点格子）功能，没有了小组话题、热门讨论、好友动态等内容
 - 条目名称中文化
 
-![](./images/bangumi-userscripts/image-017.webp)
+![](./images/bangumi-userscripts/image-032.webp)
 
 Tips: 如果不想隐藏某些模块，或者不想让条目名称中文化，可以自行编辑脚本。作者的注释写得很完整，可以知道哪一部分是做了什么，把不需要的部分删除即可。
 
-![](./images/bangumi-userscripts/image-015.webp)
+![](./images/bangumi-userscripts/image-033.webp)
 
 ## 遗珠：只有超合金组件的
 
@@ -335,13 +335,13 @@ Tips: 如果不想隐藏某些模块，或者不想让条目名称中文化，�
 
 点击侧栏模块标题，可以隐藏或显示模块。适用于想临时收起某些模块的情况。
 
-![](./images/bangumi-userscripts/image-031.webp)
+![](./images/bangumi-userscripts/image-034.webp)
 
 ### [固定导航栏](https://bgm.tv/dev/app/715)
 
 将顶部导航栏固定，不会随着页面滚动而上移。开启后同时适用于桌面与移动版网页。
 
-![](./images/bangumi-userscripts/image-012.webp)
+![](./images/bangumi-userscripts/image-035.webp)
 
 ## 结语
 

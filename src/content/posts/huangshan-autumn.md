@@ -13,7 +13,7 @@ topic: Travel
 
 这篇文章也不是想写成一篇「攻略」，因为社群媒体上有无数的游玩推荐可以参考，我们也是抄作业来的。还是以一个户外初心者的角度，朴素地记录一下这段旅程。若是你也和我一样都不爱出门，能成为一个契机就太好了。
 
-![](./images/huangshan-autumn/image-003.webp)
+![](./images/huangshan-autumn/image-001.webp)
 
 ## 装备篇
 
@@ -23,7 +23,7 @@ topic: Travel
 
 我们是从里到外分别穿了速干衣、轻羽绒内胆、登山外套，裤子随便一条保暖的运动裤，再就是一双登山鞋了。都是普通入门的款式。实际体验下来，十一月下旬早晚温差很大，尤其我们去玩的那两天，天气晴好气温比较高，白天爬山太阳晒着加上运动出汗，非常热根本不需要羽绒衣。而一到了傍晚太阳下山，气温就骤降了。所以我觉得轻羽绒在这种时候就很合适，不需要的时候收纳起来也不占地方。我们买的是优衣库每年都会出的超轻系列：
 
-![Uniqlo Ultra Light Down](./images/huangshan-autumn/image-008.webp)
+![Uniqlo Ultra Light Down](./images/huangshan-autumn/image-002.webp)
 
 btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿的羽绒服。但它是略为宽大厚实的款式，我穿了一下觉得衣服太大袖子太长有些累赘（尤其是拍摄风景时不好操作设备）。而我们带去的羽绒内胆虽然看起来很薄，但其实完全够用，晚上寒风吹得脸颊和手指都冻僵了，身体也一点都不冷。
 
@@ -41,7 +41,7 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 ## 行程篇
 
-![](./images/huangshan-autumn/image-013.webp)
+![](./images/huangshan-autumn/image-003.webp)
 
 因为对自己的体力不是很自信，所以安排了一个非常轻松的行程。一共去了三天两夜，在山上住了一晚、山下住了一晚。当然，上下都有乘坐索道。来回我们选择了自驾，单程大约 450 公里，去程没怎么休息，5 个多小时就到了，回程有些累，开了 7 个多小时。
 
@@ -79,7 +79,7 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 大山给了我们一记下马威，最初的兴奋开始转为气喘吁吁的疲惫。
 
-![first look](./images/huangshan-autumn/image-007.webp)
+![first look](./images/huangshan-autumn/image-004.webp)
 
 ### 鳌鱼峰的日落
 
@@ -89,11 +89,11 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 的确鳌鱼峰面向西边太阳下山那一面视野非常开阔，围栏外是悬崖，没有任何遮挡，地方也很大。有位好心人给我让了个好位置，我就把延长杆架在西边那块大石头上拍日落。
 
-![](./images/huangshan-autumn/image-019.webp)
+![](./images/huangshan-autumn/image-005.webp)
 
 <strong>这也许是我在黄山最爱的一段时光。夕阳西下后，拍照的人群渐渐散去，没有了拥挤与嘈杂，只剩天色随着时间慢慢变暗。呆在这里，仿佛一整片的美景都是属于我们的。霞光映照下的群山云雾缭绕，远近的山峦都染上了深浅不同的颜色，如水墨画一般。</strong>
 
-![这张是我的最爱](./images/huangshan-autumn/image-018.webp)
+![这张是我的最爱](./images/huangshan-autumn/image-006.webp)
 
 傍晚的寒风吹来清冽的空气，瞬间觉得爬上来的辛苦烟消云散，太值得了。
 
@@ -105,13 +105,13 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 但是，总归是比城市夜晚暗了不少。于是我们带着手电筒，顶着寒风向光明顶进发。路上时不时遇到三三两两的游人结伴而行，有一段时间前面走着两个中年模样的人，边走边聊天，一点都不带喘的，走得还比我快！暗暗佩服。因为连续爬升的台阶对我来说真的很吃力！再加上夜晚的寒风吸进去好冷，一说话就喘🥲。
 
-![走夜路的探险](./images/huangshan-autumn/image-021.webp)
+![走夜路的探险](./images/huangshan-autumn/image-007.webp)
 
 到了观景平台，旁边是光明顶山庄酒店。（不晓得他们半夜会不会关闭灯光，决定下次来住这里，看星星看日出日落都很方便，走过去就到了。）随着夜越来越深，眼睛也逐渐适应，真的能用肉眼辨识到好多星星。我从小到大一直住在城市，也不出去旅行，这是我这辈子看过最多的星星了。
 
 很兴奋地拿出 Star Walk 找星星和星座，但不一会儿手指就冻僵了，按屏幕都不太灵敏。后来问酒店借了三脚架，用 iPhone 夜间模式 30s 的长曝光拍了一些照片：
 
-![滤去了一些光 比较接近肉眼看到的效果](./images/huangshan-autumn/image-022.webp)
+![滤去了一些光 比较接近肉眼看到的效果](./images/huangshan-autumn/image-008.webp)
 
 <strong>惊喜还没有结束，万万没想到，在这里遇见了此生第一颗流星🌠。</strong>完完全全的 surprise。
 
@@ -135,9 +135,9 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 我当然是没有站到好位置啦，只能呆在后面看。但同样的，<strong>在日出后人群渐渐散去，那一整片金光照耀下的群山，也都是属于你的。</strong>
 
-![](./images/huangshan-autumn/image-010.webp)
+![](./images/huangshan-autumn/image-009.webp)
 
-![日出以后 从光明顶远眺](./images/huangshan-autumn/image-005.webp)
+![日出以后 从光明顶远眺](./images/huangshan-autumn/image-010.webp)
 
 ### 再见莲花峰
 
@@ -153,11 +153,11 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 站在高处，真的是一览众山小呀。
 
-![连绵的群山](./images/huangshan-autumn/image-014.webp)
+![连绵的群山](./images/huangshan-autumn/image-011.webp)
 
 ![山脚下的城镇](./images/huangshan-autumn/image-012.webp)
 
-![奇怪的松树](./images/huangshan-autumn/image-006.webp)
+![奇怪的松树](./images/huangshan-autumn/image-013.webp)
 
 而且因为一直在同一个队伍里排着，很容易和前后的人聊起来～互相认刻在旁边大石头上面的是什么字，说以前还爬过哪座山，云云。这就是萍水相逢。
 
@@ -167,31 +167,31 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 最后就是游览玉屏楼附近的景点了。这一边主要是人文景观、摩崖石刻、奇松怪石，以及最具代表性的迎客松。不出意外游人很多，稍显拥挤，所以我们草率地拍了一些打卡照片就结束了。
 
-![像人脸一样的岩壁](./images/huangshan-autumn/image-011.webp)
+![像人脸一样的岩壁](./images/huangshan-autumn/image-014.webp)
 
-![迎客松 ice](./images/huangshan-autumn/image-017.webp)
+![迎客松 ice](./images/huangshan-autumn/image-015.webp)
 
 也不知道迎客松每天迎接这么多游人会不会辛苦，它这个地方可太热闹了。而这一代的送客松已经是接班人，在 2005 年开始代替逝去的前辈。
 
-![迎客松](./images/huangshan-autumn/image-001.webp)
+![迎客松](./images/huangshan-autumn/image-016.webp)
 
-![送客松二代目](./images/huangshan-autumn/image-015.webp)
+![送客松二代目](./images/huangshan-autumn/image-017.webp)
 
 看完了迎客松我们就乘坐玉屏索道原路下山了。黄山的索道很长，而且山谷的横风吹来，缆车车厢会晃来晃去，有点害怕。第二天的行程倒是安排得非常惬意，慢慢走慢慢逛，除了日出有些可惜，不过可以下次再战。
 
-![俯瞰山谷的索道](./images/huangshan-autumn/image-004.webp)
+![俯瞰山谷的索道](./images/huangshan-autumn/image-018.webp)
 
 回到山下，晚餐就直接在亚朵附近挑了一间徽州菜的饭店。这是第一次来安徽，也是第一次吃徽菜，名菜「明炉臭鳜鱼」很美味！完全不臭嘛。老板说，「臭」是「发酵」的意思。
 
-![徽菜的名菜「明炉臭鳜鱼」](./images/huangshan-autumn/image-016.webp)
+![徽菜的名菜「明炉臭鳜鱼」](./images/huangshan-autumn/image-019.webp)
 
 ## 感受篇
 
 回到家，看到 Apple Health 记录的步数，每天都是一万五千多步。感觉从步数来说，出门旅行不管去哪里都会走这么多路。但爬升的楼层数，每天都有 100 层左右（一段楼梯约为海拔升高 3 米），这一点对我来说还是很有挑战的。朋友听说我要去爬黄山，第一反应就是，平时从来不出门的人，一出门就是黄山起步吗？也的确因为没有做好舒缓工作，回来后小腿疼了好几天。
 
-![Health 楼层数](./images/huangshan-autumn/image-009.webp)
+![Health 楼层数](./images/huangshan-autumn/image-020.webp)
 
-![Health 步数](./images/huangshan-autumn/image-020.webp)
+![Health 步数](./images/huangshan-autumn/image-021.webp)
 
 但这第一次正儿八经的爬山活动为我开启了一个新世界，有了想要更多亲近自然的冲动。一边总结经验，一边寻思着该添置哪些装备、为下一次出行做准备了。
 
@@ -201,4 +201,4 @@ btw 其实入住山上酒店，房间里一般会附送观看日出日落时穿�
 
 制作了一段视频作为旅行的纪念。不是风光大片也没有任何拍摄技术的纯纯流水账。[➡️if you like⬅️](https://youtu.be/sgSHPnj1-2M)
 
-![](./images/huangshan-autumn/image-002.webp)
+![](./images/huangshan-autumn/image-022.webp)

@@ -6,7 +6,7 @@ banner: ./images/retrosweeper-go/cover.webp
 section: projects
 ---
 
-![](./images/retrosweeper-go/image-007.webp)
+![](./images/retrosweeper-go/image-001.webp)
 
 > **TL;DR 太长不看版：** 👉 [点击这里前往下载](https://apps.apple.com/us/app/id6794306711)，也可以在 App Store 搜索「RetroSweeper Go」。目前国区暂未上架，其他地区可以下载。
 
@@ -18,7 +18,7 @@ section: projects
 
 找了一圈没有找到类似的，我就自己做了一个，名字叫 RetroSweeper Go。规则还是熟悉的扫雷：翻开格子、看数字、标记地雷，再慢慢把安全的区域找出来。我给它配上了复古游戏机风格的界面和手柄，希望可以唤起你的一些回忆。
 
-![同一套扫雷玩法，可以直接触屏，也可以切换到虚拟手柄](./images/retrosweeper-go/image-011.webp)
+![同一套扫雷玩法，可以直接触屏，也可以切换到虚拟手柄](./images/retrosweeper-go/image-002.webp)
 
 ## 给扫雷换上三种游戏机风格
 
@@ -28,9 +28,9 @@ section: projects
 - Game Boy：棋盘背景色来自早期 Game Boy 的绿色点阵液晶屏幕，再搭配浅绿色背景和偏紫红色的按键。
 - PlayStation：以初代 PlayStation 的灰色机身和 Memory Card 的灰蓝色调为灵感，虚拟手柄按钮则带上一点 PlayStation 标志性的彩色点缀。
 
-![触屏模式](./images/retrosweeper-go/image-004.webp)
+![触屏模式](./images/retrosweeper-go/image-003.webp)
 
-![虚拟手柄模式](./images/retrosweeper-go/image-006.webp)
+![虚拟手柄模式](./images/retrosweeper-go/image-004.webp)
 
 其实还想做一些别的主题，不过我并不是很会设计，现在这 3 款也是在 AI 的帮助下调了很久才满意。后面我也会继续慢慢改进。
 
@@ -44,9 +44,9 @@ section: projects
 
 因为虚拟手柄是我专门做的，所以我自己当然更喜欢这种方式。哒哒哒地按下去，一格一格地推理，很容易进入心流。两种操作的感觉还是挺不一样，大家也可以都试试看。
 
-![选择游玩模式](./images/retrosweeper-go/image-012.webp)
+![选择游玩模式](./images/retrosweeper-go/image-005.webp)
 
-![左：Game Boy 触屏模式；右：Game Boy 虚拟手柄模式](./images/retrosweeper-go/image-010.webp)
+![左：Game Boy 触屏模式；右：Game Boy 虚拟手柄模式](./images/retrosweeper-go/image-006.webp)
 
 ## 依旧是熟悉的 3 种难度
 
@@ -56,17 +56,17 @@ section: projects
 
 我的习惯是，用触屏操作时，把棋盘放大一点，格子更大，手指会更好操作；使用虚拟手柄时，适当缩小棋盘，这样移动起来更快捷。
 
-![左：高级棋盘缩小后可以看到更大范围；右：放大后的局部，下方都有 Minimap](./images/retrosweeper-go/image-008.webp)
+![左：高级棋盘缩小后可以看到更大范围；右：放大后的局部，下方都有 Minimap](./images/retrosweeper-go/image-007.webp)
 
 ## 卡住的时候，不妨借一点道具
 
 如果刚开始玩扫雷，还不太会判断数字之间的关系，找不到下一步怎么做，这时可以使用 Hint。游戏会帮忙翻开一个安全格，或标记一个能够判断出的地雷，并尽量优先提示当前操作位置附近的格子，不会动不动就帮你展开一个隔了十万八千里的格子。
 
-![左：使用 Hint 后翻开了一个安全格；右：使用 Hint 完成的一局](./images/retrosweeper-go/image-005.webp)
+![左：使用 Hint 后翻开了一个安全格；右：使用 Hint 完成的一局](./images/retrosweeper-go/image-008.webp)
 
 当然，踩雷也是扫雷的一部分。失败后可以看看地雷究竟分布在哪里，也可以使用 Rewind 悔棋卡，回到上一步继续玩。
 
-![左：踩雷后展开的地雷分布；右：使用 Rewind 悔棋卡回到上一步](./images/retrosweeper-go/image-002.webp)
+![左：踩雷后展开的地雷分布；右：使用 Rewind 悔棋卡回到上一步](./images/retrosweeper-go/image-009.webp)
 
 通关后可以查看自己的用时，也支持 Game Center 全球排行榜。不过，使用道具后的成绩会归入「辅助模式」，和常规成绩区分。
 
@@ -74,7 +74,7 @@ section: projects
 
 如果以前没玩过扫雷，游戏里也有互动教程，可以在实际棋盘上学习扫雷的基本玩法。
 
-![互动教程](./images/retrosweeper-go/image-003.webp)
+![互动教程](./images/retrosweeper-go/image-010.webp)
 
 ## 免费玩，或者一次买断升级
 
@@ -88,7 +88,7 @@ PRO 是一次性买断，无需订阅，包含这些功能：
 
 具体价格以所在地区的 App Store 显示为准。
 
-![左：每日赠送的 Hint 与 Rewind；右：设置中的 No-Guess Mode](./images/retrosweeper-go/image-009.webp)
+![左：每日赠送的 Hint 与 Rewind；右：设置中的 No-Guess Mode](./images/retrosweeper-go/image-011.webp)
 
 ## 下载
 

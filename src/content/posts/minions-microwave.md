@@ -15,19 +15,19 @@ topic: 新玩意
 
 整体都是小黄人配色，侧开门的形式，门把手是撞色的，然后门上面是一个大头+BELLO
 
-![](./images/minions-microwave/image-002.webp)
+![](./images/minions-microwave/image-001.webp)
 
 线条很圆润！总之看起来就是非常非常舒服，圆滚滚软萌萌的😚一摸再摸
 
-![](./images/minions-microwave/image-003.webp)
+![](./images/minions-microwave/image-002.webp)
 
 按键旁边的字体也很可爱！调整时间和重量的旋钮是小黄人的眼睛，上面展示信息的视窗也是圆形的。 *cc表示这个操作面板非常简洁* 👏🏻👏🏻
 
-![](./images/minions-microwave/image-004.webp)
+![](./images/minions-microwave/image-003.webp)
 
 然后还有一个细节很贴心！附赠了一张装饰贴纸，小黄人+食物+料理方式，比如可以把常用的热牛奶时间之类，贴在箱顶上（但我还没想好怎么贴）
 
-![](./images/minions-microwave/image-005.webp)
+![](./images/minions-microwave/image-004.webp)
 
 总之太快乐了，拥有美丽的厨具，以后的厨房一定要花功夫好好装饰💪🏻那我这里参数什么就不列了，搜索一下宝贝就都有了。*感觉运行时候的噪音还是有点点大的，但看在好看的份上能够原谅。另外这并不是一个很大的微波炉，就是普通使用。*
 

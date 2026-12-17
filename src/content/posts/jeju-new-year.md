@@ -13,7 +13,7 @@ topic: Travel
 
 这次出去玩天气都很好，没有下雨。除了 31 号那天多云风大，回来那天下雪了，中间的天气都很不错。
 
-![](./images/jeju-new-year/image-073.webp)
+![](./images/jeju-new-year/image-001.webp)
 
 我们的旅程包含了跨年，想去城山看日出节，就在中间跑去城山那边住了两晚。这样子就拆开了三家酒店，先后住了 <strong>Mangrove 红树林</strong>、<strong>Playce Camp by Phoenix</strong> 和 <strong>Grand Hyatt 君悦</strong>。
 
@@ -25,7 +25,7 @@ topic: Travel
 
 宁波飞济州的航班一下子就到了。出发前发放了入境卡，不过我们已经提前在网上填写了电子入境卡，纸质的就留作纪念了。入境大厅桌子上也有入境卡可以写，但那个颜色和飞机上发给我们的不太一样。
 
-![](./images/jeju-new-year/image-026.webp)
+![](./images/jeju-new-year/image-002.webp)
 
 > <strong>💡 入境小贴士</strong>  
 > [电子入境卡](https://www.e-arrivalcard.go.kr/) 在入境前三天开放填写。内容和纸质的其实是一样的，但是电子的好处是：同行人在一个申报单上，可以点「与主申请人一致」一键填写，不需要重复写好几遍（一个单子最多 9 个人）。
@@ -36,67 +36,67 @@ topic: Travel
 
 第一家酒店 Mangrove 就在旧市区的海岸边上。
 
-![这一条街也有许多其他酒店](./images/jeju-new-year/image-014.webp)
+![这一条街也有许多其他酒店](./images/jeju-new-year/image-003.webp)
 
 最初挑选市区酒店的时候，我是觉得除了君悦没得说，其他看了都没有怦然心动的感觉，直到看到 Mangrove 的 [官网](https://mangrove.city/en/locations/jejucity)。一下被它们画的周边地图戳中了，好可爱。就决定是它了！
 
-![](./images/jeju-new-year/image-052.webp)
+![](./images/jeju-new-year/image-004.webp)
 
 Mangrove 是一间洋溢着年轻气息的酒店，本体是一栋 80 年代的老酒店改造的，摇身一变成了一个非常适合 Workation 的地方。
 
 <strong>主打 Self Service，一切皆可自助。</strong>Check-in/out 都是自助的（当然，不会也可以找前台帮忙，只是他们会下班）。平时大门开着，22 点之后会锁上，要刷二维码进出。换房间内的备品也是自己拿着用过的到同一层的备品室去换。
 
-![](./images/jeju-new-year/image-028-046.webp)
+![](./images/jeju-new-year/image-005.webp)
 
 行李也是自助式付费寄存。有三种规格的寄存柜，价格还蛮便宜的，但是最大的柜子基本是满的，我们去的时候发现外面摆了很多大箱子，我们也把行李箱放外面了。贵重物品还是锁进小柜子为好。
 
-![](./images/jeju-new-year/image-007.webp)
+![](./images/jeju-new-year/image-006.webp)
 
 我们住的是 22 平方米的 Ocean View 房间，设计成公寓的样子。办公椅很舒服，也有大大的办公桌，不愧是给打工人做的 Workation 专用，哈哈哈。虽然是海景房，但看到的其实有些远，可能因为不是贴着海的建筑吧。
 
-![其实这张是 7 楼大厅拍的哈哈。房间在 5 楼会稍微矮一些。](./images/jeju-new-year/image-013.webp)
+![其实这张是 7 楼大厅拍的哈哈。房间在 5 楼会稍微矮一些。](./images/jeju-new-year/image-007.webp)
 
 前台在 7 楼。公共区分为休息室、餐厅和共享工作间。大厅有一个可爱的济州游玩灵感墙，还有一个小小的选物商店，都很有设计感！还可以免费领取周边探索地图和小贴纸。
 
-![](./images/jeju-new-year/image-068-084.webp)
+![](./images/jeju-new-year/image-008.webp)
 
-![Mangrove Store](./images/jeju-new-year/image-022.webp)
+![Mangrove Store](./images/jeju-new-year/image-009.webp)
 
-![可爱的小贴纸（我要当首席逃跑官！）](./images/jeju-new-year/image-023.webp)
+![可爱的小贴纸（我要当首席逃跑官！）](./images/jeju-new-year/image-010.webp)
 
 这次因为是纯玩，没有去工作间看看，里面还设有开线上会议和讨论会的地方，办公用品、显示器这些也都能借用。
 
 另外还有一个 Mangrove Social Club，大厅墙壁上面贴着近期的活动告示。翻了翻页面，居然是用 Notion 做的，太时髦了吧！只不过内容都是韩文的，没有英文版，要自己翻译。实际上因为待的日子比较少，也没有参加，刚好有时间的话可以瞧瞧看。
 
-![Mangrove Social Club 活动告示](./images/jeju-new-year/image-072.webp)
+![Mangrove Social Club 活动告示](./images/jeju-new-year/image-011.webp)
 
 这里住着比较有「家」的感觉。餐厅有海景窗户，还有厨房能自己做饭。因为房间的小冰箱没有冷冻功能，如果要冷冻就放餐厅的大冰箱，写好名字即可。
 
-![冰箱旁边的冰吧，最底下一层的牛奶是可以自己拿来喝的喔](./images/jeju-new-year/image-049.webp)
+![冰箱旁边的冰吧，最底下一层的牛奶是可以自己拿来喝的喔](./images/jeju-new-year/image-012.webp)
 
 平时早餐也是在这里吃，订房间的时候写着 Snack Bar，没想到还挺丰富的。吃完需要自己洗干净。虽然有看到 Return Here 的标志和放餐具的手推车，但我看到的所有人都是自己洗好碗放到旁边的沥水篮的。
 
 餐厅还有一面墙壁是 Memory Wall，里面有来自世界各地的住客写的留言和小插画。我最喜欢这种了！都是大家开心的话语，看着就很幸福。
 
-![Go deeper, Go wider!](./images/jeju-new-year/image-080.webp)
+![Go deeper, Go wider!](./images/jeju-new-year/image-013.webp)
 
 Mangrove 的位置和配套设施其实蛮好的。一楼是 allbirds 门店，楼下过一条马路就是一间比较大的 Olive Young，Patagonia、Freitag 都在附近。
 
 沿着海边走是一个悠闲的散步道，很多本地人在散步、慢跑，再走过去是一个小公园，可以看到玩滑板的年轻人和学骑车的小朋友。Martro 超市、麦当劳、bhc 炸鸡、便利店、药店、医院都是走两步就到，购物的七星路也很近。
 
-![要是有英文版地图就好啦](./images/jeju-new-year/image-043.webp)
+![要是有英文版地图就好啦](./images/jeju-new-year/image-014.webp)
 
 ### 晚饭🐟固执的石斑鱼
 
 在沿海散步道那边有很多吃海鲜的小店，把鱼摆在外面让客人现挑。也许这种会比饭店好吃？
 
-![](./images/jeju-new-year/image-036.webp)
+![](./images/jeju-new-year/image-015.webp)
 
 不过男朋友想吃「固执的石斑鱼」，它的店门面画了一条可爱的石斑鱼，还看到有人专门开车来吃，于是我们就去了。（也在附近！）
 
 But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项！只能倒一杯水刷一刷再吃了……
 
-![](./images/jeju-new-year/image-062.webp)
+![](./images/jeju-new-year/image-016.webp)
 
 因为我完全没做功课，只知道是吃石斑鱼的。我不吃辣，男朋友咳嗽不能吃……我们两个到底来干嘛？哈哈哈。不过套餐配菜很多，满满一桌，会吃辣的朋友可以来。我们点的套餐有炸物，老实说我觉得炸物很普通（小小声）。
 
@@ -104,19 +104,19 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 我好爱逛超市！真是庶民的乐趣。在不同的国度体验真实的生活，看琳琅满目的货架、看不懂的包装，喜欢的买来吃看看，这样简单的事情，每次都觉得很满足。
 
-![👀](./images/jeju-new-year/image-086.webp)
+![👀](./images/jeju-new-year/image-017.webp)
 
 感觉物价蛮便宜的，水果、牛奶和鸡蛋我觉得还是盒马贵。那个 50% off 的 Only Jeju 酸奶，我看前面结账的人买了一大摞，我们也买了一个，包装好可爱。还买了一些橘子吃，看小票发现，在济州岛似乎有些农产品本身就没有增值税。
 
 ![](./images/jeju-new-year/image-018.webp)
 
-![](./images/jeju-new-year/image-044-066.webp)
+![](./images/jeju-new-year/image-019.webp)
 
-![](./images/jeju-new-year/image-083-041.webp)
+![](./images/jeju-new-year/image-020.webp)
 
 出来后发现外面还有一间大排档！用塑料帐篷围起来，天冷在这里喝啤酒、吃烧烤应该蛮幸福的，好多人呢，都坐满了。
 
-![Pocha!](./images/jeju-new-year/image-032.webp)
+![Pocha!](./images/jeju-new-year/image-021.webp)
 
 ## 第二天：东岸海滩巡游
 
@@ -126,37 +126,37 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 因为这是本次旅行去到的第一个海滩，觉得很新鲜，到处跑跑跳跳，拍拍照。这里的沙子比较白，海水有各种深浅的颜色。很久没看海了，眼睛得到了很大的保养。
 
-![](./images/jeju-new-year/image-038.webp)
+![](./images/jeju-new-year/image-022.webp)
 
-![](./images/jeju-new-year/image-079.webp)
+![](./images/jeju-new-year/image-023.webp)
 
 我们在岸边的 Delmoondo 坐了一会儿，点了可爱的甜点和济州艾草咖啡。喝了一口草咖，直接怀疑人生……也许这就是本地特色吧哈哈哈。看隔壁桌人手一杯还能谈笑风生，我看了好几眼确认杯子里是不是一样的东西（人家该不会是抹茶拿铁吧……）。
 
-![](./images/jeju-new-year/image-027-035.webp)
+![](./images/jeju-new-year/image-024.webp)
 
 之后坐公交去「小狗咖啡」那边，结果下错站了！（我就说怎么没有别的人下车，只有我们两个。）真的很害怕在国外坐公交，老感觉要坐错。但也只早了一站，那边是安静的乡村，站距很近，没走多久就到了。
 
-![](./images/jeju-new-year/image-033-010.webp)
+![](./images/jeju-new-year/image-025.webp)
 
 小狗咖啡那边没有海滩，但有很多海鸟在礁石上休息，胖乎乎的（是不是游人喂肥的？），还时不时传来咕咕声，像在开会。我在一旁观察了好久，太可爱了。
 
-![](./images/jeju-new-year/image-061.webp)
+![](./images/jeju-new-year/image-026.webp)
 
-![海鸟开会](./images/jeju-new-year/image-040.webp)
+![海鸟开会](./images/jeju-new-year/image-027.webp)
 
 旁边的伴手礼店有我最喜欢的度假老爷爷老奶奶设计，在其他地方没看见过。
 
-![](./images/jeju-new-year/image-050.webp)
+![](./images/jeju-new-year/image-028.webp)
 
 最后去月汀里，这次学乖了，跟着一群说中文的人下车。月汀里的海滩很安静，如果坐公车来，下车后会走过长长的乡村小道。
 
 这里的沙子也是白色的，岸边有许多风车，很好拍照。我们去的时候人还很少，后来人渐渐多了起来，很幸运。
 
-![](./images/jeju-new-year/image-009.webp)
+![](./images/jeju-new-year/image-029.webp)
 
 在那边一直闻到烤海鲜的香味，后来才发现是路边在卖晒干的鱿鱼。这一帧简直是本日最佳，我又站在一旁观察了许久。
 
-![我的关注点都好奇怪：胖海鸟、晒鱿鱼，哈哈哈。](./images/jeju-new-year/image-048.webp)
+![我的关注点都好奇怪：胖海鸟、晒鱿鱼，哈哈哈。](./images/jeju-new-year/image-030.webp)
 
 ## 第三天：济州岛的冬日乡村
 
@@ -172,45 +172,45 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 只不过呢，它的班车虽然每天有，但是班次比较少，每天从机场出发和从酒店出发都只有两班。班次表我贴在下面，如果能瞧好时间，还是很不错的。
 
-![](./images/jeju-new-year/image-047.webp)
+![](./images/jeju-new-year/image-031.webp)
 
 乘坐的时候不需要预约，也不需要凭证，直接上车就好，可以在门口的小站牌这里等。但是开来的车不一定是印着酒店名字的，它们有好几种巴士，有些是带遮光玻璃的豪华巴士，有些是普通的，在酒店门口站牌等肯定没错，在机场停车场等可能就要自己问一下。
 
-![前面也是一片给游人拍照的花田！](./images/jeju-new-year/image-058.webp)
+![前面也是一片给游人拍照的花田！](./images/jeju-new-year/image-032.webp)
 
 夸完班车，我们回到酒店本身。这家酒店也有很多小心思。和 Mangrove 的 Workation 不同，Playce Camp 更像是聚会的地方，朋友来一起住应该很热闹。
 
 整体是工业风街区设计，随手一拍都觉得又潮又有个性。虽然名字写着「Camp」但是没有露营区哈，应该是指像营地一样，房间小小的，鼓励大家走出去社交。它的室外空间很大，有广场、小舞台，也有活动室、工作间、图书室这些公共空间。
 
-![](./images/jeju-new-year/image-005.webp)
+![](./images/jeju-new-year/image-033.webp)
 
 整个酒店设施一共有 6 栋楼，每栋楼对应一个英文单字，首字母组合起来就是 PLAYCE。（看吧，我最喜欢这种小细节了！）
 
-![](./images/jeju-new-year/image-055-006.webp)
+![](./images/jeju-new-year/image-034.webp)
 
 饮食除了餐厅 Wero，还有咖啡店 Dorrell 和酒吧 Spinning Wolf。虽然这附近晚间真的很荒，但因为有一个小 Pub 开到 24 点，氛围还是蛮温馨的。而且我后来才知道 Dorrell 是济州岛东线非常有名的咖啡店，很多人专门打车来打卡。
 
-![Cafe Dorrell](./images/jeju-new-year/image-001.webp)
+![Cafe Dorrell](./images/jeju-new-year/image-035.webp)
 
-![Pub Spinning Wolf](./images/jeju-new-year/image-063.webp)
+![Pub Spinning Wolf](./images/jeju-new-year/image-036.webp)
 
 最潮的还得是洗衣房，因为等待洗衣很无聊，所以安放了 Karaoke Box 和街机给你玩！（真的是给年轻人住的呀。）
 
-![谁家的洗衣房如此闪亮](./images/jeju-new-year/image-077.webp)
+![谁家的洗衣房如此闪亮](./images/jeju-new-year/image-037.webp)
 
-![洗衣房外墙特别适合拍立得](./images/jeju-new-year/image-065.webp)
+![洗衣房外墙特别适合拍立得](./images/jeju-new-year/image-038.webp)
 
 里面的 GS25 便利店也很有趣，虽然是 24/7，但晚间是自助式的，门会锁起来，要刷卡进去，自己给自己结账（所以晚间不卖烟酒，因为那些是锁起来的，需要店员帮忙）。
 
 转完一圈，准备 check-in。前台有一个很大的选物店，有很多潮潮酷酷的伴手礼。
 
-![](./images/jeju-new-year/image-051.webp)
+![](./images/jeju-new-year/image-039.webp)
 
-![火山岩牙膏](./images/jeju-new-year/image-031.webp)
+![火山岩牙膏](./images/jeju-new-year/image-040.webp)
 
 过去一点停放着几辆 e-bike，看租赁价格感觉比后面牛岛的便宜多了。
 
-![](./images/jeju-new-year/image-070.webp)
+![](./images/jeju-new-year/image-041.webp)
 
 我不确定自己的自行车能不能带上牛岛，因为只看到汽车登船，还真的没看到有人自己带着自行车登船。我觉得应该是可以的吧，只不过牛岛的自行车不会丢，自己带上去的可能要自己管好。也不是被偷啦，就是也许别人不知道就骑走了。下回可以试试看（这里的车比较新）。
 
@@ -226,7 +226,7 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 这个海滩我完全没做功课，闭着眼过去的，没想到反而成了最喜欢的。
 
-![月牙湾](./images/jeju-new-year/image-067.webp)
+![月牙湾](./images/jeju-new-year/image-042.webp)
 
 沙子是棕色的，很深、很软，踩了会陷下去。还有绿色的、不知道是长了海藻还是青苔的礁石。和前面几个海滩都不一样，感觉更原始，没有那么多为游客开发的设施。
 
@@ -234,31 +234,31 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 这里可以远眺日出峰全景，水也很清澈，视野超级开阔，没有人打扰，怎么拍都好拍，是我最喜欢的一个地方。
 
-![](./images/jeju-new-year/image-039.webp)
+![](./images/jeju-new-year/image-043.webp)
 
 ### 夜晚的涉地可支大冒险
 
 傍晚我们打车去涉地可支，到了就已经日落完了，天真的暗得特别快，我才走两步，天就完全黑了。
 
-![到的时候是傍晚](./images/jeju-new-year/image-045.webp)
+![到的时候是傍晚](./images/jeju-new-year/image-044.webp)
 
-![走两步就全黑了](./images/jeju-new-year/image-082.webp)
+![走两步就全黑了](./images/jeju-new-year/image-045.webp)
 
 中间路过安藤忠雄设计的 Yumin Art Nouveau Collection。我们去的时候虽然写着到晚上 8 点，也还有人走出来，但这大晚上的实在太诡异了！高高的芒草被风吹，地上一排排灯，还有极简主义风格的背景音乐……顺着指示牌上写的「展览往这边走」，全是无尽回廊，最后走到一个转角，还写着「往这边走」。我是真的不敢走了，太黑了，赶忙转头一溜烟跑走了，哈哈哈。送我们来的司机心里肯定在嘀咕：这两个人这个时间来干嘛？
 
-![Yumin Art Nouveau Collection](./images/jeju-new-year/image-030.webp)
+![Yumin Art Nouveau Collection](./images/jeju-new-year/image-046.webp)
 
 后来因为玻璃屋咖啡馆也关了，我们准备回去了，但是…打不到车是怎么回事！这可是涉地可支！难道大家都自己开车来的？
 
 于是走到大马路上，远远能看到凤凰岛的几栋楼。从内部道路穿过去，发现走到了最大的水族馆门口（当然也关门了）。没想到就在凤凰岛对面，凤凰岛的位置可真好，下回要住这里！
 
-![Phoenix Island](./images/jeju-new-year/image-012.webp)
+![Phoenix Island](./images/jeju-new-year/image-047.webp)
 
 最后等了好久，打到的车还是从 Playce Camp 方向开过来的。这场夜晚寒风大冒险结束了，虽然什么都没玩到，但我还是莫名其妙很开心。
 
-![这里的缺点就是真的太偏了，没什么吃的。晚上回去吃了自制加料豪华泡面🤣](./images/jeju-new-year/image-059.webp)
+![这里的缺点就是真的太偏了，没什么吃的。晚上回去吃了自制加料豪华泡面🤣](./images/jeju-new-year/image-048.webp)
 
-![晚上的 Playce Camp 还是蛮有氛围的](./images/jeju-new-year/image-037.webp)
+![晚上的 Playce Camp 还是蛮有氛围的](./images/jeju-new-year/image-049.webp)
 
 ## 第四天：跨年——日出峰、牛岛与城山日出节
 
@@ -270,35 +270,35 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 虽然有些不敬，但我第一眼看到它，就觉得像某个抹茶甜品。心想周围哪家 Cafe 应该会有它造型的甜品吧，但并没有看到，倒是有造型饼干。
 
-![俯瞰日出峰（图片来自 VISIT JEJU）](./images/jeju-new-year/image-008.gif)
+![俯瞰日出峰（图片来自 VISIT JEJU）](./images/jeju-new-year/image-050.gif)
 
 山顶海拔约 180 米，从平地走上来还是有一定爬升的。不过就这么点路，我都爬得气喘吁吁的，来时还偶来小路汉拿山呢……
 
-![日出峰顶上 海天一线](./images/jeju-new-year/image-081.webp)
+![日出峰顶上 海天一线](./images/jeju-new-year/image-051.webp)
 
-![半山腰的视角](./images/jeju-new-year/image-076.webp)
+![半山腰的视角](./images/jeju-new-year/image-052.webp)
 
 从侧面的探访路观看可以看到牛岛全景。牛岛之所以叫牛岛，是因为它像一头正在游泳的水牛，头的地方就是牛岛峰。
 
-![](./images/jeju-new-year/image-071.webp)
+![](./images/jeju-new-year/image-053.webp)
 
-![可爱的 Udo](./images/jeju-new-year/image-064.webp)
+![可爱的 Udo](./images/jeju-new-year/image-054.webp)
 
 而这个时候，底下的广场已经在布置城山日出节的舞台了。
 
-![今年用的是希望树点灯](./images/jeju-new-year/image-085.webp)
+![今年用的是希望树点灯](./images/jeju-new-year/image-055.webp)
 
 ### 🚲 牛岛的渡船与海风
 
 从城山港出发去牛岛，会停靠两个港口：整点的船去下牛木洞港，半点的船去天津港。买船票的时候不会区分你买的是去哪里的船，都能上，就是按时刻区分，所以要自己看好。
 
-![牛岛渡轮售票大厅](./images/jeju-new-year/image-078.webp)
+![牛岛渡轮售票大厅](./images/jeju-new-year/image-056.webp)
 
 好久没坐渡轮了，这次风好大，转弯时破开层层雪白的浪花，很是新奇。有许多海鸥飞得很近，因为游人会喂它们。
 
-![](./images/jeju-new-year/image-025.webp)
+![](./images/jeju-new-year/image-057.webp)
 
-![出港](./images/jeju-new-year/image-029.webp)
+![出港](./images/jeju-new-year/image-058.webp)
 
 上岛后，我们没有国际驾照，只能租电动助力自行车。我不会骑车，想说要不要当场学，看了看这大风，还是算了吧。于是男朋友租了双人车带我，顺便在前面给我挡风。然而我还是被吹得不行，感觉岛上不管哪个方向都有风……
 
@@ -306,27 +306,27 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 男朋友在前面被风吹得已经什么都不知道了，我在后面傻呵呵地还很开心，觉得特别带劲。一边眼巴巴看着人家有驾照的开着带篷的车子，我们在风中凌乱。自行车每次停下来都要十分用心地靠在旁边，否则一吹就倒。
 
-![虽然角落里这辆不是我们的车，但是就是得这么停放](./images/jeju-new-year/image-016.webp)
+![虽然角落里这辆不是我们的车，但是就是得这么停放](./images/jeju-new-year/image-059.webp)
 
 还很为我们的 Action 开心，买来这么久，它终于做了一件运动相机该做的事情——拍摄骑行视角！
 
 老实说，这一天天气最冷、风最大、阳光最少，却是最开心、最幸福的一天。
 
-![](./images/jeju-new-year/image-011.webp)
+![](./images/jeju-new-year/image-060.webp)
 
 因为天冷、风大，所有店铺外面都没有人坐着，大家都躲在屋里取暖。我们也只逛了小半圈，下面的大半圈没有去。
 
 还车前在 HAHAHOHO 吃了汉堡。这家太热门了，一直满员。店员都很热情可爱，还帮我们拍合影。我们点了牛岛花生汉堡和济州大蒜汉堡，好吃是蛮好吃的，只是觉得不够热。后来打包回来的那些加热了一下，更好吃了。
 
-![](./images/jeju-new-year/image-057.webp)
+![](./images/jeju-new-year/image-061.webp)
 
-![HAHAHOHO 店里的墙壁上都是客人用杯套写的祝福语，都贴到屋顶上去了](./images/jeju-new-year/image-019.webp)
+![HAHAHOHO 店里的墙壁上都是客人用杯套写的祝福语，都贴到屋顶上去了](./images/jeju-new-year/image-062.webp)
 
 至于原本期待的循环杯和纪念品——看到宣传册上是说，为了减少一次性杯子的使用，牛岛在推行循环杯，归还杯子可以退还押金，还可以领取纪念品。但是我们去的几家好像都在用自己的杯子，也没有提到纪念品什么的。包括我们去那间漂亮的 BLANC ROCHER 也说不能使用循环杯。这个小册子可能有些过时？
 
-![循环杯的宣传册](./images/jeju-new-year/image-074.webp)
+![循环杯的宣传册](./images/jeju-new-year/image-063.webp)
 
-![BLANC ROCHER](./images/jeju-new-year/image-087.webp)
+![BLANC ROCHER](./images/jeju-new-year/image-064.webp)
 
 ### 🍖 城山美食：本然黑猪肉
 
@@ -342,7 +342,7 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 所以怎么说呢，我觉得本然蛮好吃的，人相对没有那么多，整体体验会好一些，环境也更大气。
 
-![](./images/jeju-new-year/image-034-021.webp)
+![](./images/jeju-new-year/image-065.webp)
 
 但是最重要的是——店员都好帅！前面我说的打电话的小哥哥是最帅、最可爱的，娃娃脸，亮晶晶的眼睛，给我们烤肉，还教我们怎么领取餐后水果。他讲英文特别乖，结账后还祝我们 Happy New Year，笑眯眯的。btw 连我的男朋友也觉得他很帅。大家快去！
 
@@ -352,21 +352,21 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 吃完饭大概 10 点，去看城山日出节的演出。吃了海女包，蹭了甜甜的炸年糕。分年糕的阿姨们，因为我们说了 Thank you，她们就一直重复 Thank you，开心极了。
 
-![](./images/jeju-new-year/image-060-053.webp)
+![](./images/jeju-new-year/image-066.webp)
 
 虽然为了环保和安全没有烟花，有些遗憾，但也体验了东九区的新年倒数和本地的传统节目，很有意思。（果然是哪里的新年，都得有领导致辞呀。）
 
-![](./images/jeju-new-year/image-024.webp)
+![](./images/jeju-new-year/image-067.webp)
 
 但万万没想到，晚上打不到车，我们硬是走了一个钟头 走回去了！中间停下来打了三次车，先打 Uber Taxi，没有；再打普通出租车，也没有。我心想，莫非人家用 Kakao T 的都打到车走了，我们用 Uber 的就只能用走的……🤣（男朋友说你要是不停下来打车，半个小时早走到了…）
 
 之前在日出峰顶上拍的照片，可以看到来时打车开过的道路，那是连接本岛和日出峰的一片狭长陆地，上面的一条公路。没想到回去的时候，是真的从日出峰脚下，结结实实地一步一个脚印走回酒店……
 
-![就是这中间的那条公路](./images/jeju-new-year/image-069.webp)
+![就是这中间的那条公路](./images/jeju-new-year/image-068.webp)
 
 中间因为完全没有遮挡，妖风巨大。啊，今天真的是被吹了一整天，太刺激了。
 
-![](./images/jeju-new-year/image-056.webp)
+![](./images/jeju-new-year/image-069.webp)
 
 虽然风很大，天又黑又冷，但路灯还是很足的。路上虽然人少，但一直有人在走。也有和我们一样一路走回去的人，还有女生单独走的，所以也并不害怕。其实直到半路还是很多人，因为他们是开车来的，在日出峰附近没地方停车，就停在半路的公共停车场，也是走过去的。
 
@@ -384,11 +384,11 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 出门发现路上很多人，都往广峙其海滩方向走。因为元旦日出有着美好的寓意，所以看日出的人特别多，但好在这个海滩足够大，人多也并不显得拥挤。
 
-![日出峰和朝霞](./images/jeju-new-year/image-042.webp)
+![日出峰和朝霞](./images/jeju-new-year/image-070.webp)
 
-![中间的小光点是出海的渔船](./images/jeju-new-year/image-020.webp)
+![中间的小光点是出海的渔船](./images/jeju-new-year/image-071.webp)
 
-![接收到了满满的新年能量！初日和海浪的搭配真的很美。平生第一次看初日出。](./images/jeju-new-year/image-002.webp)
+![接收到了满满的新年能量！初日和海浪的搭配真的很美。平生第一次看初日出。](./images/jeju-new-year/image-072.webp)
 
 我们原订是爬到城山日出峰顶上去看日出（没抢到票不是），但昨天爬过后发现，山顶其实是一个比较小的露台。假如真的混在那 500 个幸运儿里，在山上看日出，也许视野还没有那么好呢。
 
@@ -400,7 +400,7 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 我们最后选择外带，拿回房间喝，顺便热了热昨天从牛岛带回来的 HAHAHOHO 汉堡，热过之后果然更好吃！
 
-![Nutty Cloud 配香草拿铁](./images/jeju-new-year/image-004.webp)
+![Nutty Cloud 配香草拿铁](./images/jeju-new-year/image-073.webp)
 
 <strong>Dorrell 的招牌特调 Nutty Cloud 非常好喝，超级绝赞，是冰牛奶 + 厚厚的冰花生奶油淋上 Espresso。</strong>在冬天可能会有点冷，但真的很好喝！第一口原地起跳。算是为 Playce Camp 画上了一个完美的句号。
 
@@ -410,17 +410,17 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 好吧，君悦的才是豪华班车！
 
-![君悦的 Dream Tower 济州天城双子塔](./images/jeju-new-year/image-075.webp)
+![君悦的 Dream Tower 济州天城双子塔](./images/jeju-new-year/image-074.webp)
 
 我第一次住君悦，这家的房间好大！我们订的基础房都有 65 平方米，足足是前两间住的 3 倍。安排的是 12 楼，是同房型中最高的，非常满意。
 
 总之第一印象就是：大就是好啊！桌边还有一面大镜子，反射着窗外的景色，像一幅画。其他也说不上来什么了，毕竟前几天「苦」日子过过，终于开始享受了（笑）。
 
-![](./images/jeju-new-year/image-015.webp)
+![](./images/jeju-new-year/image-075.webp)
 
-![我们是提前在飞猪双十一的凯悦旗舰店买的房券，元旦不加价，会比日历房便宜很多。](./images/jeju-new-year/image-003.webp)
+![我们是提前在飞猪双十一的凯悦旗舰店买的房券，元旦不加价，会比日历房便宜很多。](./images/jeju-new-year/image-076.webp)
 
-![楼里有很多这样的花花雕塑。石头爷爷的我竟然没拍。](./images/jeju-new-year/image-054.webp)
+![楼里有很多这样的花花雕塑。石头爷爷的我竟然没拍。](./images/jeju-new-year/image-077.webp)
 
 稍事休息后出门逛逛、买买，原定的涯月就不去了。其实我蛮想去看日落的，但男朋友说反正都是沙滩、Cafe、落地窗，而且谁专门跑去看新年的第一个日落呀？要看也看 12 月 31 日的。我觉得很有道理……
 
@@ -444,7 +444,7 @@ But!!! 点完上桌我就傻了——怎么是辣的！而且没有别的选项�
 
 之后就是暖暖地睡觉，等第二天赶飞机了。
 
-![济州市区的景致没有那么繁华，毕竟君悦所在的这两栋楼，就是整条街最靓的仔。](./images/jeju-new-year/image-017.webp)
+![济州市区的景致没有那么繁华，毕竟君悦所在的这两栋楼，就是整条街最靓的仔。](./images/jeju-new-year/image-078.webp)
 
 ## 旅行小贴士
 

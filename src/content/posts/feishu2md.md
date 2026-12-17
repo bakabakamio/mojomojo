@@ -2,7 +2,7 @@
 title: 我制作了 Feishu2MD 的桌面应用，帮助你快速批量导出飞书文档
 pubDate: 2026-05-04
 description: 把飞书文档、文件夹和知识库批量导出成 Markdown 的桌面工具。
-banner: ./images/feishu2md/2e90c6fe-b59c-494c-9287-4f07baf49ae2.png
+banner: ./images/feishu2md/cover.png
 section: projects
 ---
 
@@ -12,7 +12,7 @@ section: projects
 >
 > [在这里阅读项目说明](https://github.com/bakabakamio/Feishu2MD-Exporter)，遇到问题可以在 Issues 里面反馈或者直接在文章中留言。
 
-![](./images/feishu2md/2e90c6fe-b59c-494c-9287-4f07baf49ae2.png)
+![](./images/feishu2md/cover.png)
 
 我之前把飞书文档批量转为 Markdown 文件保存到本地时，使用了 Wsine 开发的一个 [Feishu2MD 的 CLI 工具](https://github.com/Wsine/feishu2md)。它是用 Go 实现的，支持单文档、文件夹以及知识库下载。因为真的很好用，我就想着给它做一个 GUI Wrapper。
 
@@ -30,7 +30,7 @@ section: projects
 
 原本 CLI 需要用不同的命令去下载单个文档、文件夹或知识库，现在我统一成了一个链接输入框，所有的链接都能直接放进去，会自动帮你路由。
 
-![](./images/feishu2md/635db682-9e25-4cec-ac24-16fb3550d64b.png)
+![](./images/feishu2md/image-001.png)
 
 也追加支持了知识库分享 `wiki/space` 格式链接。这个链接可以通过点击「分享知识库」按钮得到。原本的 CLI 如果要下载知识库，只能填写知识库设置页面的链接（即 `wiki/settings`），但我觉得使用分享链接更符合直觉。现在两种链接都可以识别，我在底层做了一层替换。
 
@@ -38,13 +38,13 @@ section: projects
 
 可以选择是否将飞书文档的文件名作为一级标题插入正文顶部。默认是开启的，考虑到大家可能已经在正文添加了一个 H1 Heading，取消勾选此项可以避免导出后标题重复。
 
-![](./images/feishu2md/4fc34dee-8198-4ec1-b738-cda4ba5e1592.png)
+![](./images/feishu2md/image-002.png)
 
 ### 文件重命名
 
 原本 CLI 下载的文件名通常是一串从 URL 获取的文档 Token，这样子下载到本地以后，就不能一眼知道是什么内容。所以追加了将文件名重命名为真实的文档标题，并自动将非法字符替换为下划线的选项。
 
-![](./images/feishu2md/986e59d6-31e1-4371-ab1e-aef28ebdf1ce.png)
+![](./images/feishu2md/image-003.png)
 
 至于文档间的相互链接（即 Markdown 文件中互相引用的链接），虽然有做两遍扫描，但我目前还没有好好测试，大家在使用中如果发现问题可以随时告诉我。
 
@@ -52,7 +52,7 @@ section: projects
 
 支持修改存放图片的本地文件夹名称，默认为 `static`，可以根据习惯修改为 `pic`、`image` 或 `assets` 等等。图片文件夹会存放在 Markdown 文件的同级目录下，方便后续迁移。
 
-![](./images/feishu2md/81414984-03b8-429f-b90c-5e9fd1202e04.png)
+![](./images/feishu2md/image-004.png)
 
 同时我也把 Markdown 中的图片路径改成了相对路径。原本 CLI 使用的是绝对路径，移动后图片就失效了，改用相对路径后就没有这个问题。
 
@@ -60,7 +60,7 @@ section: projects
 
 在桌面端，App 会在指定位置下创建带时间戳的文件夹来保存导出结果。服务端因为浏览器下载的限制，会把所有的内容打包成一个 ZIP 包，然后下载下来（保存位置遵循浏览器的设置）。
 
-![](./images/feishu2md/c7a39c51-f1ab-4fe7-941c-6a32e5c0add6.png)
+![](./images/feishu2md/image-005.png)
 
 ## 安装和使用
 
@@ -76,7 +76,7 @@ section: projects
 
 登录[飞书开发者后台](https://open.feishu.cn/app)创建企业自建应用。应用名称和应用描述随便填，自己能分清楚即可。
 
-![](./images/feishu2md/699a25a3-40fc-488a-a249-d649f4986e31.png)
+![](./images/feishu2md/image-006.png)
 
 在「权限管理」页面，搜索并开通以下**应用身份**权限（注意：我们需要开通的是「应用身份」而非「用户身份」权限）：
 
@@ -91,13 +91,13 @@ section: projects
 docx:document:readonly, docs:document.media:download, drive:drive:readonly, wiki:wiki:readonly
 ```
 
-![](./images/feishu2md/bfdba909-7f19-45ed-bfc8-1ee832e89ab7.png)
+![](./images/feishu2md/image-007.png)
 
 创建版本并发布后，在「凭证与基础信息」中找到你的 **APP ID** 和 **APP SECRET**，并填入 App 设置中。
 
-![](./images/feishu2md/f8b5a961-8bc8-4a51-a4e5-57f8c3ef28f6.png)
+![](./images/feishu2md/image-008.png)
 
-![](./images/feishu2md/9cd3f883-b6b5-45cd-bebe-d0c8c7ed6e10.png)
+![](./images/feishu2md/image-009.png)
 
 ### 2. 配置文档权限
 

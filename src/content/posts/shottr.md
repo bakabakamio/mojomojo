@@ -7,7 +7,7 @@ topic: Pro Tips
 
 在 Product Hunt 发现了一款非常轻便的截图工具 Shottr。它安装后的大小仅 3.2MB，原生应用，并且适配 Apple Silicon。按作者的说法，建立截图只需 17ms，打开预览或编辑器最多只需 165ms，运行速度非常快。
 
-![](./images/shottr/image-008.webp)
+![](./images/shottr/image-001.webp)
 
 当然，它不仅是一个单纯的截图工具，还支持滚动截长图、量像素、取色、OCR 等很多付费工具才提供的功能。没错，它是完全免费的，如果你暂时用不到截图管理等高级功能，或许可以用它替代 CleanShot X。
 
@@ -15,7 +15,7 @@ topic: Pro Tips
 
 在进入截图编辑器介绍之前，我们先来看看 Shottr 支持的截图模式。
 
-![](./images/shottr/image-021.webp)
+![](./images/shottr/image-002.webp)
 
 归类总结一下，它们分别是：
 
@@ -28,7 +28,7 @@ topic: Pro Tips
 
 另外，在偏好设置中可以设置窗口截图的背景，可选壁纸、透明、颜色或没有背景。
 
-![设置窗口截图背景](./images/shottr/image-004.webp)
+![设置窗口截图背景](./images/shottr/image-003.webp)
 
 ### <strong>自动滚动截长图模式</strong>
 
@@ -36,15 +36,15 @@ topic: Pro Tips
 
 只要是页面能滚动的地方就可以使用这个模式。可以滚上，也可以滚下，效果是一样的，但一般来说我们只会用到向下滚动。
 
-![](./images/shottr/image-023.webp)
+![](./images/shottr/image-004.webp)
 
 在偏好设置中也可以设定截长图的最大高度，避免不小心使用在了可以无限滚动的地方。截图过程中，也可以按 `esc` 键随时停止。
 
-![设置截长图的最大高度](./images/shottr/image-011.webp)
+![设置截长图的最大高度](./images/shottr/image-005.webp)
 
 比如，这是截取 Shottr 官方推特页面的过程。按下快捷键，框取屏幕上一定范围，Shottr 就会自动开始截长图了：
 
-![](./images/shottr/image-028.gif)
+![](./images/shottr/image-006.gif)
 
 上面的 gif 中我们可以发现，截长图完毕，Shottr 会自动打开截图编辑器。这个编辑器与普通截图的编辑器是一样的，那么就让我们来看看吧。
 
@@ -52,13 +52,13 @@ topic: Pro Tips
 
 随便截一张图片为例，可以看到编辑器界面是这个样子的：
 
-![](./images/shottr/image-025.webp)
+![](./images/shottr/image-007.webp)
 
 最上方是工具栏，分三个区域。区域一是文件操作，包括复制、保存、上传，以及 Drag and Drop。区域二是标注工具栏，有一些常见的划线、箭头、加文字等工具。区域三是信息栏，可以看到色值、图片尺寸、缩放程度等信息。有些功能比较有特色，下文中将会详细介绍。
 
 另外，Shottr 也不受限于只能编辑 Shottr 自身截取的图片。在状态栏菜单中可以看到「打开文件」「从剪贴板读取图片」这两个选项，也就是说已有的图片也能用 Shottr 编辑器来编辑，很实用。
 
-![](./images/shottr/image-024.webp)
+![](./images/shottr/image-008.webp)
 
 > Tips: 大部分操作都能用键盘按键完成。记不住也没事，点击工具图标，就可以学习快捷键。
 
@@ -66,11 +66,11 @@ topic: Pro Tips
 
 这是最基本的图片查看功能，没有什么好说的。配合缩放我们可以对图片进行更精细的操作，又或者你只是想凑近点看，那么用鼠标滚轮或 `⌘ +` / `⌘ -`，就能实行缩放，Shottr 是可以缩放至像素格子大小的。
 
-![](./images/shottr/image-026.webp)
+![](./images/shottr/image-009.webp)
 
 想要快速缩放，还可以按住 `Z` 键，这时鼠标指针会变成一个放大镜图标。单击想要放大的区域，Shottr 会自动放大该区域至合适的大小。
 
-![按 Z 键放大](./images/shottr/image-007.gif)
+![按 Z 键放大](./images/shottr/image-010.gif)
 
 ### <strong>Screen Ruler，量取元素尺寸或距离</strong>
 
@@ -78,13 +78,13 @@ topic: Pro Tips
 
 使用起来也很简单，在图片上移动光标的过程中，按上或下键，编辑器中就会显示竖直高度；同样，按左或右键，编辑器中就会显示水平宽度。
 
-![](./images/shottr/image-010.gif)
+![](./images/shottr/image-011.gif)
 
 量好后，在想要标注的地方点击，就能将量取的结果（线段+数值）固定在图片上。我们也可以移动线段及旁边的数值，修改线段长度或数值单位，进行细微的调整，还可以更改标注颜色。不过目前版本中，标注线段还没有吸附功能，移动以后可能会不好对齐，这个时候还是重新量比较好。
 
 以下是一些效果：
 
-![](./images/shottr/image-005.webp)
+![](./images/shottr/image-012.webp)
 
 ### <strong>三种取色模式</strong>
 
@@ -92,65 +92,65 @@ topic: Pro Tips
 
 光标在图片上移动时，右上角显示的颜色就会随之改变。这时按下 `tab` 键，就能复制该色值至剪贴板。放大后再取色也是不错的选择。
 
-![](./images/shottr/image-012.webp)
+![](./images/shottr/image-013.webp)
 
 我们也可以更改色值的格式以符合日常需求。
 
-![](./images/shottr/image-003.webp)
+![](./images/shottr/image-014.webp)
 
 如果要取文字的颜色，我们知道文字笔画的中心和边缘颜色深浅是不一样的，文字的颜色其实是最中间的颜色。把鼠标放在文字上，不用很精确，按下 `⇧ tab`，就可以复制指针附近 20px 范围内最深的颜色。
 
-![](./images/shottr/image-022.webp)
+![](./images/shottr/image-015.webp)
 
 另外，假如图片是有渐变或晕染等效果的，框选这一区域，按下 `C` 键可以复制该区域的平均色值。
 
-![](./images/shottr/image-029.webp)
+![](./images/shottr/image-016.webp)
 
 ### <strong>选取与裁剪</strong>
 
 截图截多了？用鼠标框出想保留的区域，按 `enter` 就可以轻松完成裁剪。
 
-![](./images/shottr/image-020.gif)
+![](./images/shottr/image-017.gif)
 
 建立选区后，右上角将会显示选区大小，而非图像大小。我们也可以更改显示单位，pt 或 px，按 `P` 键可以快速切换。
 
-![<strong>Shottr 还提供了许多「智能选区」功能。</strong>](./images/shottr/image-016.webp)
+![<strong>Shottr 还提供了许多「智能选区」功能。</strong>](./images/shottr/image-018.webp)
 
 选取一个区域后，按下 `A` 键，Shottr 会自动调整选区大小。比如下图中我在 Firefox 的 Logo 周围建立选区，按下 `A` 后，选区就缩小到了图标和文字周围。这个功能在仅选择文字、或背景前景十分分明的情况下特别适用。
 
-![`A` 键智能选区](./images/shottr/image-030.gif)
+![`A` 键智能选区](./images/shottr/image-019.gif)
 
 另外，也可以在鼠标拖动建立选区时，按住 `⌥` 键，编辑器中将会出现一个蓝色的预览框，告诉你选区会如何自动调整。
 
-![`⌥` 键智能选区](./images/shottr/image-019.gif)
+![`⌥` 键智能选区](./images/shottr/image-020.gif)
 
 #### <strong>智能选择与其他功能的组合技</strong>
 
 如果想选取的部分是单一颜色，那就更方便了。按住 `⌘` 并单击该区域，就能快速选取这一部分。
 
-![](./images/shottr/image-027.gif)
+![](./images/shottr/image-021.gif)
 
 这时，按下 `⌘ 2` 键，可以快速缩放至该选区。
 
-![](./images/shottr/image-017.gif)
+![](./images/shottr/image-022.gif)
 
 如果按下选区工具栏中的 Inprint Selection Size，还能打印长宽尺寸在图片上，非常方便。
 
-![](./images/shottr/image-001.gif)
+![](./images/shottr/image-023.gif)
 
 ### <strong>标注与马赛克</strong>
 
 标注工具栏就不多作介绍了，是很常规的功能，从左到右分别是：箭头、文字、线、矩形、椭圆、马赛克。
 
-![](./images/shottr/image-013.webp)
+![](./images/shottr/image-024.webp)
 
 Shottr 的标注风格是比较 pop 的，可以改颜色、改样式等。比较有意思的一点是，箭头的样式非常多，有些形状还能变「弯」。以下是一些例子：
 
-![](./images/shottr/image-009.webp)
+![](./images/shottr/image-025.webp)
 
 而 Shottr 的马赛克功能，除了常见的「模糊」效果外，还提供一个 Erase 清除效果。框选需要打码的部分，按下 `delete` 键，看起来就好像直接删除了一样。比如下图我删除了几个正方形：
 
-![](./images/shottr/image-002.gif)
+![](./images/shottr/image-026.gif)
 
 具体实现方式是计算周围的颜色，在上面覆盖一个矩形框，让选区看上去好像「消失」了。所以在图片比较复杂的场景可能不是那么好用，但也足够惊喜。
 
@@ -158,13 +158,13 @@ Shottr 的标注风格是比较 pop 的，可以改颜色、改样式等。比�
 
 自从 macOS Monterey 内置了系统级的 OCR 功能后，第三方的 OCR 工具似乎不是特别刚需了。不过也还是有很多电脑并不支持这一功能，Shottr 提供的 OCR 简单又快速，还是很不错的，偏好设置中也能更改首选识别语言。
 
-![](./images/shottr/image-006.webp)
+![](./images/shottr/image-027.webp)
 
 它默认的快捷键是 `⌃ ⌥ ⌘ O`，看起来键很多，不过修饰键是三个一排连在一起的，一起按下去就好了。也可以自由更改快捷键。
 
 另外，在截图编辑过程中，框选一个区域后，也可以在选区工具栏中实行 OCR。
 
-![](./images/shottr/image-015.webp)
+![](./images/shottr/image-028.webp)
 
 试用下来，识别速度还是非常快的。识别后会复制到你的剪贴板，以备后续使用。
 
@@ -172,11 +172,11 @@ Shottr 的标注风格是比较 pop 的，可以改颜色、改样式等。比�
 
 1.5.3 版本更新了几个实用的偏好设置项目，用于设定截图后的默认行为。Shottr 在区域截图后，默认会打开一个预览小窗，几个按钮分别是编辑、复制、保存、上传、OCR。按编辑或 enter 将会进入上面介绍过的截图编辑器。
 
-![](./images/shottr/image-014.gif)
+![](./images/shottr/image-029.gif)
 
 如果不想出现预览小窗，想直接进入编辑器，可以在 Area Crop Behavior 设置中选择 Show Editor。甚至，如果只是想截个图，不想预览也不想编辑，可以把 After Screenshot 设置中的 Show 去掉，只选择 Copy 或 Save。（这些都是复选框，预览、复制、保存等默认操作可以叠加进行。）
 
-![截图默认行为的设置](./images/shottr/image-018.webp)
+![截图默认行为的设置](./images/shottr/image-030.webp)
 
 ## <strong>结语</strong>
 

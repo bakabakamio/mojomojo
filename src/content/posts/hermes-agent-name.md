@@ -14,7 +14,7 @@ topic: Rabbit Holes
 
 在奥林匹斯十二主神里，赫尔墨斯（Hermes）大概是最「不端着」的一位大忙人。他是诸神之王宙斯和仙女迈亚的儿子，属于年轻一代的主神，也是一位天赋异禀的「斜杠青年」。
 
-![](./images/hermes-agent-name/e5520c27-fa24-4b67-baac-039da1a3fb36.png)
+![](./images/hermes-agent-name/image-001.png)
 
 传说他出生的第一天，就展现出了天才般的创造力。他刚出生不久就和妈妈说要出去散步，找了个乌龟壳蒙上牛皮，做成了历史上第一把里拉琴。到了晚上，闲不住的他还顺手偷了同父异母哥哥阿波罗的五十头神牛。为了不被发现，他教牛学会了倒着走路来伪造脚印，还编织了巨大的草鞋掩盖自己的行踪。就连执掌预言的阿波罗都被耍得团团转。
 
@@ -24,7 +24,7 @@ topic: Rabbit Holes
 
 赫尔墨斯在神话中最独特的身份是众神的信使。锻造之神赫菲斯托斯为他打造了一顶带翅膀的帽子，搭配一双带翅膀的飞行鞋。而这套装束也成了他的标志性形象。
 
-![](./images/hermes-agent-name/fd3141c9-2f5d-4f29-b92d-1c01d4425571.png)
+![](./images/hermes-agent-name/image-002.png)
 
 他也是除了冥王哈迪斯和冥后帕耳塞福涅这两位「常驻人口」之外，少数能够自由往返冥界的神祇之一。他负责引导灵魂到达冥河，因此也被称为引魂之神（Psychopomp）。
 
@@ -36,7 +36,7 @@ topic: Rabbit Holes
 
 不过，这个如果再展开去，就偏向神秘学领域了。感兴趣的读者可以查询 Hermes Trismegistus（三重伟大的赫尔墨斯）。他是希腊神赫尔墨斯与埃及神托特（智慧与书写之神）融合而成的神秘形象，也是赫尔墨斯主义哲学（Hermeticism）的核心人物。
 
-![](./images/hermes-agent-name/6d7fe0c1-4d19-4564-a6fa-2e0a3f9cc984.jpg)
+![](./images/hermes-agent-name/image-003.jpg)
 
 ## Call Me By Your Name
 
@@ -48,7 +48,7 @@ Nous Research 本身也是一个富有浪漫色彩的团队。它最初只是一
 
 Hermes Agent 里面也藏着许多彩蛋。提起赫尔墨斯，就不得不提他的标志性法器——双蛇杖（Caduceus）。传说赫尔墨斯曾用手杖调停了两条正在打斗的蛇，从此双蛇缠绕，成了沟通、和平与秩序的象征。当我们在终端里使用 Hermes Agent 的 TUI 时，屏幕上会跳出一个大大的双蛇杖图案（☤）。在它调用工具执行任务时，还能在输出中看到欢快的小蛇 Emoji（🐍）。
 
-![](./images/hermes-agent-name/38d288d4-2790-41c3-8e32-07419331a892.png)
+![](./images/hermes-agent-name/image-004.png)
 
 ## 是 Hermes，也是 Harness
 
@@ -58,7 +58,7 @@ Hermes Agent 里面也藏着许多彩蛋。提起赫尔墨斯，就不得不提�
 
 爱马仕最初的业务并非售卖皮具与手袋，而是一家为欧洲贵族制作高级马具（Harness and Bridles）的工坊。在品牌设计中，也总是能看到经典的马车形象。
 
-![](./images/hermes-agent-name/6daeefbe-4042-470a-902c-0fbe85c0b119.jpg)
+![](./images/hermes-agent-name/image-005.jpg)
 
 看到上面括号里的英文字了吗？**Harness**。没错，就是它 🎠 最近都要被这个词刷屏了……
 

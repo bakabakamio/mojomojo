@@ -28,7 +28,7 @@ section: journal
 
 [https://arc.net/e/52B6CAC9-1A1A-45E4-9AB3-2C733953D83C](https://arc.net/e/52B6CAC9-1A1A-45E4-9AB3-2C733953D83C)
 
-![](https://image-qiniu.jellow.site/hedwig/SkDEf8zIGo75JJHcrdENF)
+![](./images/hot-november/image-001.webp)
 
 关于思考和记录，最近看了两部电影感触颇深：《狂人皮埃罗》和《西伯利亚之森》。
 
@@ -44,6 +44,6 @@ Extra: 买了新的眼镜，第一次尝试 JINS 的腮红镜片，挺有趣的�
 
 于是买来，自己感觉不太出来，但出门被说，「好像唱戏喔」。
 
-![](https://image-qiniu.jellow.site/hedwig/9Fwzjiip8qmeqLwZz0eDF)
+![](./images/hot-november/image-002.webp)
 
 Fin.

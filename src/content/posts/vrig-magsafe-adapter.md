@@ -10,7 +10,7 @@ topic: 新玩意
 
 自从用了 Kino，我开始喜欢用手机拍摄一些简单的视频。有时候需要固定拍摄，所以买了一个绿联的落地手机支架。它不是三脚架也没有云台，就是一个非常简单基础的支架，还配了一个像这样的掰开式的手机夹。
 
-![](./images/vrig-magsafe-adapter/image-004.webp)
+![](./images/vrig-magsafe-adapter/image-001.webp)
 
 我看网上很多卖摄影配件的品牌都会附送这样的手机夹，所以可能是行业通用的「标准件」？不然怎么大家都在送这个。但一直以来我都觉得它非常难用，甚至超出了难用的范畴 —— 每次用都特别「害怕」。因为需要用手去用力掰开，弹簧又特别紧，我很害怕手被夹到，动作就会很奇怪，结果越不想发生的事情越会发生…… 要不然就是会不小心按到手机侧边的按键，特别是我老要按到 Action Button，很恼怒。
 
@@ -22,19 +22,19 @@ topic: 新玩意
 
 它的构造很简单，本体就是一个 MagSafe 磁吸圆环，中间有一个 1/4 螺口和 ARRI 定位口用于安装定位。
 
-![](./images/vrig-magsafe-adapter/image-003.webp)
+![](./images/vrig-magsafe-adapter/image-002.webp)
 
 有一个冷靴口，支持扩展其他的摄影配件，比如补光灯？（我还是觉得实际使用时位置上可能会有些尴尬，实在太挤了）。
 
-![](./images/vrig-magsafe-adapter/image-001.webp)
+![](./images/vrig-magsafe-adapter/image-003.webp)
 
 还有一个挂绳口，可能是为了方便外出使用，不过我觉得还是收纳起来携带比较好。
 
-![](./images/vrig-magsafe-adapter/image-005.webp)
+![](./images/vrig-magsafe-adapter/image-004.webp)
 
 实际安装也很方便，只要旋进去就可以了。这是安装好的样子，这样一来每次拍摄取放手机只要一拿一放就可以，再也不用害怕被夹到了。
 
-![](./images/vrig-magsafe-adapter/image-002.webp)
+![](./images/vrig-magsafe-adapter/image-005.webp)
 
 磁吸力还是比较强的，需要用一些力气才能拿下来。看评论说 iPad 也可以用（搭配磁吸贴 / 磁吸保护壳）。
 

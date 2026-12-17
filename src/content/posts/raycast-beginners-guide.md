@@ -69,7 +69,7 @@ https://xcnqk6kty4i8.feishu.cn/docx/O5QFdIhVAoFpvHxZ75Vch20mnAh
 
 为了方便大家阅读，我将这 33 篇文章划分为了 7 个章节。你可以把它当作一份地图，根据自己的熟悉程度选择入口。
 
-![栏目构成](./images/raycast-beginners-guide/image-002.webp)
+![栏目构成](./images/raycast-beginners-guide/image-001.webp)
 
 #### 第 1 章 先从这些开始：初学者的必修课
 

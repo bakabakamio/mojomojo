@@ -18,7 +18,7 @@ topic: Pro Tips
 
 下面的图片是从作者那里偷来的：
 
-![](./images/obsidian-gemini-scribe/0cb24808-3d44-48a6-9383-75cb3c118d15.jpg)
+![](./images/obsidian-gemini-scribe/image-001.jpg)
 
 ## API 与模型选择
 
@@ -30,7 +30,7 @@ topic: Pro Tips
 
 想想我在 Gemini App 和 CLI 里面乱开 Pro……所以日常使用需要大小模型搭配着来。插件里模型是可以分开设置的，不过搜索用的模型是和 Chat 模型用的同一个。
 
-![](./images/obsidian-gemini-scribe/4c5393ac-c508-4010-bb60-fd0a079d6f7c.png)
+![](./images/obsidian-gemini-scribe/image-002.png)
 
 ## Agents 架构与会话记录
 

@@ -11,7 +11,7 @@ topic: Travel
 
 今天就来分享一下整个过程。如果你是早班或晚班飞机，我很推荐住这间～
 
-![](./images/sydney-airport-moxy/image-003.webp)
+![](./images/sydney-airport-moxy/image-001.webp)
 
 ## 最欢乐的机场酒店就是 Moxy Sydney Airport
 
@@ -21,13 +21,13 @@ Moxy 是万豪旗下的年轻品牌。以前去别的城市玩时我也看到过
 
 一般中规中矩的选择就是铂尔曼、诺富特、宜必思（澳洲是雅高的天下 🤣），还有一家看起来很不错的 Crown。后来突然看到 Moxy，太 fancy 了！就它了！
 
-![](./images/sydney-airport-moxy/image-005.webp)
+![](./images/sydney-airport-moxy/image-002.webp)
 
 就感觉怎么说呢，它虽然名字和位置都跟机场沾边，但又不是那种只是睡一觉、第二天赶飞机，或者晚班下来后为了第二天去市区玩而住的衔接酒店。它就跟其他 Moxy 一样，非常 playful。我看到有评价说，即使不是为了机场，可能也会来这里住。~~虽然大多数人跟我一样，都是因为去机场方便啦。~~
 
 之前在找市区酒店的时候，我就在想：它为什么不开到市区去呢？如果它开到市区去，这得卖得多好……
 
-![第二天早晨拍的，正对着停机坪，哈哈哈。](./images/sydney-airport-moxy/image-004.webp)
+![第二天早晨拍的，正对着停机坪，哈哈哈。](./images/sydney-airport-moxy/image-003.webp)
 
 离机场是真的很近，开车不到十分钟。酒店每小时有两班 shuttle，需要预约，单程 12 刀一个人。我们当时订的房间套餐包含早餐和 shuttle，还能视情况升房，一晚大约 1000，非常划算。
 
@@ -37,23 +37,23 @@ Moxy 是万豪旗下的年轻品牌。以前去别的城市玩时我也看到过
 
 前台很热情友善！也按约定给我们升了房，升到了一个能看到机场景的房间。不过他们忘记给我们欢迎饮品了，我后来才想起来……可能是太忙了吧……
 
-![Bar area](./images/sydney-airport-moxy/image-006.webp)
+![Bar area](./images/sydney-airport-moxy/image-004.webp)
 
 Moxy 整体是工业风装修，一楼大厅很大，吃饭什么的也都在这里。里面还有个自助结账的小房间，来不及吃早餐的话可以 grab and go；还有可以玩的地方和开会的空间。反正就是很有趣。
 
-![大厅拆掉了天花板，显得很高。](./images/sydney-airport-moxy/image-007.webp)
+![大厅拆掉了天花板，显得很高。](./images/sydney-airport-moxy/image-005.webp)
 
-![二楼的，不知道是什么，感觉像仓库一样的东西。我一开始以为是会议室。](./images/sydney-airport-moxy/image-008.webp)
+![二楼的，不知道是什么，感觉像仓库一样的东西。我一开始以为是会议室。](./images/sydney-airport-moxy/image-006.webp)
 
-![每一层的走廊。](./images/sydney-airport-moxy/image-009.webp)
+![每一层的走廊。](./images/sydney-airport-moxy/image-007.webp)
 
-![看两个韩国人玩](./images/sydney-airport-moxy/image-010.webp)
+![看两个韩国人玩](./images/sydney-airport-moxy/image-008.webp)
 
 也有很多可爱的小心思。不知道为什么，就是很吃这一套！
 
-![This is a judgment-free elevator! 哈哈哈。](./images/sydney-airport-moxy/image-011.webp)
+![This is a judgment-free elevator! 哈哈哈。](./images/sydney-airport-moxy/image-009.webp)
 
-![走廊接水的地方](./images/sydney-airport-moxy/image-012.webp)
+![走廊接水的地方](./images/sydney-airport-moxy/image-010.webp)
 
 房间我竟然没拍，大家就自己去看官网图算了。它就是小小的，很可爱。我们住的这间大约 18 平方米，空间不大，不过它很会收纳，桌椅什么的不用时可以挂在墙上。Bathroom 尤其是淋浴间特别大，在这个面积里真的算很大了。洗浴用品我也喜欢，瓶子粉红色、长长的，很酷。
 
@@ -97,15 +97,15 @@ Moxy 目前的班车运行时间是每天早上 4:45 到晚上 10:50，需要预
 
 到了航站楼，直接去自助值机大厅。人很多，但整个流程真的很快。可以先在 Virgin Australia 的 App 上搞好 boarding pass，线上能填的东西都填好，再去自助机扫码 check in，会快很多。
 
-![在 App 上搞完，再扫 boarding pass 就很快！](./images/sydney-airport-moxy/image-013.webp)
+![在 App 上搞完，再扫 boarding pass 就很快！](./images/sydney-airport-moxy/image-011.webp)
 
 机器会打印行李贴纸，贴好之后再去隔壁托运。但是托运行李的队伍明显比值机的队伍长，所以推荐先去把队排上，一边排队一边贴贴纸。（反正轮到你还早着呢🤣）
 
-![一边排队一边贴条。](./images/sydney-airport-moxy/image-001.webp)
+![一边排队一边贴条。](./images/sydney-airport-moxy/image-012.webp)
 
 我们的行李额度是每件 23 千克。在托运机器上称重时，如果超过 20 千克，机器会再打印一张橙色的重物行李条。普通行李条是蓝色的，我不知道是要把那个蓝的拆了、贴上橙色的，还是说两张一起。于是问了旁边那个看起来已经三头六臂、分身乏术的工作人员……
 
-![橙色的重物行李条。](./images/sydney-airport-moxy/image-014.webp)
+![橙色的重物行李条。](./images/sydney-airport-moxy/image-013.webp)
 
 那个工作人员倒是一点都不温柔，大概是因为他那边只有一个人，一边接电话，一边处理那台机器，还要过来帮我们这台。然后他就一把拿过来，给我贴上，喊了一声 Stand clear！头也不回地走了……非常飒🤣（所以蓝的那个不用拆下来是吗……）
 
@@ -127,8 +127,8 @@ Anyway，一路刷刷刷，这一套办下来实在太快了。只不过安检�
 
 总之是非常棒的飞行体验就对了 XD
 
-![](./images/sydney-airport-moxy/image-015.webp)
+![](./images/sydney-airport-moxy/image-014.webp)
 
-![](./images/sydney-airport-moxy/image-002.webp)
+![](./images/sydney-airport-moxy/image-015.webp)
 
 ![](./images/sydney-airport-moxy/image-016.webp)

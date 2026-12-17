@@ -56,4 +56,4 @@ P.S. 标题「折返点」这个说法，是在布丁狗的官推发布的图片
 
 HAPPY JULY!!
 
-![](https://image-qiniu.jellow.site/hedwig/18lR3Q44t5zuv_vL-qFOd)
+![](./images/midyear-turning-point/image-001.webp)

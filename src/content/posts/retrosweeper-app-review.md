@@ -45,7 +45,7 @@ topic: 管理人日記
 
 > The product is not available for purchase.
 
-![](./images/retrosweeper-app-review/image-002.webp)
+![](./images/retrosweeper-app-review/image-001.webp)
 
 ​这个我当时也不知道该怎么办，因为本地 Sandbox 和 TestFlight 都能买。
 
@@ -65,7 +65,7 @@ topic: 管理人日記
 
 ​审核员这次就看到了 UMP 弹窗（他的测试环境在这几个地区？）上面会询问用户，是否同意将个人数据用于个性化广告等用途。
 
-![](./images/retrosweeper-app-review/ump-att.webp)
+![](./images/retrosweeper-app-review/image-002.webp)
 
 ​我原来以为 Google 的 UMP 问过就行了，结果 Apple 的 ATT 还得另外问。
 

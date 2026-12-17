@@ -15,7 +15,7 @@ topic: Rabbit Holes
 
 说不定你也第一时间想到了它。
 
-![标志性的小鼓](./images/australian-music-radio/image-022.webp)
+![标志性的小鼓](./images/australian-music-radio/image-001.webp)
 
 [triple j](https://www.abc.net.au/triplej) 是澳大利亚广播公司（ABC）旗下的公共青年音乐电台，可以说是澳洲音乐的前线雷达，以推广本土新音乐著称。如果你想知道澳洲年轻人在听什么、而不是排行榜在卖什么，最好的方式是打开 triple j。
 
@@ -27,7 +27,7 @@ topic: Rabbit Holes
 
 这是每周五早餐秀的王牌环节，也是我的最爱！他们会邀请大牌歌手去录音棚，唱一首自己的歌，也翻唱一首别人的歌。你会听到极其意想不到的改编，含金量极高。（最最最爱 The Dreggs 翻唱的 Take On Me，原地起飞 🩵）
 
-![](./images/australian-music-radio/image-006.webp)
+![](./images/australian-music-radio/image-002.webp)
 
 ### Home and Hosed
 
@@ -39,9 +39,9 @@ topic: Rabbit Holes
 
 专门播放全国各地音乐节现场或者 Live House 的演出录音，临场感极强。当 triple j 举办特别活动或巡演时，也会推出特别版现场录音合集。
 
-![](./images/australian-music-radio/image-018.webp)
+![](./images/australian-music-radio/image-003.webp)
 
-![](./images/australian-music-radio/image-011.webp)
+![](./images/australian-music-radio/image-004.webp)
 
 ### Hottest 100
 
@@ -51,21 +51,21 @@ topic: Rabbit Holes
 
 ![今年的百大金曲揭晓倒计时](./images/australian-music-radio/image-005.webp)
 
-![Key Visual 都好潮！raw & uncut 感满载](./images/australian-music-radio/image-003.webp)
+![Key Visual 都好潮！raw & uncut 感满载](./images/australian-music-radio/image-006.webp)
 
 ## triple j 家族台
 
 打开 triple j App，会发现除了主台，还有好几个并列的姐妹台，每一个都是宝藏。
 
-![](./images/australian-music-radio/image-016.webp)
+![](./images/australian-music-radio/image-007.webp)
 
 ### Double J（大人版 triple j）
 
 这次首字母大写了哈哈🤣
 
-![](./images/australian-music-radio/image-015.webp)
+![](./images/australian-music-radio/image-008.webp)
 
-![你已经是一个长大的鼓了](./images/australian-music-radio/image-020.webp)
+![你已经是一个长大的鼓了](./images/australian-music-radio/image-009.webp)
 
 虽然有点不太严谨，但 Double J 可以说是 triple j 的「前世」。
 
@@ -87,7 +87,7 @@ topic: Rabbit Holes
 
 如果你想比身边人早几年发现宝藏歌手和乐队，听这个！
 
-![Unearthed 的网站设计是最野的](./images/australian-music-radio/image-013.webp)
+![Unearthed 的网站设计是最野的](./images/australian-music-radio/image-010.webp)
 
 ### triple j Hottest（全天候金曲台）
 
@@ -101,15 +101,15 @@ topic: Rabbit Holes
 
 这是最直接、也是最好用的方式！在上面不仅可以听实时广播，还可以回听所有的栏目（比如错过了早上的 Like A Version 可以在这里直接找来听）。虽说像是 Like A Version 的现场录音视频也会上传到其他流媒体平台，但官方 app 通常是最快的。
 
-![节目单与最近播放曲目](./images/australian-music-radio/image-014.webp)
+![节目单与最近播放曲目](./images/australian-music-radio/image-011.webp)
 
 如果你听到了什么喜欢的歌曲，也可以点小加号，收藏到自己的 Spotify 或者 Apple Music 歌单里面。（第一次授权时，系统可能会帮你新建一些歌单，从里面选就好。）不过我们还不能在锁屏界面直接收藏，稍微有那么一点不方便。
 
-![添加到 Spotify 或者 Apple Music 播放列表](./images/australian-music-radio/image-023.webp)
+![添加到 Spotify 或者 Apple Music 播放列表](./images/australian-music-radio/image-012.webp)
 
 还可以切换时区，假装自己生活在珀斯或者悉尼。如果你在国内，我蛮推荐设定到 WA 西澳时区，跟我们没有时差。这样你就能在早餐时间听 Breakfast，在下班高峰期听 Drive 了，完美符合国内的生活节律。
 
-![切换时区](./images/australian-music-radio/image-007.webp)
+![切换时区](./images/australian-music-radio/image-013.webp)
 
 ### 浪漫的视觉党：[Radio Garden](https://radio.garden/)
 
@@ -117,9 +117,9 @@ topic: Rabbit Holes
 
 它就是一个 3D 地球仪，你转到哪里，就能听到哪里的实时广播。当你把地球仪转到南半球，看着那些绿点，随便点开一个，瞬间就能感受到迎面的 Aussie Vibe。（当然，全球的广播都能听啦，也是可以直接按名称搜索的。）
 
-![很喜欢刚打开时加载的过程 世界在手中流转](./images/australian-music-radio/image-019.webp)
+![很喜欢刚打开时加载的过程 世界在手中流转](./images/australian-music-radio/image-014.webp)
 
-![可以直接搜索电台名称定位](./images/australian-music-radio/image-010.webp)
+![可以直接搜索电台名称定位](./images/australian-music-radio/image-015.webp)
 
 它也有一个 app，不过使用上我觉得还是网站更好用。
 
@@ -129,7 +129,7 @@ topic: Rabbit Holes
 
 但是！AM 上有 triple j 的 [<strong>Curator</strong>](https://music.apple.com/cn/curator/triple-j/1697389205) 页面，里面的歌单是可以正常播放的。比如 Hitlist 收录了最近最火的歌，Unearthed Best 是独立音乐人挖掘机精选集，Like A Version 是历年大牌翻唱合集，当然还有那个「百大」榜单 Hottest 100，每年都会出合集。
 
-![triple j 在 Apple Music](./images/australian-music-radio/image-008.webp)
+![triple j 在 Apple Music](./images/australian-music-radio/image-016.webp)
 
 虽然不能实时听到主持人讲话，但这些 Playlist 基本涵盖了电台的精华。而且封面真的好好看，一点都不土澳，可太潮了。
 
@@ -143,7 +143,7 @@ topic: Rabbit Holes
 
 当你在 Radio Garden 上漫游澳洲时，会发现一个奇怪的现象：怎么到处都是叫「Triple 啥」的电台？除了 triple j，你还会看到 Triple M, Triple R, Triple B, Triple Z… 简直像掉进了字母汤里。
 
-![Triple 大家族](./images/australian-music-radio/image-009.webp)
+![Triple 大家族](./images/australian-music-radio/image-018.webp)
 
 我一开始以为这是 triple j 的地方分台，但是——<strong>这其实是澳洲人骨子里的「偷懒智慧」！</strong>
 
@@ -159,11 +159,11 @@ topic: Rabbit Holes
 - <strong>2 Triple B (2BBB):</strong> 在一个叫 Bellingen 的慢生活小镇，听起来就像是几个老嬉皮士在小木屋里边喝啤酒边放歌。
 - <strong>Triple H (2HHH):</strong> 悉尼北部 Hornsby 与 Ku-ring-gai 地区的社区台，听感就像「居委会广播」，特别接地气。
 
-![3RRR 也有自己的 app](./images/australian-music-radio/image-021.webp)
+![3RRR 也有自己的 app](./images/australian-music-radio/image-019.webp)
 
-![2bbb 莫名戳我 所以多放一些他们的活动照片](./images/australian-music-radio/image-012.webp)
+![2bbb 莫名戳我 所以多放一些他们的活动照片](./images/australian-music-radio/image-020.webp)
 
-![Triple H 的主页](./images/australian-music-radio/image-002.webp)
+![Triple H 的主页](./images/australian-music-radio/image-021.webp)
 
 相比于精致的 triple j，我有时候更爱听这些社区「野台」。特别是 3RRR，虽然大多是志愿者主持，但经常能见到行业大牛用爱发电，日常运作全靠社区赞助与公众订阅支持，保留着非常独立自由的气质。
 
@@ -198,12 +198,12 @@ topic: Rabbit Holes
 
 澳洲的国家级古典音乐台，全程几乎没有广告打扰，不仅播放、讲解古典大师作品，还特别重视澳大利亚本地音乐人的演绎。
 
-![](./images/australian-music-radio/image-004.webp)
+![](./images/australian-music-radio/image-022.webp)
 
 ### SBS Chill —— 专注神器
 
 这个我个人非常喜欢。SBS 是澳洲的多元文化台，而这个 Chill 频道主要播放 Downtempo 的氛围音乐，很少主持人讲话，写东西或者睡前听都很舒服。
 
-![](./images/australian-music-radio/image-001.webp)
+![](./images/australian-music-radio/image-023.webp)
 
 虽然人不在澳洲，但耳朵可以先过去溜达溜达。大家有空也不妨听看看！如果你有什么推荐的电台或者有意思的发现，也欢迎在评论区分享～

@@ -4,7 +4,7 @@ pubDate: "2023-04-18"
 section: journal
 ---
 
-![](https://image-qiniu.jellow.site/hedwig/oEKyuE_cxdk6msv6MnTob)
+![](./images/death-and-renewal/image-001.webp)
 
 ## 清空
 

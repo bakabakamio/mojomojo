@@ -15,13 +15,13 @@ section: projects
 
 前几年少数派会员有送一套周边，其中有一枚徽章很是小巧可爱，我很喜欢，可惜戴着戴着就不见了。
 
-![2022 会员周边 徽章已经找不到了](./images/sspai-beadwork/image-024.webp)
+![2022 会员周边 徽章已经找不到了](./images/sspai-beadwork/image-001.webp)
 
 去年底迷上了串珠，就心想要自己「复刻」一枚来着，没想到看到今年的征文活动共创赛道竟然有提到「手工作品」。当下➡️这不就是为我准备的吗！
 
 于是事不宜迟，我尝试着做了几个。虽然还是比较草率的 demo 阶段，有些又因为我技术不到家，看起来糙了点，但好好打磨一番，安装上配件，已经能是完整的周边了（吧？）当然这全凭我的一腔热血，跟少数派官方完全没有一点关系，那么就叫它——<strong>野生周边</strong>吧。
 
-![野生周边 似乎有点像那么回事？](./images/sspai-beadwork/image-029.webp)
+![野生周边 似乎有点像那么回事？](./images/sspai-beadwork/image-002.webp)
 
 ## 野生周边展示会
 
@@ -29,13 +29,13 @@ section: projects
 
 📹[视频版请点击这里的置顶视频](https://www.xiaohongshu.com/user/profile/5c9aa98f000000001602df34)
 
-![试作品全家福 具体的设计图放在后文](./images/sspai-beadwork/image-027.webp)
+![试作品全家福 具体的设计图放在后文](./images/sspai-beadwork/image-003.webp)
 
 这些试作品用到了 4 种不同的串珠技法，也算是给我这几个月的学习做了一次阶段性总结。
 
 一开始只做了少数派 logo 和 Prime 相关的设计，后来想着不能少了我们派派獭，于是把它也加进来了。（<strong>超大声：我超爱派派獭表情包！</strong>当时刚出我就下载了用，直到今天仍是我最常使用的一套表情。虽然那个时候还不叫派派獭。）
 
-![水獭表情包 常规版和万圣节版都很可爱喔](./images/sspai-beadwork/image-032.webp)
+![水獭表情包 常规版和万圣节版都很可爱喔](./images/sspai-beadwork/image-004.webp)
 
 水獭一出马，那设计的范围可就大了不少。但你可以看到，我怎么只做了一个水獭脑袋就交差了呀……！表情包呢表情包？
 
@@ -45,7 +45,7 @@ section: projects
 - 需要控制图纸 size（宽高各多少颗珠子），不然做起来天昏地暗……虽然把 size 放大，可以做到很精细很还原的效果，但因为我们是手工一颗一颗在织，这样一来几天都做不完，很容易失去耐心。我希望一个小作品是两三个小时，至少一个下午能做完的。
 - 归根结底还是我不会画。太小的图纸 size 基本上是没办法直接套用设计软件的图片转换功能的，因为转了效果也不好，最后还是要手动画。所以也着实苦战了一番。
 
-![不同 size 的设计图对比](./images/sspai-beadwork/image-012.webp)
+![不同 size 的设计图对比](./images/sspai-beadwork/image-005.webp)
 
 ![水獭 vs 水獭S](./images/sspai-beadwork/image-006.webp)
 
@@ -53,7 +53,7 @@ section: projects
 
 下图是几个试作品和纽扣电池的大小对比，可以看到假如是做日常的配饰，这个 size 已经是比较合适的了。
 
-![和纽扣电池大小对比](./images/sspai-beadwork/image-008.webp)
+![和纽扣电池大小对比](./images/sspai-beadwork/image-007.webp)
 
 并且，这只是一个水獭脑袋。表情包里还有身体呢，还有五官动作道具背景……我实在不晓得要怎么在控制 size 的情况下，把重点、把神韵给放进去，让人一看就知道这是派派獭而不是一堆色块。或许我应该先学习像素画的基础？
 
@@ -86,15 +86,15 @@ section: projects
 
 目前我尝试过的 arrange 有挂件、胸针和冰箱贴。其中胸针和冰箱贴非常简单，在作品背后用胶水贴上别针和磁铁就可以了。贴的位置一般是中偏上，这样重心会比较平稳。
 
-![胸针&冰箱贴](./images/sspai-beadwork/image-020.webp)
+![胸针&冰箱贴](./images/sspai-beadwork/image-008.webp)
 
 像这样长条形的 Peyote Stitch（后文会展开说明）作品就很适合做成挂件。这里我因为没有时间（偷懒）只做了一面，没办法形成一个圈，就姑且穿上了一根挂绳，觉得也蛮好看的。
 
-![Peyote Stitch 非常适合做成挂件](./images/sspai-beadwork/image-025.webp)
+![Peyote Stitch 非常适合做成挂件](./images/sspai-beadwork/image-009.webp)
 
 假如再重复做一面，就可以连成一个圈，顶部用类似下图这样的「锁头🔒」装置固定，就更加像那么回事了。只是不知道这样的配件该怎么称呼，日本网站上卖的是「ステッチ金具」直译就是「Peyote Stitch 专用金属配件」，常见的有 10 目宽和 12 目宽。把作品穿上去后，上方的把手部分就可以自由地和挂绳等配件连接了。
 
-![Peyote Stitch 专用金属配件（来源：MIYUKI）](./images/sspai-beadwork/image-007.webp)
+![Peyote Stitch 专用金属配件（来源：MIYUKI）](./images/sspai-beadwork/image-010.webp)
 
 除了这几样常用的，我还看到有 Clip Bookmarker（书签）和 Stitch Stand（自立装置）的配件。
 
@@ -104,13 +104,13 @@ section: projects
 
 另一种展示装置是 Stitch Stand，故名思义就是让作品能自立起来当一个摆件的装置。直接把做好的作品插到底部的插槽就可以了，不需要胶水或者打洞什么的。以后要是想做成其他饰品，只要取出来就可以，非常方便。这个我特别心水，因为很多图案做好我都丢在抽屉里，用上这个就能展示了。
 
-![Stitch Stand 自立装置（来源：MIYUKI）](./images/sspai-beadwork/image-026.webp)
+![Stitch Stand 自立装置（来源：MIYUKI）](./images/sspai-beadwork/image-012.webp)
 
 ### 其次，用什么珠子来做?
 
 珠子种类千千万，这次我用到的都是 MIYUKI 出品的 Delica Beads （国内一般称为「御幸古董珠」，在购买时也可以这么搜索）。
 
-![MIYUKI Delica Beads](./images/sspai-beadwork/image-010.webp)
+![MIYUKI Delica Beads](./images/sspai-beadwork/image-013.webp)
 
 它是一种圆柱形的玻璃珠，标准系列的直径是 1.6mm，高 1.3mm，中间孔径 0.8mm。可以看到相对珠子大小来说，它的孔径已经算很大了，所以很适合用来做串珠编织这样总是需要来回穿线的场合（这是因为假如孔径比较小，线穿的次数一多，就会感觉很紧很难穿了）。而且 Delica Beads 形状均一，用它来制作串珠织片，珠子的排列就会非常整齐，质感很好。
 
@@ -120,13 +120,13 @@ MIYUKI Delica Beads 分为 DBS、DB、DBM、DBL 这四个系列，其中 DB 是�
 
 珠子选用的玻璃，可能本身有颜色，也可能是透明的玻璃做了染色处理；玻璃有 Opaque（不透明）、Transparent（透明）、Ceylon（半透明 + 光泽）；表面可能是做了 Luster（无色光泽）、Rainbow（幻彩）、Frost（磨砂）处理；内壁可能是 Silverlined（镀银）、Color Lined（内染）……还有一堆我没有列举或者压根不认识的。再加上这些不是单选而是可以排列组合——比如 DB874——Opaque Frost Rainbow（不透明磨砂幻彩），等等。<strong>搞得每次买珠子我一读加工工艺都感觉像在念咒语……</strong>
 
-![红色，但是不透明磨砂幻彩](./images/sspai-beadwork/image-016.webp)
+![红色，但是不透明磨砂幻彩](./images/sspai-beadwork/image-014.webp)
 
 当然，也正是因为颜色丰富，所以可以像画像素画那样，自由自在地制作喜欢的串珠作品。同样的设计图，换一个颜色就感觉很大不同。
 
 这次试作品制作，我大多选择了 Opaque（不透明）系列，因为颜色比较鲜艳，做徽章效果很好，背后的金属配件也不会透出来。只有两个颜色的少数派 logo，我选择了有幻彩和光泽处理的珠子，这样每一颗珠子的表情都不一样，从各个角度观察就很有意思。
 
-![尝试用不同工艺的珠子来制作（左：不透明；右：透明幻彩+半透明光泽）](./images/sspai-beadwork/image-034.webp)
+![尝试用不同工艺的珠子来制作（左：不透明；右：透明幻彩+半透明光泽）](./images/sspai-beadwork/image-015.webp)
 
 至于其他的 S、M、L 系列，尽管没有那么常用，但也是可以根据不同的需要来选择、搭配使用。
 
@@ -138,7 +138,7 @@ MIYUKI Delica Beads 分为 DBS、DB、DBM、DBL 这四个系列，其中 DB 是�
 
 不过因为珠子大，最后完成的作品也会跟着变大，可能会与设计初衷有所出入。做挂件倒是问题不大。（下方可以看到 DB、DBM 制作同一图案的成品对比）
 
-![Delica Beads 不同系列的对比（来源：MIYUKI）](./images/sspai-beadwork/image-031.webp)
+![Delica Beads 不同系列的对比（来源：MIYUKI）](./images/sspai-beadwork/image-016.webp)
 
 另外看到有 YouTuber 在用大的 Pony Beads 做示范教学。Pony Beads 也是一种圆柱形、内径较大的珠子，只不过它一般是塑料制的（Delica Beads 是玻璃制），整体 size 也大上许多，常见的是 6mm 和 9mm 的直径。它常用于小朋友和家庭社区的手工制作中，虽然我没有用过，但觉得假如要做教程视频，可以一试。毕竟 Delica Beads 实在太小了，在手上存在感很低，编织的动作很难拍清楚。
 
@@ -150,7 +150,7 @@ MIYUKI Delica Beads 分为 DBS、DB、DBM、DBL 这四个系列，其中 DB 是�
 
 前面也提到，这次的试作品我用了 4 种不同的技法：Peyote、Brick、Square 和 Loom。
 
-![四种不同的技法对比](./images/sspai-beadwork/image-022.webp)
+![四种不同的技法对比](./images/sspai-beadwork/image-017.webp)
 
 其中 ABC 三种是 Off-Loom 技法，也就是不需要用到织珠机，只用针线，把珠子一颗一颗编织起来的技法。这三种技法分别是 Peyote、Brick 和 Square，其中 Peyote 制作平面图形最为新手友好，熟悉后可以挑战其他两种。
 
@@ -160,7 +160,7 @@ Loom 则需要用到织珠机了。大的织珠机不便宜，几百到上千元
 
 [技法视频](https://www.youtube.com/watch?v=DO8IMWcm43Q)
 
-![Peyote Stitch](./images/sspai-beadwork/image-030.webp)
+![Peyote Stitch](./images/sspai-beadwork/image-018.webp)
 
 Peyote Stitch 是我认为最适合新手入门的一种技法。它看着好像图纸很大，动辄六七八百颗珠子，虽然每一段珠子不多，但长长一个总感觉要做很久的样子（一般一面做完还要做另一面）。不过它真的很方便，不需要像其他技法一样绕来绕去，只要把新的珠子啪嗒地「嵌」在上一段完成的珠子之间就好了。只要注意颜色不要搞错，很难像其他技法一样出现匪夷所思、不可挽救的错误。即使做错了，拆线也很容易。这是因为它其实是「真的在串珠」，而不是线之间互相绕来绕去。
 
@@ -172,7 +172,7 @@ Peyote Stitch 是我认为最适合新手入门的一种技法。它看着好像
 
 [技法视频](https://www.youtube.com/watch?v=ds0WWprx4Kc)
 
-![Brick Stitch](./images/sspai-beadwork/image-014.webp)
+![Brick Stitch](./images/sspai-beadwork/image-019.webp)
 
 Brick Stitch 顾名思义就是像「砌砖块」一样的编织技法。你可能在想，刚刚 Peyote 那边是不是也说了「砖墙」来着？是的，虽然珠子排列看着差不多，但它们是完全不同的技法：
 
@@ -188,7 +188,7 @@ Brick Stitch 顾名思义就是像「砌砖块」一样的编织技法。你可�
 
 [技法视频](https://www.youtube.com/watch?v=7uEIOSg7fvM)
 
-![Square Stitch](./images/sspai-beadwork/image-018.webp)
+![Square Stitch](./images/sspai-beadwork/image-020.webp)
 
 好像看着我做的样品有些糙是不是……
 
@@ -202,13 +202,13 @@ Brick Stitch 顾名思义就是像「砌砖块」一样的编织技法。你可�
 
 > 豆知识：MIYUKI 也有一款 Square Beads，是四四方方的，非常适合做 Square Stitch（我心想是不是为了它专门开发的呀？）。下回可以买来试看看。
 
-![MIYUKI Square Beads](./images/sspai-beadwork/image-019.webp)
+![MIYUKI Square Beads](./images/sspai-beadwork/image-021.webp)
 
 #### D. Loom（织珠机编织）
 
 说完了 Off-Loom 技法，最后是 On-Loom——织珠机编织技法。
 
-![Loom & 可乐卡片织珠机](./images/sspai-beadwork/image-005.webp)
+![Loom & 可乐卡片织珠机](./images/sspai-beadwork/image-022.webp)
 
 你可能心里又在想，这个图纸好像跟前面的 Square Stitch 差不多来着？的确，做小的织片，用织珠机或者 Square Stitch 都可以达到差不多的效果，织珠机织出来的会更加柔软。
 
@@ -230,9 +230,9 @@ Peyote 没关系，它的形状很规则，按照书中的用量去推算就好�
 
 而且 Brick 麻烦在于，它一般都不是从最底下一行开始做，而是会根据设计图的形状和制作难易度考量，从中间珠子相对较多的一行开始做。比如下面的两张图纸：
 
-![从中间开始制作 - 设计者：奥美有紀老师](./images/sspai-beadwork/image-003.webp)
+![从中间开始制作 - 设计者：奥美有紀老师](./images/sspai-beadwork/image-023.webp)
 
-![从头开始制作 - 设计者：あわいしのぶ老师](./images/sspai-beadwork/image-033.webp)
+![从头开始制作 - 设计者：あわいしのぶ老师](./images/sspai-beadwork/image-024.webp)
 
 草莓是从中间开始制作，小马是从头开始制作，五角星标注的地方就是起始点。除了总线长需要估算，我们还需要估算起始行下方预留的线头长度。因为需要收尾处理，所以即使从头开始制作，也需要预留 15～20cm。假如从中间开始制作，就要再算上起始行下方的制作用量。这样预留的线头长度也是五花八门。所以书上的设计图都会写明：一共需要多少线，预留多少线。
 
@@ -246,13 +246,13 @@ Peyote 没关系，它的形状很规则，按照书中的用量去推算就好�
 
 Anyway，我目前采取的方法还是毛估估一下。毕竟就算估算出来，最后还是要实际做过的，那就根据实际情况来调整吧。过程就像下图一样，先预计一个长度，再多了减少了加。
 
-![画了很多线是因为不这样做会看岔行](./images/sspai-beadwork/image-015.webp)
+![画了很多线是因为不这样做会看岔行](./images/sspai-beadwork/image-025.webp)
 
 ### 珠子序号如何标注
 
 还是这张草莓的设计图。可以看到，图纸中的每一颗珠子都做了序号标注，这样文字说明起来也非常方便——从 1 做到 173，再从 174 做到 288。简单的图纸可能大家一看就明白，不作说明也可以；但复杂的图纸肯定需要说明，即使不是全部，关键的点也都会标上序号。（自产自用倒是无所谓就是了。）
 
-![设计者：奥美有紀老师](./images/sspai-beadwork/image-021.webp)
+![设计者：奥美有紀老师](./images/sspai-beadwork/image-026.webp)
 
 但我在寻找设计软件的过程中，并没有看到有支持珠子序号标注的，都是同一色号用同一字母区分：A, B, C……有些软件看似标注了序号，但仔细一看会发现它只是把画布上的每一个格子按顺序标注了，实际的串珠制作并不是按画布顺序来的。
 
@@ -278,7 +278,7 @@ Anyway，我目前采取的方法还是毛估估一下。毕竟就算估算出�
 
 > 学习串珠过程中的练习作品，我会发在小红书，作为一个简单的记录。更新得不勤快，说是记录也大多是碎碎念。喜欢的话可以去看看喔➡️[巴卡噗噜](https://www.xiaohongshu.com/user/profile/5c9aa98f000000001602df34)
 
-![我的练习作品 设计图来自书籍、杂志、MIYUKI 官网（草帽、圣诞花环、祝尼魔除外，我自己设计的）](./images/sspai-beadwork/image-013.webp)
+![我的练习作品 设计图来自书籍、杂志、MIYUKI 官网（草帽、圣诞花环、祝尼魔除外，我自己设计的）](./images/sspai-beadwork/image-027.webp)
 
 ## 附录：一起设计派派獭&设计软件介绍
 
@@ -288,7 +288,7 @@ Anyway，我目前采取的方法还是毛估估一下。毕竟就算估算出�
 
 以下是我的试作品和纽扣电池的对比。其中 Prime 横幅 51x12，Prime 徽章 16x23，水獭脑袋 21x20。供参考。
 
-![和纽扣电池大小对比](./images/sspai-beadwork/image-008.webp)
+![和纽扣电池大小对比](./images/sspai-beadwork/image-007.webp)
 
 至于设计软件，说实话我翻遍了 Reddit，也请 Perplexity 帮我搜索了全网，用上了 Deep Research，也没有找到一款完全称心如意、十全十美的软件（那不当然！）可能需要结合着用，或者看哪个用得最趁手用哪个。
 
@@ -328,7 +328,7 @@ Anyway，我目前采取的方法还是毛估估一下。毕竟就算估算出�
 
 我觉得是找到的所有软件中，最最精致、做得也最用心的一款。尽管有些菜单交互很奇怪，但瑕不掩瑜。支持珠子色号选择，甚至用符号区分了不同的加工工艺。
 
-![Loomerly 用符号区分了不同的加工工艺](./images/sspai-beadwork/image-009.webp)
+![Loomerly 用符号区分了不同的加工工艺](./images/sspai-beadwork/image-028.webp)
 
 免费版用起来最难受的地方可能是，只能用基础工具，不能用高级工具。比如画大面积相同颜色，需要用到画线、填充等，这些都是付费版才支持。假如是偶尔设计还好，一直要用我觉得肯定是要付费，只能一个格子一个格子点过去也太累了。
 
@@ -336,7 +336,7 @@ Anyway，我目前采取的方法还是毛估估一下。毕竟就算估算出�
 
 乍一看似乎并不支持长方形的珠子？其实是可以调整的。在新建画布的时候，选择 Beads Shape 为矩形，Aspect Ratio 那里适当调整一下宽高比就好了。下方的 Canvas 设置也可以选择要不要隔行交错。
 
-![BeadsDesign 可以任意调整珠子宽高比](./images/sspai-beadwork/image-028.webp)
+![BeadsDesign 可以任意调整珠子宽高比](./images/sspai-beadwork/image-029.webp)
 
 它是一款免费 app，有广告，但没有付费的选项可以去掉广告（还蛮怪的）。我在 Mac 上用的时候倒是看不到广告。
 
@@ -344,17 +344,17 @@ Anyway，我目前采取的方法还是毛估估一下。毕竟就算估算出�
 
 大概就是所谓的「古早的专业软件」的样子。因为是桌面软件，快捷键做得蛮好的。支持珠子色号选择，渲染得还蛮好看的，一种淡彩的效果。
 
-![BeadTool4 古早的专业软件的样子](./images/sspai-beadwork/image-017.webp)
+![BeadTool4 古早的专业软件的样子](./images/sspai-beadwork/image-030.webp)
 
 #### Beadographer
 
 支持珠子色号选择。可能是 Web app 中最专业的一款。
 
-![Beadographer](./images/sspai-beadwork/image-001.webp)
+![Beadographer](./images/sspai-beadwork/image-031.webp)
 
 比较有意思的是它的进度追踪工具。可以高亮当前正在制作的行，就不会看岔行了。这个功能着实有用。
 
-![Beadographer 进度追踪工具](./images/sspai-beadwork/image-023.gif)
+![Beadographer 进度追踪工具](./images/sspai-beadwork/image-032.gif)
 
 #### Bead Pattern Pro
 
@@ -372,6 +372,6 @@ Anyway，我目前采取的方法还是毛估估一下。毕竟就算估算出�
 
 我私心推荐的原因是，它提供了 3D 模型预览，很特别，能直接看到做完后是什么样子。
 
-![3D 模型预览 - 圈圈](./images/sspai-beadwork/image-002.gif)
+![3D 模型预览 - 圈圈](./images/sspai-beadwork/image-033.gif)
 
-![3D 模型预览 - 平铺](./images/sspai-beadwork/image-004.gif)
+![3D 模型预览 - 平铺](./images/sspai-beadwork/image-034.gif)

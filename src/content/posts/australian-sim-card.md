@@ -7,7 +7,7 @@ topic: Travel
 
 答案就是——锵锵——[Lebara](https://www.lebara.com.au/support/standard-plan/) 的 Pay As You Go（随用随付）计划 🎉
 
-![](./images/australian-sim-card/image-005.webp)
+![](./images/australian-sim-card/image-001.webp)
 
 一年充 10 刀，10 刀用一年；如果只是收短信，账户里的余额完全不会被扣掉。实体 SIM 卡另外花了 2 刀；用 eSIM 的话，这两刀也能省下来。
 
@@ -41,7 +41,7 @@ topic: Travel
 
 货架上各个品牌、各种套餐琳琅满目，注意不要买那种带通话、数据或者 credit 的卡，就买那个 2 刀的空卡。
 
-![Lebara Pay As You Go Starter Pack](./images/australian-sim-card/image-001.webp)
+![Lebara Pay As You Go Starter Pack](./images/australian-sim-card/image-002.webp)
 
 拿到卡以后，按要求去 Lebara 官网或 App 填写身份信息激活就行。具体怎么弄，卡套上都会告诉你。只是有一个坑要注意——我激活时连了另一部手机的热点，而那部手机的卡当时正处于香港漫游状态。大概是这个原因触发了风控，结果 SIM 卡被锁了（具体怎么搞定的，后面再说）。
 
@@ -49,23 +49,23 @@ topic: Travel
 
 充值有两种方式，最方便的当然还是直接在 Lebara 官网充值。也可以在超市、便利店买 Recharge Voucher，也就是充值券。
 
-![充值券长这样，输入 PIN 码就能兑换。](./images/australian-sim-card/image-002.webp)
+![充值券长这样，输入 PIN 码就能兑换。](./images/australian-sim-card/image-003.webp)
 
 但是，这个东西好像没人买的样子 ‼️ 我问过好几位店员，都没问明白；要么是不知道，要么给我的东西不对。我猜可能是超市临时工比较多吧，这种不怎么买的东西就没有培训到位。大家买的基本上都是货架上包装好的礼品卡、SIM 卡，直接拿卡付钱走人。
 
 在市区的 Coles 问过一位帅帅的、头发卷卷的正在整理货架的小哥哥，我拿着那个 2 刀的卡套问他：「我要这个品牌的 Recharge Voucher。」他倒是一听就反应过来了，让我去收银台买。不过到了柜台，连着问了两位收银员都不太清楚。
 
-![其实收银机自己就可以买。虽然这张图不搭嘎，是我拿来凑数的。](./images/australian-sim-card/image-003.webp)
+![其实收银机自己就可以买。虽然这张图不搭嘎，是我拿来凑数的。](./images/australian-sim-card/image-004.webp)
 
 后来在 Blue Mountains 村里的 Woolworths，一位看起来很有嬉皮士气质、纹着花臂、和旁边工友聊天的本地 Aunty 把我带到收银机前。才知道，在那边可以自己选要什么样的 Recharge Voucher，各种都有。买好以后会打印一张收据出来，上面的码就是充值码了。
 
-![Woolworths Leura，我的神。](./images/australian-sim-card/image-004.webp)
+![Woolworths Leura，我的神。](./images/australian-sim-card/image-005.webp)
 
 ## 为什么选 Lebara
 
 其实虚拟运营商还有挺多的，只是 Lebara 的单次最低充值金额只要 10 刀。其他像 [ALDI Mobile](https://www.aldimobile.com.au/collections/pay-as-you-go)（没错，就是 Aldi 超市出品），还有几家我现在已经记不得了，那些运营商的最低充值金额都是 15 刀。
 
-![Lebara 与 ALDI Mobile 最低充值金额对照](./images/australian-sim-card/image-008.webp)
+![Lebara 与 ALDI Mobile 最低充值金额对照](./images/australian-sim-card/image-006.webp)
 
 因为我们只是想要一个保号套餐来收短信，肯定花的钱越少越好呀。充值后，号码有效期以及账户里的余额有效期都会往后延一年。这些钱如果不用，也会一直在账户里。之后如果想换成有通话和数据的预付套餐，就可以直接用余额买。
 

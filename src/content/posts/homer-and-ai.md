@@ -4,7 +4,7 @@ pubDate: "2026-03-03"
 topic: Rabbit Holes
 ---
 
-![](./images/homer-and-ai/488c6cb7-7ab9-46ef-88cd-25fb70476cbb.png)
+![](./images/homer-and-ai/image-001.png)
 
 ## 前言
 
@@ -80,7 +80,7 @@ AI 写得出忒勒玛科斯打喷嚏，但它不知道感冒时鼻腔酸涩的�
 
 关于这一点，Hobonichi 的糸井重里先生在《AI，在被询问的那一刻，便已「知晓」》一文中有着极为细腻的体会。（注：这是糸井重里先生在他每日的随笔栏目「今日のダーリン」中写的。这个栏目每天更新但没有 archive，读者只能查看当天和前一天的内容，算是一场浪漫的「一期一会」。这是我保留下来的文本。）
 
-![今日的达令 存档](./images/homer-and-ai/image-003-006.webp)
+![今日的达令 存档](./images/homer-and-ai/image-002.webp)
 
 他提到，我们往牙刷上挤牙膏，到最后收尾的那一刻，刷毛的弹性总会把牙膏飞沫「噼啾」地弹飞，如果不小心飞进眼里会非常讨厌。他把这件小事丢给毫无生活经验的 AI，结果 AI 不仅能做出合理解释，甚至还顺着话题聊到了该如何防范。
 
@@ -138,11 +138,11 @@ AI 写得出忒勒玛科斯打喷嚏，但它不知道感冒时鼻腔酸涩的�
 - 我写作时，也是指导 Gemini 配合 Canvas 功能协作完成的。在试用过众多 AI 后，我觉得 Gemini 中文写作的语感和逻辑最符合我的心意。由于需要较长的上下文窗口，我使用的都是 Gemini Pro 模型（起初是 3.0 Pro，后来是 3.1 Pro）。许多指令和想法，我都是使用了 Typeless 通过口述转文字直接输入的。
 - 题图使用了 Nano Banana 创作。过程很简单，我把之前写另一篇 triple j 的文章时找的一张拼贴画风格的图丢进去，加上这篇文章的标题，让它自由发挥。结果第一版生成得就特别好，但因为有参考图，它生成的字体和背景风格和原图实在太像了。我不想完全照搬，就让它稍微修改了一下，成了现在的版本。后来又制作了一版少数派题图用的 1600 x 1200 大小。提示词用的大白话，但结果我很满意。虽然还能精修，但这并非此行的主要目的，觉得已经够用。
 
-![](./images/homer-and-ai/b83c47fa-2512-4bc2-aa40-bc9392407cc3.png)
+![](./images/homer-and-ai/image-003.png)
 
-![](./images/homer-and-ai/be5febfc-da6e-4d0d-aded-ef98270317b1.png)
+![](./images/homer-and-ai/image-004.png)
 
-![文章题图的制作过程](./images/homer-and-ai/e29095dd-0853-40d6-b8d6-38dd30c7de54.png)
+![文章题图的制作过程](./images/homer-and-ai/image-005.png)
 
 - 最后，Gemini 写完的文章我让 ChatGPT 做了一下事实核查——用一个 AI 去审视另一个 AI 的产出，感觉是一种比较合理的制衡？因为我写的是随笔并非学术论文，所以不需要极其苛刻的审视，事实核查基本做到位就好了。
 
@@ -152,11 +152,11 @@ AI 写得出忒勒玛科斯打喷嚏，但它不知道感冒时鼻腔酸涩的�
 
 当我觉得这些内容似乎可以整合起来变成一篇文章时，我给这些存放在 Drafts 里的内容打了 Tag，然后用 Drafts 自带的 Merge 功能，将它们合并成了一个包含所有信息的混沌大文档。没有分类、没有排序，甚至错误的内容我也都一起合并了，因为内容实在太多，根本看不过来。
 
-![原文摘录与翻译](./images/homer-and-ai/image-005-001.webp)
+![原文摘录与翻译](./images/homer-and-ai/image-006.webp)
 
-![阅读过程中与 Gemini 的一些对话](./images/homer-and-ai/image-011-012.webp)
+![阅读过程中与 Gemini 的一些对话](./images/homer-and-ai/image-007.webp)
 
-![Gemini 告诉我的一些叙事学相关的摘录](./images/homer-and-ai/image-002-004.webp)
+![Gemini 告诉我的一些叙事学相关的摘录](./images/homer-and-ai/image-008.webp)
 
 素材准备好了，我开始写文章。
 
@@ -174,7 +174,7 @@ Hey Gemini，我想写一篇关于「AI 与荷马」的文章。目前我收集�
 
 最后我们定下的大纲大概是这样的：
 
-![与 Gemini 定下的这篇文章的 outline](./images/homer-and-ai/c2a47886-81a2-44b3-9bcc-caa29450fa7f.png)
+![与 Gemini 定下的这篇文章的 outline](./images/homer-and-ai/image-009.png)
 
 #### 填充素材
 
